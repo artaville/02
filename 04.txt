@@ -1,0 +1,484 @@
+{
+  "reportName": "VELA_BUILD_UI_FORENSICS",
+  "version": "1.4",
+  "timestamp": "2026-11-28T02:11:52.080Z",
+  "page": {
+    "origin": "https://vela.luxalgo.com",
+    "path": "/chart/uakinrtq1fgjq8wojvenhvk7",
+    "title": "BTCUSDT 60,176.48 · Vela by LuxAlgo",
+    "language": "en-US",
+    "viewport": [
+      1536,
+      703
+    ],
+    "readyState": "complete"
+  },
+  "timeframeUI": {
+    "button": {
+      "text": "1m",
+      "ariaLabel": "Timeframe — 1m",
+      "className": "vela-widget-tf-caret quant-chrome-hover-row",
+      "html": "<button class=\"vela-widget-tf-caret quant-chrome-hover-row\" aria-label=\"Timeframe — 1m\" data-solo=\"1\" id=\"vela-topbar-tf\" data-scope=\"menu\" data-part=\"trigger\" data-ownedby=\"vela-tooltip-12\" data-state=\"closed\" type=\"button\" data-uid=\"vela-menu-16\" aria-haspopup=\"menu\" aria-controls=\"menu:vela-menu-16:content\" data-controls=\"menu:vela-menu-16:content\" aria-expanded=\"false\">1m<span class=\"vela-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 16 16\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-quant-chevron=\"down\"><path d=\"M3.5 6 8 10.5 12.5 6\"></path></svg></span></button>"
+    },
+    "dialogFound": false,
+    "quickEntryFields": [
+      {
+        "visible": false,
+        "type": "text",
+        "className": "vela-tq-input",
+        "placeholder": "",
+        "parent": "vela-dialog-body",
+        "value": ""
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "id": "",
+      "className": "flex w-full border border-input py-3 text-base transition-colors placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring/50 disabled:cursor-not-allowed ",
+      "placeholder": "Ask Quant anything",
+      "ariaLabel": "",
+      "value": "",
+      "focused": false,
+      "parentClass": "",
+      "parentText": ""
+    }
+  ],
+  "dialogs": [],
+  "buttons": [
+    {
+      "text": "Search chats",
+      "aria": "",
+      "title": "",
+      "className": "cursor-pointer group/button inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-",
+      "disabled": false
+    },
+    {
+      "text": "1m",
+      "aria": "Timeframe — 1m",
+      "title": "",
+      "className": "vela-widget-tf-caret quant-chrome-hover-row",
+      "disabled": false
+    }
+  ],
+  "marketResources": [
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 305,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 306,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 307,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 307,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 307,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 308,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 309,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 309,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 310,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 312,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 312,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "duration": 313,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/info",
+      "initiator": "fetch",
+      "duration": 303,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/symbols",
+      "initiator": "fetch",
+      "duration": 431,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance.us/symbols",
+      "initiator": "fetch",
+      "duration": 450,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/coinbase/symbols",
+      "initiator": "fetch",
+      "duration": 450,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/hyperliquid/symbols",
+      "initiator": "fetch",
+      "duration": 467,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/bybit/symbols",
+      "initiator": "fetch",
+      "duration": 538,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/okx/symbols",
+      "initiator": "fetch",
+      "duration": 1282,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/edgx/symbols",
+      "initiator": "fetch",
+      "duration": 1881,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fx/symbols",
+      "initiator": "fetch",
+      "duration": 1282,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/commodities/symbols",
+      "initiator": "fetch",
+      "duration": 1282,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fred/symbols",
+      "initiator": "fetch",
+      "duration": 1283,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/economics/symbols",
+      "initiator": "fetch",
+      "duration": 1283,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=300",
+      "initiator": "fetch",
+      "duration": 1284,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=5000",
+      "initiator": "fetch",
+      "duration": 1808,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=300",
+      "initiator": "fetch",
+      "duration": 1285,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=5000",
+      "initiator": "fetch",
+      "duration": 1960,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/pine/scripts?limit=200",
+      "initiator": "fetch",
+      "duration": 515,
+      "transferSize": 0
+    }
+  ],
+  "applicationScripts": [
+    "https://vela.luxalgo.com/_next/static/chunks/016rxhze2wpj3.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1fhkic09qp-oc.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0keymx22m6s6b.js",
+    "https://vela.luxalgo.com/_next/static/chunks/289yijirfcm3p.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2vhhfd3fzyvzk.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2onfc-18ch_7f.js",
+    "https://vela.luxalgo.com/_next/static/chunks/06q13ugass8h3.js",
+    "https://vela.luxalgo.com/_next/static/chunks/turbopack-2on13frkkmg_w.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2v2vz1322acac.js",
+    "https://vela.luxalgo.com/_next/static/chunks/3h_337jxv_q06.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1wu-tavzbm8_e.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2x0qkepzpcnbz.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1cpbydqtsgdjk.js",
+    "https://vela.luxalgo.com/_next/static/chunks/3oizq5-mc1px2.js",
+    "https://vela.luxalgo.com/_next/static/chunks/338eu3p8d_mjs.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0wrvr411g1-ys.js",
+    "https://vela.luxalgo.com/_next/static/chunks/03qa4mssezg33.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0pcognmywyt-c.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2uyy1hgj9m3u8.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2eidcktinm4fi.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2zeebv7f22bxn.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0f18pl0q614iy.js",
+    "https://vela.luxalgo.com/_next/static/chunks/29j_uc6kn06-7.js",
+    "https://vela.luxalgo.com/_next/static/chunks/3ccgly19vt7se.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2edv39ao25v2s.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1bnd3a5wda6uu.js",
+    "https://vela.luxalgo.com/_next/static/chunks/23ej2qvmyhhu8.js",
+    "https://vela.luxalgo.com/_next/static/chunks/26by4mq331856.js",
+    "https://vela.luxalgo.com/_next/static/chunks/35-dv74ic6cle.js",
+    "https://vela.luxalgo.com/_next/static/chunks/35_83elg32npl.js",
+    "https://vela.luxalgo.com/_next/static/chunks/3my_5x1o55sze.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2cntbzr3x7ku2.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0n_xzr0cxbq-7.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1_8nyf8vwbbyf.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1am_hivlm_d_l.js",
+    "https://vela.luxalgo.com/_next/static/chunks/37_mu1hiad5-4.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1akraqc9fwn25.js",
+    "https://vela.luxalgo.com/_next/static/chunks/13w7t2i1as29k.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0neov7nja2mx9.js",
+    "https://vela.luxalgo.com/_next/static/chunks/085ptngpsj7nr.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0ik1cwxn774rx.js",
+    "https://vela.luxalgo.com/_next/static/chunks/3hlzag675c3fe.js",
+    "https://vela.luxalgo.com/_next/static/chunks/2l-82ftuv0c4p.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1g5ne4-0eyvfc.js",
+    "https://vela.luxalgo.com/_next/static/chunks/3fv__7y2jwtwy.js",
+    "https://vela.luxalgo.com/_next/static/chunks/39cjjss75ii6e.js",
+    "https://vela.luxalgo.com/_next/static/chunks/1f7d-qilxwh9c.js",
+    "https://vela.luxalgo.com/_next/static/chunks/42_xx-it5-n3u.js",
+    "https://vela.luxalgo.com/_next/static/chunks/42m929vz05tac.js",
+    "https://vela.luxalgo.com/_next/static/chunks/29ltn-v8pahm-.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0bo037vi4j4x5.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0w-rd53ywv0w6.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0o-fwj2xsqdlt.js",
+    "https://vela.luxalgo.com/_next/static/chunks/13a0gnefb0531.js",
+    "https://vela.luxalgo.com/_next/static/chunks/3jao-uoh_1h0i.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0irgzrjl-n7jt.js",
+    "https://vela.luxalgo.com/_next/static/chunks/3zeqdakfh_33o.js",
+    "https://vela.luxalgo.com/_next/static/chunks/36-o0l1soum28.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0yilnopxdrrga.js",
+    "https://vela.luxalgo.com/_next/static/chunks/0x-6t60np6f5n.js"
+  ],
+  "sourceMatches": [
+    {
+      "script": "https://vela.luxalgo.com/_next/static/chunks/1cpbydqtsgdjk.js",
+      "scriptLength": 64535,
+      "matches": [
+        {
+          "signature": "timeframes",
+          "offset": 43407
+        },
+        {
+          "signature": "timeframes",
+          "offset": 49967
+        },
+        {
+          "signature": "timeframes",
+          "offset": 50072
+        }
+      ]
+    },
+    {
+      "script": "https://vela.luxalgo.com/_next/static/chunks/338eu3p8d_mjs.js",
+      "scriptLength": 27647,
+      "matches": [
+        {
+          "signature": "timeframes",
+          "offset": 20866
+        },
+        {
+          "signature": "timeframes",
+          "offset": 21166
+        }
+      ]
+    },
+    {
+      "script": "https://vela.luxalgo.com/_next/static/chunks/0pcognmywyt-c.js",
+      "scriptLength": 777340,
+      "matches": [
+        {
+          "signature": "Not a timeframe",
+          "offset": 264519
+        },
+        {
+          "signature": "Try 15",
+          "offset": 264536
+        },
+        {
+          "signature": "timeframes",
+          "offset": 6195
+        },
+        {
+          "signature": "timeframes",
+          "offset": 161967
+        },
+        {
+          "signature": "timeframes",
+          "offset": 378428
+        }
+      ]
+    },
+    {
+      "script": "https://vela.luxalgo.com/_next/static/chunks/39cjjss75ii6e.js",
+      "scriptLength": 49276,
+      "matches": [
+        {
+          "signature": "timeframes",
+          "offset": 45117
+        },
+        {
+          "signature": "timeframes",
+          "offset": 45142
+        }
+      ]
+    },
+    {
+      "script": "https://vela.luxalgo.com/_next/static/chunks/1f7d-qilxwh9c.js",
+      "scriptLength": 579827,
+      "matches": [
+        {
+          "signature": "timeframes",
+          "offset": 511760
+        }
+      ]
+    },
+    {
+      "script": "https://vela.luxalgo.com/_next/static/chunks/29ltn-v8pahm-.js",
+      "scriptLength": 32568,
+      "matches": [
+        {
+          "signature": "timeframes",
+          "offset": 13305
+        }
+      ]
+    },
+    {
+      "script": "https://vela.luxalgo.com/_next/static/chunks/36-o0l1soum28.js",
+      "scriptLength": 1111275,
+      "matches": [
+        {
+          "signature": "timeframes",
+          "offset": 525538
+        },
+        {
+          "signature": "timeframes",
+          "offset": 855301
+        },
+        {
+          "signature": "timeframes",
+          "offset": 1035811
+        }
+      ]
+    },
+    {
+      "script": "https://vela.luxalgo.com/_next/static/chunks/0yilnopxdrrga.js",
+      "scriptLength": 375768,
+      "matches": [
+        {
+          "signature": "vela-tq-input",
+          "offset": 150730
+        },
+        {
+          "signature": "vela-tq-input",
+          "offset": 151058
+        },
+        {
+          "signature": "vela-tq-input",
+          "offset": 151739
+        },
+        {
+          "signature": "Not a timeframe",
+          "offset": 151479
+        },
+        {
+          "signature": "timeframeQuick",
+          "offset": 151314
+        },
+        {
+          "signature": "timeframeQuick",
+          "offset": 151382
+        },
+        {
+          "signature": "timeframeQuick",
+          "offset": 151454
+        },
+        {
+          "signature": "supportedTimeframes",
+          "offset": 213717
+        },
+        {
+          "signature": "timeframes",
+          "offset": 62079
+        },
+        {
+          "signature": "timeframes",
+          "offset": 62115
+        },
+        {
+          "signature": "timeframes",
+          "offset": 64516
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "finalState": {
+    "timeframeText": "1m",
+    "visibleTimeframeDialogs": 0,
+    "quickEntryExists": true,
+    "scannedScripts": 60,
+    "scannedMegabytes": 6,
+    "endTime": "2026-11-28T02:11:53.263Z"
+  },
+  "safety": [
+    "No timeframe submitted.",
+    "No chart settings changed.",
+    "No menu clicks or keyboard events generated.",
+    "No trading or account API requests generated.",
+    "Only same-origin public JavaScript assets inspected.",
+    "No cookies, tokens, passwords or storage contents collected.",
+    "Only whitelisted market resource URL metadata collected."
+  ]
+}
