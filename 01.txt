@@ -1,0 +1,4477 @@
+{
+  "reportName": "VELA_TECHNICAL_AUDIT",
+  "version": "1.0",
+  "mode": "READ_ONLY",
+  "environment": {
+    "url": "https://vela.luxalgo.com/chart/uakinrtq1fgjq8wojvenhvk7",
+    "title": "BTCUSDT 60,216.64 · Vela by LuxAlgo",
+    "readyState": "complete",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "language": "en-US",
+    "timezone": "Asia/Tehran",
+    "viewport": {
+      "width": 1536,
+      "height": 703,
+      "devicePixelRatio": 1.25
+    },
+    "timestamp": "2026-11-28T01:55:23.107Z"
+  },
+  "scripts": [
+    {
+      "src": "https://www.googletagmanager.com/gtm.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/016rxhze2wpj3.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1fhkic09qp-oc.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0keymx22m6s6b.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/289yijirfcm3p.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2vhhfd3fzyvzk.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2onfc-18ch_7f.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/06q13ugass8h3.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/turbopack-2on13frkkmg_w.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2v2vz1322acac.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3h_337jxv_q06.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1wu-tavzbm8_e.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2x0qkepzpcnbz.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1cpbydqtsgdjk.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3oizq5-mc1px2.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/338eu3p8d_mjs.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0wrvr411g1-ys.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/03qa4mssezg33.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0pcognmywyt-c.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2uyy1hgj9m3u8.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2eidcktinm4fi.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2zeebv7f22bxn.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0f18pl0q614iy.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/29j_uc6kn06-7.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3ccgly19vt7se.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2edv39ao25v2s.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1bnd3a5wda6uu.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/23ej2qvmyhhu8.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/26by4mq331856.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/35-dv74ic6cle.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/35_83elg32npl.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3my_5x1o55sze.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2cntbzr3x7ku2.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0n_xzr0cxbq-7.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1_8nyf8vwbbyf.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1am_hivlm_d_l.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/37_mu1hiad5-4.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1akraqc9fwn25.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/13w7t2i1as29k.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0neov7nja2mx9.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/085ptngpsj7nr.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0ik1cwxn774rx.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3hlzag675c3fe.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2l-82ftuv0c4p.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1g5ne4-0eyvfc.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3fv__7y2jwtwy.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/39cjjss75ii6e.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1f7d-qilxwh9c.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/42_xx-it5-n3u.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/42m929vz05tac.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/29ltn-v8pahm-.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0bo037vi4j4x5.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0w-rd53ywv0w6.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0o-fwj2xsqdlt.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/13a0gnefb0531.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3jao-uoh_1h0i.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0irgzrjl-n7jt.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3zeqdakfh_33o.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/36-o0l1soum28.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0yilnopxdrrga.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0x-6t60np6f5n.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3uobr2gkkqhri.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1i838t0f4ith2.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2symsc3jcpppb.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3u63-wuznw1qy.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3oz177pzau8hi.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3y0_p-rzoaoai.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0-8cgc8epo8bc.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0oker1yawb_7u.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2ozjxzkqck7ab.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0ju1fdqoykuth.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2114hk3s18wgj.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0qcv7o64zi_84.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2vvxfb3pqo6oz.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0w9drapgrfwuk.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0isz1_p4sx0zl.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0qb92ywd6h4sh.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1a6klwy2piu2s.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1i45nqmawyrrv.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1cv2jfcbdlhts.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/093ukgztazssm.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3ijsisih_zkql.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3nhykjnxrox6l.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0r98n2pw9_56k.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1rmx-3anbpebj.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/11853wohdb8zg.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2jzvhboxuoa_-.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2ir555dp8owx-.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2c8n4gutus5hg.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1b_u5wvxh-ano.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0xjzmmr6fcocj.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3gno6am39twqq.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2n69qig9kz-u3.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2fnxx9xzup4st.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/002g19kxyb7vz.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1kgbhijouwglz.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2zhvwqmwgifqc.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2832k9o8-1ht2.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/329vaikk_5v3o.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "type": "classic",
+      "async": false,
+      "defer": false
+    },
+    {
+      "src": "https://j.luxalgo.com/static/exception-autocapture.js",
+      "type": "text/javascript",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/12f0xyxo6180v.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1-gxmqqp5cfm6.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3fgkp8kd2w58w.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/03sd8mz_xtgpq.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2rku3lztulco-.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/2_izi_wob5lzs.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1j3ozwqfozisy.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/43p9pv9ma6m7l.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/19siy7292gne5.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/1qgb5if-igrzt.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/3_24ds_fwl2ov.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/0o6-py4wz8zw6.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": null,
+      "type": "classic",
+      "async": false,
+      "defer": false
+    },
+    {
+      "src": null,
+      "type": "classic",
+      "async": false,
+      "defer": false
+    },
+    {
+      "src": null,
+      "type": "classic",
+      "async": false,
+      "defer": false
+    },
+    {
+      "src": "https://vela.luxalgo.com/_next/static/chunks/00gwrk93n8mva.js",
+      "type": "classic",
+      "async": true,
+      "defer": false
+    },
+    {
+      "src": null,
+      "type": "classic",
+      "async": false,
+      "defer": false
+    },
+    {
+      "src": null,
+      "type": "classic",
+      "async": false,
+      "defer": false
+    },
+    {
+      "src": null,
+      "type": "classic",
+      "async": true,
+      "defer": false
+    }
+  ],
+  "globalCandidates": [
+    {
+      "name": "WebGLTransformFeedback",
+      "type": "function",
+      "constructor": "Function",
+      "properties": []
+    },
+    {
+      "name": "IdentityProvider",
+      "type": "function",
+      "constructor": "Function",
+      "properties": [
+        "close",
+        "getUserInfo",
+        "resolve"
+      ]
+    },
+    {
+      "name": "__luxalgoFeatureFlags",
+      "type": "object",
+      "constructor": "Object",
+      "properties": [
+        "onboarding-v2",
+        "broker-connect",
+        "offer-region-blocked-brokers",
+        "indicator-templates",
+        "extend-runway",
+        "campaign-perks",
+        "massive-provider",
+        "lifecycle-emails",
+        "lifecycle-action-links",
+        "lifecycle-action-links-mailchimp-write",
+        "trader-summary",
+        "quant-chart-tools",
+        "backtest-simulation",
+        "backtest-propfirms",
+        "chart-events",
+        "journal-chart-tools",
+        "trading-panel",
+        "trading-live",
+        "trading-broker-release",
+        "trading-broker-halt",
+        "trading-prop-accounts",
+        "trade-copier",
+        "trading-broker-refusal-alerts",
+        "ai-indicators",
+        "premium-toolkits",
+        "legacy-plan",
+        "tradingview-remove-only",
+        "tradingview-indicators-page",
+        "vela-agents",
+        "broker-partners",
+        "sponsored-seats",
+        "chart-broker-picker",
+        "broker-connect-popup",
+        "broker-help",
+        "vendor-program"
+      ]
+    },
+    {
+      "name": "_Highcharts",
+      "type": "object",
+      "constructor": "Object",
+      "properties": [
+        "SVG_NS",
+        "product",
+        "version",
+        "win",
+        "doc",
+        "svg",
+        "pageLang",
+        "userAgent",
+        "isChrome",
+        "isFirefox",
+        "isMS",
+        "isSafari",
+        "isTouchDevice",
+        "isWebKit",
+        "deg2rad",
+        "marginNames",
+        "noop",
+        "supportsPassiveEvents",
+        "charts",
+        "composed",
+        "dateFormats",
+        "seriesTypes",
+        "symbolSizes",
+        "chartCount",
+        "Renderer",
+        "AST",
+        "Axis",
+        "Chart",
+        "Color",
+        "DataLabel",
+        "DataTable",
+        "DataTableCore",
+        "Fx",
+        "HTMLElement",
+        "Legend"
+      ]
+    },
+    {
+      "name": "Symbol(@luxalgo/vela-ui)",
+      "type": "object",
+      "constructor": null,
+      "properties": [
+        "icons@1",
+        "written-css@1",
+        "kit-text@1",
+        "component-defs@1",
+        "teardowns@1",
+        "open-popover@1",
+        "toasts@1",
+        "uid@1"
+      ]
+    },
+    {
+      "name": "Symbol(@luxalgo/vela-pro:railItems)",
+      "type": "object",
+      "constructor": "Map",
+      "properties": []
+    },
+    {
+      "name": "Symbol(@luxalgo/vela-pro:railItemListeners)",
+      "type": "object",
+      "constructor": "Set",
+      "properties": []
+    },
+    {
+      "name": "Symbol(@luxalgo/vela-pro:railHints)",
+      "type": "object",
+      "constructor": "Map",
+      "properties": []
+    }
+  ],
+  "timeframeControls": [
+    {
+      "tag": "DIV",
+      "id": "workspace-tab-main",
+      "className": "quant-workspace-tab group/tab relative mt-1 flex h-8 max-w-56 cursor-default items-start px-0.5 text-[13px] outline-hidden transition-colors duration-150 select-none focus-visible:",
+      "role": "tab",
+      "testId": null,
+      "ariaLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "title": "",
+      "text": "BTCUSDT 1m",
+      "rect": {
+        "width": 137,
+        "height": 32,
+        "x": 148,
+        "y": 4
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-topbar-tf",
+      "className": "vela-widget-tf-caret quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Timeframe — 1m",
+      "title": "",
+      "text": "1m",
+      "rect": {
+        "width": 52,
+        "height": 30,
+        "x": 177,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    }
+  ],
+  "visibleControls": [
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "cursor-pointer group/button inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Search chats",
+      "rect": {
+        "width": 28,
+        "height": 28,
+        "x": -79,
+        "y": 10
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "cursor-pointer group/button inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Toggle Sidebar",
+      "rect": {
+        "width": 28,
+        "height": 28,
+        "x": -49,
+        "y": 10
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_6qklcnvdb_",
+      "className": "peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-lg px-3 py-2 text-start ring-sidebar-ring outline-hidden transition-[width,height,padding]",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Strategies",
+      "rect": {
+        "width": 255,
+        "height": 36,
+        "x": -272,
+        "y": 88
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_7aklcnvdb_",
+      "className": "peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-lg px-3 py-2 text-start ring-sidebar-ring outline-hidden transition-[width,height,padding]",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Alerts",
+      "rect": {
+        "width": 255,
+        "height": 36,
+        "x": -272,
+        "y": 128
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_4_",
+      "className": "peer/menu-button group/menu-button flex w-full items-center gap-2 overflow-hidden rounded-lg py-2 text-start ring-sidebar-ring outline-hidden transition-[width,height,padding] grou",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "V villearta@gmail.com",
+      "rect": {
+        "width": 255,
+        "height": 56,
+        "x": -272,
+        "y": 639
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "cursor-pointer group/button inline-flex items-center justify-center border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-none sele",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Toggle Sidebar",
+      "rect": {
+        "width": 28,
+        "height": 28,
+        "x": 13,
+        "y": 4
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "DIV",
+      "id": "workspace-tab-main",
+      "className": "quant-workspace-tab group/tab relative mt-1 flex h-8 max-w-56 cursor-default items-start px-0.5 text-[13px] outline-hidden transition-colors duration-150 select-none focus-visible:",
+      "role": "tab",
+      "testId": null,
+      "ariaLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "title": "",
+      "text": "BTCUSDT 1m",
+      "rect": {
+        "width": 137,
+        "height": 32,
+        "x": 148,
+        "y": 4
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_j_",
+      "className": "mt-1 ms-1 flex size-7 shrink-0 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-foreground/[0.05] hover:text-foreground data-[popup-open]:bg-",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "New tab",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 28,
+        "height": 28,
+        "x": 295,
+        "y": 4
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_1ksmav9fj9cnvdb_",
+      "className": "quant-app-header-control inline-flex h-7 shrink-0 cursor-pointer items-center gap-1.5 px-2 text-[13px]",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Feedback",
+      "title": "",
+      "text": "Feedback",
+      "rect": {
+        "width": 111,
+        "height": 28,
+        "x": 1379,
+        "y": 4
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_o_",
+      "className": "inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full aria-expanded:ring-2 aria-expanded:ring-ring ms-2",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Account menu",
+      "title": "",
+      "text": "V",
+      "rect": {
+        "width": 24,
+        "height": 24,
+        "x": 1504,
+        "y": 6
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "_R_2kquav9fj9cnvdb_-chat-tab",
+      "className": "quant-panel-tab",
+      "role": "tab",
+      "testId": null,
+      "ariaLabel": "",
+      "title": "Chat",
+      "text": "Chat",
+      "rect": {
+        "width": 20,
+        "height": 28,
+        "x": 8,
+        "y": 41
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "_R_2kquav9fj9cnvdb_-chats-tab",
+      "className": "quant-panel-tab",
+      "role": "tab",
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "All chats",
+      "rect": {
+        "width": 20,
+        "height": 28,
+        "x": 30,
+        "y": 41
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_16_",
+      "className": "quant-panel-menu",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Quant options",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 20,
+        "height": 28,
+        "x": 12,
+        "y": 41
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_19_",
+      "className": "quant-panel-menu",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Hide Quant",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 20,
+        "height": 28,
+        "x": 34,
+        "y": 41
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_1h_",
+      "className": "quant-folder-pick",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Add this chat to a folder",
+      "title": "",
+      "text": "Add to folder",
+      "rect": {
+        "width": 26,
+        "height": 22,
+        "x": 9,
+        "y": 623
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "composer-commands-ticker-key",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Show commands",
+      "title": "",
+      "text": "/",
+      "rect": {
+        "width": 22,
+        "height": 22,
+        "x": 13,
+        "y": 623
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_6aphmkquav9fj9cnvdb_",
+      "className": "flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-full bg-foreground/10 text-foreground transition-colors outline-none hover:bg-foreground/15 data-popup-open:",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Add attachments and tools",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 24,
+        "height": 24,
+        "x": 12,
+        "y": 662
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_3liphmkquav9fj9cnvdb_",
+      "className": "flex size-8 shrink-0 items-center justify-center rounded-[var(--composer-control-radius,9999px)]! bg-foreground transition-colors cursor-pointer hover:bg-foreground/90",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Start voice input",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 44,
+        "y": 658
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-quick-actions-main",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Try Brainstorm",
+      "title": "",
+      "text": "Try My chart Try Indicator Try Strategy Try Backtest agent loop Try Fix my code Try From a screensho",
+      "rect": {
+        "width": 19,
+        "height": 38,
+        "x": 12,
+        "y": 677
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_2f_",
+      "className": "quant-quick-actions-more",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "All quick actions",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 38,
+        "height": 38,
+        "x": 31,
+        "y": 677
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-widget-symbol quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "BTCUSDT",
+      "rect": {
+        "width": 119,
+        "height": 30,
+        "x": 9,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-tool-vela-widget-compare",
+      "className": "vela-widget-tool vela-widget-compare quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Compare or add symbol",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 30,
+        "x": 132,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-topbar-tf",
+      "className": "vela-widget-tf-caret quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Timeframe — 1m",
+      "title": "",
+      "text": "1m",
+      "rect": {
+        "width": 52,
+        "height": 30,
+        "x": 177,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-topbar-style",
+      "className": "vela-widget-style quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Chart style — Candles",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 34,
+        "height": 30,
+        "x": 242,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-topbar-layout",
+      "className": "vela-widget-style quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Layout — 1",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 34,
+        "height": 30,
+        "x": 288,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-widget-action-left quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Indicators",
+      "rect": {
+        "width": 102,
+        "height": 30,
+        "x": 335,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vlx-il-fav-caret quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Favorite indicators",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 18,
+        "height": 30,
+        "x": 435,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-action-quant:indicator-templates.open",
+      "className": "vela-widget-action-left quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Indicator Templates",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 34,
+        "height": 30,
+        "x": 457,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-widget-action-left quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Replay",
+      "rect": {
+        "width": 83,
+        "height": 30,
+        "x": 499,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-tool-vela-widget-undo",
+      "className": "vela-widget-tool vela-widget-undo quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Undo",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 30,
+        "x": 595,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-tool-vela-widget-redo",
+      "className": "vela-widget-tool vela-widget-redo quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Redo",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 30,
+        "x": 631,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "tooltip:vela-tooltip-34:trigger",
+      "className": "vela-bb-range quant-bb-layouts quant-topbar-layouts quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Focus",
+      "title": "",
+      "text": "Focus",
+      "rect": {
+        "width": 93,
+        "height": 30,
+        "x": 1160,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "tooltip:vela-tooltip-35:trigger",
+      "className": "vela-bb-range quant-bb-share quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Share workspace",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 30,
+        "height": 30,
+        "x": 1257,
+        "y": 40
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "tooltip:vela-tooltip-76:trigger",
+      "className": "vela-bb-range quant-bb-full-screen quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Full screen",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 28,
+        "height": 24,
+        "x": 1293,
+        "y": 43
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "tooltip:vela-tooltip-32:trigger",
+      "className": "lux-broker-button quant-chrome-hover-row",
+      "role": null,
+      "testId": "broker-button",
+      "ariaLabel": "Trade, Paper. Account: Paper Trading by LuxAlgo · Paper",
+      "title": "",
+      "text": "Trade Paper",
+      "rect": {
+        "width": 135,
+        "height": 28,
+        "x": 1341,
+        "y": 41
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-panel-toggle",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Show Quant",
+      "title": "",
+      "text": "Quant",
+      "rect": {
+        "width": 40,
+        "height": 44,
+        "x": -1,
+        "y": 81
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-btn",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Cursor",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 139
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-icon",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Lines",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 190
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-arrow",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Lines — more",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 12,
+        "height": 38,
+        "x": 25,
+        "y": 190
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-icon",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Fibonacci",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 232
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-arrow",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Fibonacci — more",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 12,
+        "height": 38,
+        "x": 25,
+        "y": 232
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-icon",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Patterns",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 274
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-arrow",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Patterns — more",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 12,
+        "height": 38,
+        "x": 25,
+        "y": 274
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-icon",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Measurements",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 316
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-arrow",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Measurements — more",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 12,
+        "height": 38,
+        "x": 25,
+        "y": 316
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-icon",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Shapes",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 358
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-arrow",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Shapes — more",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 12,
+        "height": 38,
+        "x": 25,
+        "y": 358
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-icon",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Text",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 400
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-arrow",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Text — more",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 12,
+        "height": 38,
+        "x": 25,
+        "y": 400
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-icon",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Icons",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 442
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-arrow",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Icons — more",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 12,
+        "height": 38,
+        "x": 25,
+        "y": 442
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-btn",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Capture area for Quant",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 493
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-btn",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Measure",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 535
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-btn",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Eraser (click/drag to delete)",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 577
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-icon",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Magnet snap",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 619
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-arrow",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Magnet snap — more",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 12,
+        "height": 38,
+        "x": 25,
+        "y": 619
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-btn",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Stay in drawing mode",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 661
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-btn",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Sync drawings on all charts",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 38,
+        "x": 1,
+        "y": 703
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-dtb-btn vela-dtb-collapse",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Collapse toolbar",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 36,
+        "height": 30,
+        "x": 1,
+        "y": 745
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-ind-fold",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Hide indicator legend",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 30,
+        "height": 22,
+        "x": 63,
+        "y": 137
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "1D",
+      "rect": {
+        "width": 35,
+        "height": 30,
+        "x": 61,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "7D",
+      "rect": {
+        "width": 35,
+        "height": 30,
+        "x": 98,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "1M",
+      "rect": {
+        "width": 36,
+        "height": 30,
+        "x": 134,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "3M",
+      "rect": {
+        "width": 36,
+        "height": 30,
+        "x": 172,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "6M",
+      "rect": {
+        "width": 36,
+        "height": 30,
+        "x": 210,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "YTD",
+      "rect": {
+        "width": 44,
+        "height": 30,
+        "x": 248,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "1Y",
+      "rect": {
+        "width": 34,
+        "height": 30,
+        "x": 294,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "5Y",
+      "rect": {
+        "width": 34,
+        "height": 30,
+        "x": 330,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "vela-bb-range quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "ALL",
+      "rect": {
+        "width": 43,
+        "height": 30,
+        "x": 366,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "vela-bb-tz",
+      "className": "vela-bb-tz quant-chrome-hover-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Time zone",
+      "title": "",
+      "text": "01:55:23 UTC",
+      "rect": {
+        "width": 103,
+        "height": 30,
+        "x": 1373,
+        "y": 669
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_1o_",
+      "className": "inline-flex shrink-0 cursor-grab items-center justify-center text-muted-foreground transition-colors hover:text-foreground active:cursor-grabbing size-8 rounded-lg hover:bg-muted",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Drag Journal into the workspace",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 1492,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_1kequav9fj9cnvdb_",
+      "className": "flex h-8 min-w-0 max-w-full items-center gap-2 rounded-lg px-2 text-start text-[13px] font-semibold text-foreground transition-[background-color,transform] duration-150 hover:bg-mu",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Switch journal account",
+      "title": "",
+      "text": "All accounts",
+      "rect": {
+        "width": 16,
+        "height": 32,
+        "x": 1526,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_1mequav9fj9cnvdb_",
+      "className": "inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground disabled:opacity-50",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Refresh journal",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 1528,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_1oequav9fj9cnvdb_",
+      "className": "inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Add trade",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 1562,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_33_",
+      "className": "inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Add trade on chart",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 1596,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_35_",
+      "className": "inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Add note on chart",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 1630,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_1sequav9fj9cnvdb_",
+      "className": "inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Maximize journal",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 1664,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_1uequav9fj9cnvdb_",
+      "className": "inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Close journal",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 1698,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "cursor-pointer group/button inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding font-medium whitespace-nowrap transition-all outline-none sel",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Add account",
+      "rect": {
+        "width": 113,
+        "height": 28,
+        "x": 1451,
+        "y": 465
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "cursor-pointer group/button inline-flex shrink-0 items-center justify-center border bg-clip-padding font-medium whitespace-nowrap transition-all outline-none select-none focus-visi",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Bring trades from TradingView",
+      "rect": {
+        "width": 194,
+        "height": 28,
+        "x": 1411,
+        "y": 501
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_8l_",
+      "className": "inline-flex shrink-0 cursor-grab items-center justify-center text-muted-foreground transition-colors hover:text-foreground active:cursor-grabbing size-6 rounded-md hover:bg-backgro",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Drag Tables into the workspace",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 24,
+        "height": 24,
+        "x": 1489,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_r_8n_",
+      "className": "inline-flex size-6 shrink-0 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-background hover:text-foreground",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Close Tables",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 24,
+        "height": 24,
+        "x": 1537,
+        "y": 44
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "base-ui-_R_6cuav9fj9cnvdb_",
+      "className": "quant-side-rail-corner",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Screenshot",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 32,
+        "height": 32,
+        "x": 1494,
+        "y": 39
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Watchlist",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 81
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Alerts",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 123
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Order panel",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 165
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Order book",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 207
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Journal",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 249
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Calendar",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 291
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Pine editor",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 342
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Reports",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 384
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Object tree",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 497
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Data window",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 539
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Tables",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 581
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Trading panel",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 626
+      },
+      "inputType": null,
+      "placeholder": null
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "className": "quant-side-rail-row",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "Chart settings",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 51,
+        "height": 38,
+        "x": 1485,
+        "y": 665
+      },
+      "inputType": null,
+      "placeholder": null
+    }
+  ],
+  "canvases": [
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": "application",
+      "testId": null,
+      "ariaLabel": "Interactive price chart. Use Left/Right arrows to move between bars, Shift+Arrow to pan, plus/minus to zoom, Home/End to jump, 0 to reset.",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      },
+      "canvasWidth": 1789,
+      "canvasHeight": 736,
+      "parent": {
+        "tag": "DIV",
+        "id": "",
+        "className": "",
+        "role": null,
+        "testId": null,
+        "ariaLabel": "",
+        "title": "",
+        "text": "Volume 1.14 %R -6.72",
+        "rect": {
+          "width": 1431,
+          "height": 589,
+          "x": 53,
+          "y": 75
+        }
+      }
+    }
+  ],
+  "chartContainers": [
+    {
+      "tag": "DIV",
+      "id": "workspace-tab-stage",
+      "className": "group/stage relative flex h-full min-w-0 [&[data-resizing]_*]:select-none",
+      "role": "tabpanel",
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "BTCUSDT 1m Indicators Replay Focus Trade Paper Quant Volume 1.14 %R -6.72 BTCUSDT · 1m BTCUSDT · BIN",
+      "rect": {
+        "width": 1483,
+        "height": 667,
+        "x": 1,
+        "y": 36
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "quant-chart-stack relative isolate flex min-h-0 min-w-0 flex-1 overflow-hidden",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "BTCUSDT 1m Indicators Replay Focus Trade Paper Quant Volume 1.14 %R -6.72 BTCUSDT · 1m BTCUSDT · BIN",
+      "rect": {
+        "width": 1483,
+        "height": 667,
+        "x": 1,
+        "y": 36
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "quant-chart-chrome isolate min-h-0 min-w-0 flex-1 overflow-hidden",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "BTCUSDT 1m Indicators Replay Focus Trade Paper Quant Volume 1.14 %R -6.72 BTCUSDT · 1m BTCUSDT · BIN",
+      "rect": {
+        "width": 1483,
+        "height": 667,
+        "x": 1,
+        "y": 36
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "vela-workspace vela-ui quant-vela-theme",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "BTCUSDT 1m Indicators Replay Focus Trade Paper Quant Volume 1.14 %R -6.72 BTCUSDT · 1m BTCUSDT · BIN",
+      "rect": {
+        "width": 1483,
+        "height": 667,
+        "x": 1,
+        "y": 36
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "vela-ws-main",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Volume 1.14 %R -6.72 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,199.29 H 60,216.64 L 60,199.28 C 60,21",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "vela-ws-grid",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Volume 1.14 %R -6.72 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,199.29 H 60,216.64 L 60,199.28 C 60,21",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "vela-cell vela-has-statusline",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "Volume 1.14 %R -6.72 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,199.29 H 60,216.64 L 60,199.28 C 60,21",
+      "rect": {
+        "width": 1431,
+        "height": 589,
+        "x": 53,
+        "y": 75
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "vela-watermark",
+      "role": null,
+      "testId": null,
+      "ariaLabel": "",
+      "title": "",
+      "text": "BTCUSDT · 1m",
+      "rect": {
+        "width": 1367,
+        "height": 426,
+        "x": 53,
+        "y": 75
+      }
+    }
+  ],
+  "resources": [
+    {
+      "url": "https://vela.luxalgo.com/api/assistant/models",
+      "initiator": "fetch",
+      "durationMs": 275,
+      "transferSize": 5331
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/trading-profile",
+      "initiator": "fetch",
+      "durationMs": 483,
+      "transferSize": 422
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/workspaces",
+      "initiator": "fetch",
+      "durationMs": 438,
+      "transferSize": 450
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/indicator-templates",
+      "initiator": "fetch",
+      "durationMs": 408,
+      "transferSize": 331
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/journal",
+      "initiator": "fetch",
+      "durationMs": 406,
+      "transferSize": 413
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/journal/trades",
+      "initiator": "fetch",
+      "durationMs": 491,
+      "transferSize": 397
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/positions",
+      "initiator": "fetch",
+      "durationMs": 475,
+      "transferSize": 348
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/orders",
+      "initiator": "fetch",
+      "durationMs": 458,
+      "transferSize": 328
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/settings",
+      "initiator": "fetch",
+      "durationMs": 429,
+      "transferSize": 397
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/brokerage",
+      "initiator": "fetch",
+      "durationMs": 431,
+      "transferSize": 366
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/brokerage/release",
+      "initiator": "fetch",
+      "durationMs": 300,
+      "transferSize": 444
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/paper",
+      "initiator": "fetch",
+      "durationMs": 486,
+      "transferSize": 545
+    },
+    {
+      "url": "https://vela.luxalgo.com/sounds/fill.mp3",
+      "initiator": "fetch",
+      "durationMs": 217,
+      "transferSize": 300
+    },
+    {
+      "url": "https://vela.luxalgo.com/sounds/refused.mp3",
+      "initiator": "fetch",
+      "durationMs": 223,
+      "transferSize": 300
+    },
+    {
+      "url": "https://vela.luxalgo.com/sounds/move.mp3",
+      "initiator": "fetch",
+      "durationMs": 238,
+      "transferSize": 300
+    },
+    {
+      "url": "https://vela.luxalgo.com/sounds/cancel.mp3",
+      "initiator": "fetch",
+      "durationMs": 289,
+      "transferSize": 300
+    },
+    {
+      "url": "https://vela.luxalgo.com/sounds/alert.mp3",
+      "initiator": "fetch",
+      "durationMs": 290,
+      "transferSize": 300
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/journal/overview",
+      "initiator": "fetch",
+      "durationMs": 475,
+      "transferSize": 762
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/journal/notes",
+      "initiator": "fetch",
+      "durationMs": 533,
+      "transferSize": 406
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/token",
+      "initiator": "fetch",
+      "durationMs": 434,
+      "transferSize": 1024
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/12f0xyxo6180v.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/1-gxmqqp5cfm6.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/3fgkp8kd2w58w.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/03sd8mz_xtgpq.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/2rku3lztulco-.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/2_izi_wob5lzs.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/payments/customer",
+      "initiator": "fetch",
+      "durationMs": 328,
+      "transferSize": 365
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/assistant/usage",
+      "initiator": "fetch",
+      "durationMs": 416,
+      "transferSize": 656
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/whats-new",
+      "initiator": "fetch",
+      "durationMs": 410,
+      "transferSize": 3709
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/terms-acceptance",
+      "initiator": "fetch",
+      "durationMs": 412,
+      "transferSize": 340
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/assistant/chat-folders",
+      "initiator": "fetch",
+      "durationMs": 819,
+      "transferSize": 329
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/assistant/included-usage",
+      "initiator": "fetch",
+      "durationMs": 415,
+      "transferSize": 419
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/assistant/quant/composer-suggestions",
+      "initiator": "fetch",
+      "durationMs": 821,
+      "transferSize": 4701
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/watchlists",
+      "initiator": "fetch",
+      "durationMs": 416,
+      "transferSize": 716
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/chart-preferences",
+      "initiator": "fetch",
+      "durationMs": 409,
+      "transferSize": 353
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/chart-settings-templates",
+      "initiator": "fetch",
+      "durationMs": 821,
+      "transferSize": 331
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/indicator-settings-templates",
+      "initiator": "fetch",
+      "durationMs": 413,
+      "transferSize": 331
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/backtest-loops/active",
+      "initiator": "fetch",
+      "durationMs": 827,
+      "transferSize": 327
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/product-activity",
+      "initiator": "fetch",
+      "durationMs": 817,
+      "transferSize": 340
+    },
+    {
+      "url": "https://vela.luxalgo.com/account/usage",
+      "initiator": "fetch",
+      "durationMs": 3826,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/live/grants",
+      "initiator": "fetch",
+      "durationMs": 679,
+      "transferSize": 328
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/payments/subscriptions/active",
+      "initiator": "fetch",
+      "durationMs": 667,
+      "transferSize": 756
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/brokerage",
+      "initiator": "fetch",
+      "durationMs": 678,
+      "transferSize": 366
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/orders",
+      "initiator": "fetch",
+      "durationMs": 670,
+      "transferSize": 328
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/journal/trades",
+      "initiator": "fetch",
+      "durationMs": 643,
+      "transferSize": 395
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/trading/auto-approve",
+      "initiator": "fetch",
+      "durationMs": 603,
+      "transferSize": 355
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/workspaces/uakinrtq1fgjq8wojvenhvk7",
+      "initiator": "fetch",
+      "durationMs": 616,
+      "transferSize": 3183
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/live/work",
+      "initiator": "fetch",
+      "durationMs": 559,
+      "transferSize": 378
+    },
+    {
+      "url": "https://vela.luxalgo.com/symbol-logos/cryptos/BTC.png",
+      "initiator": "img",
+      "durationMs": 78,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/indicator-favorites",
+      "initiator": "fetch",
+      "durationMs": 547,
+      "transferSize": 331
+    },
+    {
+      "url": "https://www.google.com/s2/favicons",
+      "initiator": "img",
+      "durationMs": 291,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/1j3ozwqfozisy.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/43p9pv9ma6m7l.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/paper",
+      "initiator": "fetch",
+      "durationMs": 521,
+      "transferSize": 545
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/settings",
+      "initiator": "fetch",
+      "durationMs": 470,
+      "transferSize": 397
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/trading/positions",
+      "initiator": "fetch",
+      "durationMs": 430,
+      "transferSize": 348
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/markets/public-get-ticker-news",
+      "initiator": "fetch",
+      "durationMs": 239,
+      "transferSize": 4323
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/markets/economic-events",
+      "initiator": "fetch",
+      "durationMs": 464,
+      "transferSize": 13473
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 305,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 306,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 307,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 307,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 307,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 308,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 309,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 309,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 310,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 312,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 312,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 313,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/info",
+      "initiator": "fetch",
+      "durationMs": 303,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/symbols",
+      "initiator": "fetch",
+      "durationMs": 431,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/symbol-logos/cryptos/BTC.png",
+      "initiator": "img",
+      "durationMs": 82,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/account/toolkits-token",
+      "initiator": "fetch",
+      "durationMs": 535,
+      "transferSize": 1050
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance.us/symbols",
+      "initiator": "fetch",
+      "durationMs": 450,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/coinbase/symbols",
+      "initiator": "fetch",
+      "durationMs": 450,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/hyperliquid/symbols",
+      "initiator": "fetch",
+      "durationMs": 467,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/bybit/symbols",
+      "initiator": "fetch",
+      "durationMs": 538,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/okx/symbols",
+      "initiator": "fetch",
+      "durationMs": 1282,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/edgx/symbols",
+      "initiator": "fetch",
+      "durationMs": 1881,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fx/symbols",
+      "initiator": "fetch",
+      "durationMs": 1282,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/commodities/symbols",
+      "initiator": "fetch",
+      "durationMs": 1282,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fred/symbols",
+      "initiator": "fetch",
+      "durationMs": 1283,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/economics/symbols",
+      "initiator": "fetch",
+      "durationMs": 1283,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles",
+      "initiator": "fetch",
+      "durationMs": 1284,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles",
+      "initiator": "fetch",
+      "durationMs": 1808,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles",
+      "initiator": "fetch",
+      "durationMs": 1285,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles",
+      "initiator": "fetch",
+      "durationMs": 1960,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/alert-rules",
+      "initiator": "fetch",
+      "durationMs": 837,
+      "transferSize": 373
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/assistant/validate-code",
+      "initiator": "fetch",
+      "durationMs": 767,
+      "transferSize": 354
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/19siy7292gne5.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/1qgb5if-igrzt.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/3_24ds_fwl2ov.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/1p0jubahc-zvi.css",
+      "initiator": "other",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/payments/subscriptions/active",
+      "initiator": "fetch",
+      "durationMs": 924,
+      "transferSize": 756
+    },
+    {
+      "url": "https://vela.luxalgo.com/symbol-logos/cryptos/XRP.png",
+      "initiator": "img",
+      "durationMs": 58,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/symbol-logos/etfs/SPY.png",
+      "initiator": "img",
+      "durationMs": 57,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/symbol-logos/etfs/QQQ.png",
+      "initiator": "img",
+      "durationMs": 58,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/symbol-logos/etfs/IWM.png",
+      "initiator": "img",
+      "durationMs": 747,
+      "transferSize": 0
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/pine/scripts",
+      "initiator": "fetch",
+      "durationMs": 515,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/markets/ticker-news-events",
+      "initiator": "fetch",
+      "durationMs": 977,
+      "transferSize": 71470
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/chart-sessions/mine",
+      "initiator": "fetch",
+      "durationMs": 568,
+      "transferSize": 330
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/markets/ticker-news-events",
+      "initiator": "fetch",
+      "durationMs": 952,
+      "transferSize": 152788
+    },
+    {
+      "url": "https://vela.luxalgo.com/symbol-logos/cryptos/BTC.png",
+      "initiator": "img",
+      "durationMs": 12,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/agents/peek/status",
+      "initiator": "fetch",
+      "durationMs": 743,
+      "transferSize": 355
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/markets/ticker-news-events",
+      "initiator": "fetch",
+      "durationMs": 1146,
+      "transferSize": 152902
+    },
+    {
+      "url": "https://j.luxalgo.com/e/",
+      "initiator": "fetch",
+      "durationMs": 214,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/_next/static/chunks/0o6-py4wz8zw6.js",
+      "initiator": "script",
+      "durationMs": 0,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/symbol-logos/cryptos/BTC.png",
+      "initiator": "img",
+      "durationMs": 443,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/workspaces/uakinrtq1fgjq8wojvenhvk7",
+      "initiator": "fetch",
+      "durationMs": 811,
+      "transferSize": 364
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/vela/activity",
+      "initiator": "fetch",
+      "durationMs": 519,
+      "transferSize": 326
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/workspaces",
+      "initiator": "fetch",
+      "durationMs": 680,
+      "transferSize": 451
+    },
+    {
+      "url": "https://j.luxalgo.com/e/",
+      "initiator": "fetch",
+      "durationMs": 18,
+      "transferSize": 0
+    },
+    {
+      "url": "https://j.luxalgo.com/e/",
+      "initiator": "fetch",
+      "durationMs": 9,
+      "transferSize": 0
+    },
+    {
+      "url": "https://vela.luxalgo.com/draft-indicator-library/index.html",
+      "initiator": "iframe",
+      "durationMs": 331,
+      "transferSize": 300
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/vela/snapshot",
+      "initiator": "fetch",
+      "durationMs": 462,
+      "transferSize": 326
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/workspaces/uakinrtq1fgjq8wojvenhvk7",
+      "initiator": "fetch",
+      "durationMs": 589,
+      "transferSize": 364
+    },
+    {
+      "url": "https://vela.luxalgo.com/api/quant/workspaces",
+      "initiator": "fetch",
+      "durationMs": 370,
+      "transferSize": 451
+    },
+    {
+      "url": "https://j.luxalgo.com/e/",
+      "initiator": "fetch",
+      "durationMs": 5,
+      "transferSize": 0
+    },
+    {
+      "url": "https://j.luxalgo.com/e/",
+      "initiator": "fetch",
+      "durationMs": 5,
+      "transferSize": 0
+    }
+  ],
+  "frames": [
+    {
+      "src": "https://www.googletagmanager.com/ns.html",
+      "title": "",
+      "width": 0,
+      "height": 0
+    },
+    {
+      "src": "https://vela.luxalgo.com/draft-indicator-library/index.html",
+      "title": "Library and concepts",
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "moduleHints": [
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/cryptos/BTC.png"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/cryptos/ETH.png"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/cryptos/SOL.png"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/cryptos/BNB.png"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/cryptos/DOGE.png"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/stocks/NVDA.png"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/stocks/AAPL.png"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/stocks/TSLA.png"
+    },
+    {
+      "rel": "preload",
+      "as": "image",
+      "href": "https://vela.luxalgo.com/symbol-logos/commodities/XAU.png"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "href": "https://vela.luxalgo.com/_next/static/chunks/00gwrk93n8mva.js"
+    },
+    {
+      "rel": "preload",
+      "as": "font",
+      "href": "https://vela.luxalgo.com/_next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "font",
+      "href": "https://vela.luxalgo.com/_next/static/media/Aeonik_Bold-s.p.3175q9_nblwb4.woff2"
+    },
+    {
+      "rel": "preload",
+      "as": "font",
+      "href": "https://vela.luxalgo.com/_next/static/media/Aeonik_Regular-s.p.2xezqyljvrc90.woff2"
+    }
+  ],
+  "rendering": {
+    "canvasCount": 26,
+    "svgCount": 289,
+    "webglContextProbe": false,
+    "note": "No new rendering contexts were created."
+  },
+  "limitations": [
+    "No cookies, passwords, tokens or storage values collected.",
+    "No input values or request payloads collected.",
+    "No chart settings changed.",
+    "No API requests or WebSocket connections created.",
+    "Existing WebSocket sessions are not directly enumerated.",
+    "Cross-origin iframe internals are not inspected."
+  ]
+}
