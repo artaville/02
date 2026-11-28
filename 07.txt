@@ -1,0 +1,554 @@
+{
+  "reportName": "VELA_PERPETUAL_CHART_LAB",
+  "version": "1.7",
+  "started": "2026-11-28T02:31:51.765Z",
+  "finished": "2026-11-28T02:32:52.493Z",
+  "originalMarket": {
+    "symbol": "binance:BTCUSDT",
+    "timeframe": "1",
+    "bars": 5000
+  },
+  "currentMarket": {
+    "symbol": "binanceperp:BTCUSDT.P",
+    "timeframe": "10S",
+    "requestedTimeframe": "10S",
+    "market": {
+      "symbol": "binanceperp:BTCUSDT.P",
+      "provider": "binanceperp",
+      "timeframe": "10S",
+      "bars": 5000,
+      "offline": false
+    }
+  },
+  "provider": {
+    "registered": true,
+    "name": "binanceperp",
+    "displayName": "Binance USD-M Perpetual",
+    "symbol": "binanceperp:BTCUSDT.P",
+    "supportedTimeframes": [
+      "1S",
+      "5S",
+      "10S",
+      "15S",
+      "20S",
+      "30S",
+      "45S"
+    ],
+    "metadata": {
+      "ticker": "BTCUSDT.P",
+      "tickerid": "BINANCE:BTCUSDT.P",
+      "prefix": "BINANCE",
+      "description": "BTC / USDT Perpetual",
+      "type": "futures",
+      "basecurrency": "BTC",
+      "currency": "USDT",
+      "mintick": 0.1,
+      "pricescale": 10,
+      "timezone": "Etc/UTC",
+      "session": "24x7",
+      "volume": true,
+      "ohlc": true,
+      "timeframes": {
+        "finest": "1S",
+        "default": "1S",
+        "list": [
+          "1S",
+          "5S",
+          "10S",
+          "15S",
+          "20S",
+          "30S",
+          "45S"
+        ]
+      }
+    }
+  },
+  "history": [
+    {
+      "time": "2026-11-28T02:31:54.619Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500
+      },
+      "durationMs": 923,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:31:55.556Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795831609999
+      },
+      "durationMs": 843,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:31:56.407Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795830109999
+      },
+      "durationMs": 772,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:31:57.326Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 500,
+        "endTime": 1795828609999
+      },
+      "durationMs": 842,
+      "rows": 500
+    },
+    {
+      "time": "2026-11-28T02:31:57.416Z",
+      "type": "getBars-result",
+      "ticker": "BTCUSDT.P",
+      "timeframe": "1S",
+      "range": {
+        "limit": 5000
+      },
+      "rawCount": 5000,
+      "outputCount": 5000,
+      "firstTime": 1795828110000,
+      "lastTime": 1795833109000,
+      "sample": [
+        {
+          "time": 1795833107000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.6,
+          "volume": 0.007
+        },
+        {
+          "time": 1795833108000,
+          "open": 60073.6,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.5,
+          "volume": 0.387
+        },
+        {
+          "time": 1795833109000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.6,
+          "volume": 0.05
+        }
+      ]
+    },
+    {
+      "time": "2026-11-28T02:31:59.580Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "startTime": 1795833109000,
+        "limit": 14
+      },
+      "durationMs": 397,
+      "rows": 6
+    },
+    {
+      "time": "2026-11-28T02:31:59.580Z",
+      "type": "getBars-result",
+      "ticker": "BTCUSDT.P",
+      "timeframe": "1S",
+      "range": {
+        "from": 1795833109000,
+        "limit": 14
+      },
+      "rawCount": 6,
+      "outputCount": 6,
+      "firstTime": 1795833109000,
+      "lastTime": 1795833114000,
+      "sample": [
+        {
+          "time": 1795833112000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.5,
+          "volume": 0.113
+        },
+        {
+          "time": 1795833113000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.6,
+          "volume": 0.034
+        },
+        {
+          "time": 1795833114000,
+          "open": 60073.5,
+          "high": 60073.5,
+          "low": 60073.5,
+          "close": 60073.5,
+          "volume": 0.001
+        }
+      ]
+    },
+    {
+      "time": "2026-11-28T02:32:06.453Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500
+      },
+      "durationMs": 559,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:07.136Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795831619999
+      },
+      "durationMs": 579,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:07.758Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795830119999
+      },
+      "durationMs": 544,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:08.632Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795828619999
+      },
+      "durationMs": 776,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:09.221Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795827119999
+      },
+      "durationMs": 506,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:09.330Z",
+      "type": "getBars-result",
+      "ticker": "BTCUSDT.P",
+      "timeframe": "5S",
+      "range": {
+        "limit": 5000
+      },
+      "rawCount": 7500,
+      "outputCount": 1500,
+      "firstTime": 1795825620000,
+      "lastTime": 1795833115000,
+      "sample": [
+        {
+          "time": 1795833105000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.6,
+          "volume": 0.525
+        },
+        {
+          "time": 1795833110000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.5,
+          "volume": 0.22
+        },
+        {
+          "time": 1795833115000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.6,
+          "volume": 1.292
+        }
+      ]
+    },
+    {
+      "time": "2026-11-28T02:32:11.202Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "startTime": 1795833115000,
+        "limit": 30
+      },
+      "durationMs": 410,
+      "rows": 10
+    },
+    {
+      "time": "2026-11-28T02:32:11.202Z",
+      "type": "getBars-result",
+      "ticker": "BTCUSDT.P",
+      "timeframe": "5S",
+      "range": {
+        "from": 1795833115000,
+        "limit": 6
+      },
+      "rawCount": 10,
+      "outputCount": 2,
+      "firstTime": 1795833115000,
+      "lastTime": 1795833120000,
+      "sample": [
+        {
+          "time": 1795833115000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.6,
+          "volume": 1.292
+        },
+        {
+          "time": 1795833120000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.5,
+          "volume": 0.511
+        }
+      ]
+    },
+    {
+      "time": "2026-11-28T02:32:26.709Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500
+      },
+      "durationMs": 528,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:27.589Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795831636999
+      },
+      "durationMs": 798,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:28.180Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795830136999
+      },
+      "durationMs": 521,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:28.986Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795828636999
+      },
+      "durationMs": 727,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:29.578Z",
+      "endpoint": "continuousKlines",
+      "status": 200,
+      "params": {
+        "limit": 1500,
+        "endTime": 1795827136999
+      },
+      "durationMs": 520,
+      "rows": 1500
+    },
+    {
+      "time": "2026-11-28T02:32:29.670Z",
+      "type": "getBars-result",
+      "ticker": "BTCUSDT.P",
+      "timeframe": "10S",
+      "range": {
+        "limit": 5000
+      },
+      "rawCount": 7500,
+      "outputCount": 751,
+      "firstTime": 1795825630000,
+      "lastTime": 1795833130000,
+      "sample": [
+        {
+          "time": 1795833110000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60073.5,
+          "close": 60073.6,
+          "volume": 1.512
+        },
+        {
+          "time": 1795833120000,
+          "open": 60073.5,
+          "high": 60073.6,
+          "low": 60064.7,
+          "close": 60064.7,
+          "volume": 4.408
+        },
+        {
+          "time": 1795833130000,
+          "open": 60064.8,
+          "high": 60064.8,
+          "low": 60064.7,
+          "close": 60064.8,
+          "volume": 1.55
+        }
+      ]
+    }
+  ],
+  "live": [
+    {
+      "timeframe": "1S",
+      "seconds": 1,
+      "opened": false,
+      "messages": 14,
+      "updates": 14,
+      "closedBars": 7,
+      "reconnects": 1,
+      "lastMessage": "2026-11-28T02:32:05.506Z",
+      "errors": []
+    },
+    {
+      "timeframe": "5S",
+      "seconds": 5,
+      "opened": false,
+      "messages": 36,
+      "updates": 36,
+      "closedBars": 0,
+      "reconnects": 1,
+      "lastMessage": "2026-11-28T02:32:25.819Z",
+      "errors": []
+    },
+    {
+      "timeframe": "10S",
+      "seconds": 10,
+      "opened": true,
+      "messages": 58,
+      "updates": 58,
+      "closedBars": 0,
+      "reconnects": 1,
+      "lastMessage": "2026-11-28T02:32:52.343Z",
+      "errors": []
+    }
+  ],
+  "chartEvents": [
+    {
+      "time": "2026-11-28T02:31:53.485Z",
+      "event": "load:start",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "1",
+        "firstLoad": false
+      }
+    },
+    {
+      "time": "2026-11-28T02:31:57.431Z",
+      "event": "load:end",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "1S",
+        "bars": 5000
+      }
+    },
+    {
+      "time": "2026-11-28T02:31:57.584Z",
+      "event": "market:changed",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "1S"
+      }
+    },
+    {
+      "time": "2026-11-28T02:32:05.726Z",
+      "event": "load:start",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "5S",
+        "firstLoad": false
+      }
+    },
+    {
+      "time": "2026-11-28T02:32:09.335Z",
+      "event": "load:end",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "5S",
+        "bars": 1500
+      }
+    },
+    {
+      "time": "2026-11-28T02:32:09.435Z",
+      "event": "market:changed",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "5S"
+      }
+    },
+    {
+      "time": "2026-11-28T02:32:26.042Z",
+      "event": "load:start",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "10S",
+        "firstLoad": false
+      }
+    },
+    {
+      "time": "2026-11-28T02:32:29.674Z",
+      "event": "load:end",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "10S",
+        "bars": 751
+      }
+    },
+    {
+      "time": "2026-11-28T02:32:29.797Z",
+      "event": "market:changed",
+      "payload": {
+        "symbol": "binanceperp:BTCUSDT.P",
+        "timeframe": "10S"
+      }
+    }
+  ],
+  "errors": [],
+  "safety": [
+    "Public market data only.",
+    "No account or trading APIs used.",
+    "No orders created.",
+    "No credentials, cookies or tokens collected.",
+    "Original market can be restored.",
+    "Custom provider is separate from original Binance provider."
+  ]
+}
