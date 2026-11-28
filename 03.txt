@@ -1,0 +1,2226 @@
+{
+  "reportName": "VELA_DEEP_AUDIT",
+  "version": "1.2",
+  "mode": "PASSIVE_NETWORK_OBSERVATION",
+  "startedAt": "2026-11-28T02:05:30.044Z",
+  "finishedAt": "2026-11-28T02:07:00.331Z",
+  "initial": {
+    "page": {
+      "url": "https://vela.luxalgo.com/chart/[id]",
+      "title": "BTCUSDT 60,140.89 · Vela by LuxAlgo",
+      "readyState": "complete",
+      "language": "en-US",
+      "timezone": "Asia/Tehran",
+      "viewport": {
+        "width": 1536,
+        "height": 703,
+        "dpr": 1.25
+      }
+    },
+    "chart": {
+      "time": "2026-11-28T02:05:30.048Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.60 %R -95.66 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,140.89 -12.29 (-0.02%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    "react": [
+      {
+        "selector": "#vela-topbar-tf",
+        "result": {
+          "fiberFound": false,
+          "propsFound": false,
+          "tree": []
+        }
+      },
+      {
+        "selector": ".vela-ws-main",
+        "result": {
+          "fiberFound": false,
+          "propsFound": false,
+          "tree": []
+        }
+      },
+      {
+        "selector": ".quant-chart-stack",
+        "result": {
+          "fiberFound": true,
+          "propsFound": true,
+          "tree": [
+            {
+              "componentName": "div",
+              "propKeys": [
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "$t",
+              "propKeys": [
+                "workspaceRef",
+                "latestBacktestRef",
+                "onWorkspaceReady",
+                "onWorkspaceHydrated",
+                "onBacktest",
+                "onBacktestCleared",
+                "onStrategiesChange",
+                "runToken",
+                "chatCode",
+                "sharedPreview",
+                "readOnly",
+                "chartTabs",
+                "workspaceTabs"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "ref",
+                "className",
+                "data-native-chrome",
+                "style",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "onPointerDownCapture",
+                "style",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "ref",
+                "id",
+                "role",
+                "aria-labelledby",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "P8",
+              "propKeys": [
+                "enabled",
+                "chart",
+                "renderView"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "data-dock-pane",
+                "style",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "ref",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "Ap",
+              "propKeys": [
+                "enabled",
+                "sidePanels",
+                "renderView",
+                "onCloseTab",
+                "main"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "className",
+                "style",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "data-slot",
+                "data-disabled",
+                "data-panel",
+                "data-testid",
+                "id",
+                "ref",
+                "style",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "Panel",
+              "propKeys": [
+                "data-slot",
+                "id",
+                "minSize",
+                "defaultSize",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "Va",
+              "propKeys": [
+                "id",
+                "minSize",
+                "defaultSize",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            }
+          ]
+        }
+      },
+      {
+        "selector": "#workspace-tab-main",
+        "result": {
+          "fiberFound": true,
+          "propsFound": true,
+          "tree": [
+            {
+              "componentName": "div",
+              "propKeys": [
+                "role",
+                "id",
+                "data-tab-id",
+                "aria-selected",
+                "aria-controls",
+                "aria-label",
+                "aria-describedby",
+                "tabIndex",
+                "onPointerDown",
+                "onPointerEnter",
+                "onPointerLeave",
+                "onAuxClick",
+                "onDoubleClick",
+                "onFocus",
+                "onKeyDown",
+                "data-framed",
+                "data-side",
+                "data-docked",
+                "style",
+                "className",
+                "onContextMenu",
+                "onTouchStart",
+                "onTouchMove",
+                "onTouchEnd",
+                "onTouchCancel",
+                "data-slot",
+                "children",
+                "ref"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "data-slot",
+                "className",
+                "render",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "anonymous",
+              "propKeys": [
+                "render",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "value",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "value",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "anonymous",
+              "propKeys": [
+                "externalTree",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "n",
+              "propKeys": [
+                "data-slot",
+                "onOpenChange",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "value",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "value",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "anonymous",
+              "propKeys": [
+                "data-slot",
+                "onOpenChange",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "anonymous",
+              "propKeys": [
+                "onOpenChange",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "",
+              "propKeys": [
+                "0",
+                "1"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "",
+              "propKeys": [
+                "0"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "ref",
+                "role",
+                "aria-label",
+                "onScroll",
+                "data-fade-left",
+                "data-fade-right",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            }
+          ]
+        }
+      }
+    ],
+    "marketResources": [
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 305,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 306,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 308,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 309,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 309,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 310,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 312,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 312,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 313,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/info",
+        "initiator": "fetch",
+        "durationMs": 303,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/symbols",
+        "initiator": "fetch",
+        "durationMs": 431,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance.us/symbols",
+        "initiator": "fetch",
+        "durationMs": 450,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/coinbase/symbols",
+        "initiator": "fetch",
+        "durationMs": 450,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/hyperliquid/symbols",
+        "initiator": "fetch",
+        "durationMs": 467,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/bybit/symbols",
+        "initiator": "fetch",
+        "durationMs": 538,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/okx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/edgx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1881,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/commodities/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fred/symbols",
+        "initiator": "fetch",
+        "durationMs": 1283,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/economics/symbols",
+        "initiator": "fetch",
+        "durationMs": 1283,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=300",
+        "initiator": "fetch",
+        "durationMs": 1284,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=5000",
+        "initiator": "fetch",
+        "durationMs": 1808,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=300",
+        "initiator": "fetch",
+        "durationMs": 1285,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=5000",
+        "initiator": "fetch",
+        "durationMs": 1960,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/pine/scripts?limit=200",
+        "initiator": "fetch",
+        "durationMs": 515,
+        "transferSize": 0
+      }
+    ],
+    "scripts": [
+      "https://vela.luxalgo.com/_next/static/chunks/1cpbydqtsgdjk.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3oizq5-mc1px2.js",
+      "https://vela.luxalgo.com/_next/static/chunks/338eu3p8d_mjs.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0wrvr411g1-ys.js",
+      "https://vela.luxalgo.com/_next/static/chunks/03qa4mssezg33.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0pcognmywyt-c.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2uyy1hgj9m3u8.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2eidcktinm4fi.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2zeebv7f22bxn.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0f18pl0q614iy.js",
+      "https://vela.luxalgo.com/_next/static/chunks/29j_uc6kn06-7.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3ccgly19vt7se.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2edv39ao25v2s.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1bnd3a5wda6uu.js",
+      "https://vela.luxalgo.com/_next/static/chunks/23ej2qvmyhhu8.js",
+      "https://vela.luxalgo.com/_next/static/chunks/26by4mq331856.js",
+      "https://vela.luxalgo.com/_next/static/chunks/35-dv74ic6cle.js",
+      "https://vela.luxalgo.com/_next/static/chunks/35_83elg32npl.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3my_5x1o55sze.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2cntbzr3x7ku2.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0n_xzr0cxbq-7.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1_8nyf8vwbbyf.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1am_hivlm_d_l.js",
+      "https://vela.luxalgo.com/_next/static/chunks/37_mu1hiad5-4.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1akraqc9fwn25.js",
+      "https://vela.luxalgo.com/_next/static/chunks/13w7t2i1as29k.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0neov7nja2mx9.js",
+      "https://vela.luxalgo.com/_next/static/chunks/085ptngpsj7nr.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0ik1cwxn774rx.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3hlzag675c3fe.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2l-82ftuv0c4p.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1g5ne4-0eyvfc.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3fv__7y2jwtwy.js",
+      "https://vela.luxalgo.com/_next/static/chunks/39cjjss75ii6e.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1f7d-qilxwh9c.js",
+      "https://vela.luxalgo.com/_next/static/chunks/42_xx-it5-n3u.js",
+      "https://vela.luxalgo.com/_next/static/chunks/42m929vz05tac.js",
+      "https://vela.luxalgo.com/_next/static/chunks/29ltn-v8pahm-.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0bo037vi4j4x5.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0w-rd53ywv0w6.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0o-fwj2xsqdlt.js",
+      "https://vela.luxalgo.com/_next/static/chunks/13a0gnefb0531.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3jao-uoh_1h0i.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0irgzrjl-n7jt.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3zeqdakfh_33o.js",
+      "https://vela.luxalgo.com/_next/static/chunks/36-o0l1soum28.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0yilnopxdrrga.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0x-6t60np6f5n.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3uobr2gkkqhri.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1i838t0f4ith2.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2symsc3jcpppb.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3u63-wuznw1qy.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3oz177pzau8hi.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3y0_p-rzoaoai.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0-8cgc8epo8bc.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0oker1yawb_7u.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2ozjxzkqck7ab.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0ju1fdqoykuth.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2114hk3s18wgj.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0qcv7o64zi_84.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2vvxfb3pqo6oz.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0w9drapgrfwuk.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0isz1_p4sx0zl.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0qb92ywd6h4sh.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1a6klwy2piu2s.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1i45nqmawyrrv.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1cv2jfcbdlhts.js",
+      "https://vela.luxalgo.com/_next/static/chunks/093ukgztazssm.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3ijsisih_zkql.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3nhykjnxrox6l.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0r98n2pw9_56k.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1rmx-3anbpebj.js",
+      "https://vela.luxalgo.com/_next/static/chunks/11853wohdb8zg.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2jzvhboxuoa_-.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2ir555dp8owx-.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2c8n4gutus5hg.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1b_u5wvxh-ano.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0xjzmmr6fcocj.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3gno6am39twqq.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2n69qig9kz-u3.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2fnxx9xzup4st.js",
+      "https://vela.luxalgo.com/_next/static/chunks/002g19kxyb7vz.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1kgbhijouwglz.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2zhvwqmwgifqc.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2832k9o8-1ht2.js",
+      "https://vela.luxalgo.com/_next/static/chunks/329vaikk_5v3o.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "https://vela.luxalgo.com/_next/static/chunks/12f0xyxo6180v.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1-gxmqqp5cfm6.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3fgkp8kd2w58w.js",
+      "https://vela.luxalgo.com/_next/static/chunks/03sd8mz_xtgpq.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2rku3lztulco-.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2_izi_wob5lzs.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1j3ozwqfozisy.js",
+      "https://vela.luxalgo.com/_next/static/chunks/43p9pv9ma6m7l.js",
+      "https://vela.luxalgo.com/_next/static/chunks/19siy7292gne5.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1qgb5if-igrzt.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3_24ds_fwl2ov.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0o6-py4wz8zw6.js",
+      "https://vela.luxalgo.com/_next/static/chunks/00gwrk93n8mva.js"
+    ]
+  },
+  "finalChartState": {
+    "time": "2026-11-28T02:07:00.332Z",
+    "timeframe": {
+      "text": "1m",
+      "ariaLabel": "Timeframe — 1m",
+      "quickEntryOpen": true,
+      "quickEntryValue": ""
+    },
+    "activeTab": "BTCUSDT 1m",
+    "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+    "chartStatus": "Volume 1.93 %R -31.13 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 59,988.00 H 60,003.00 L 59,982.12 C 59,982.12 -5.88 (-0.01%)",
+    "canvasCount": 26,
+    "overlayCount": 1,
+    "overlays": [
+      {
+        "role": "dialog",
+        "className": "quant-tfp",
+        "text": "1 minute 1m Preset 1 hour 1h Preset 1 day 1D Preset 1 week 1W Preset 1 month 1M Preset ↵ chart it Shift+↵ chart and pin ↑↓ move"
+      }
+    ],
+    "alerts": []
+  },
+  "timeline": [
+    {
+      "time": "2026-11-28T02:05:31.255Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.60 %R -95.66 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,140.89 -12.29 (-0.02%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:32.454Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.60 %R -95.66 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,140.88 -12.30 (-0.02%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:33.654Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.61 %R -95.67 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,140.88 -12.30 (-0.02%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:36.072Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 3.65 %R -100.00 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,194.57 H 60,201.19 L 60,153.17 C 60,153.17 -41.40 (-0.07%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:38.453Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.82 %R -7.61 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 59,848.18 H 59,862.79 L 59,848.00 C 59,862.79 +14.61 (+0.02%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:42.053Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 7.49 %R -6.13 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 59,855.00 H 59,868.01 L 59,855.00 C 59,862.95 +7.95 (+0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 1,
+      "overlays": [
+        {
+          "role": "dialog",
+          "className": "quant-tfp",
+          "text": "1 minute 1m Preset 1 hour 1h Preset 1 day 1D Preset 1 week 1W Preset 1 month 1M Preset ↵ chart it Shift+↵ chart and pin ↑↓ move"
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:45.721Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.68 %R -98.30 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,137.73 -15.45 (-0.03%)",
+      "canvasCount": 26,
+      "overlayCount": 1,
+      "overlays": [
+        {
+          "role": "dialog",
+          "className": "quant-tfp",
+          "text": "Not a timeframe. Try 15, 4h, 3D, 2W or 6M. ↵ chart it Shift+↵ chart and pin ↑↓ move"
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:46.853Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.26 %R -38.08 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 59,815.47 H 59,827.74 L 59,809.33 C 59,827.74 +12.27 (+0.02%)",
+      "canvasCount": 26,
+      "overlayCount": 1,
+      "overlays": [
+        {
+          "role": "dialog",
+          "className": "quant-tfp",
+          "text": "Not a timeframe. Try 15, 4h, 3D, 2W or 6M. ↵ chart it Shift+↵ chart and pin ↑↓ move"
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:48.410Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.68 %R -98.30 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,137.74 -15.44 (-0.03%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:50.453Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.00 %R -98.30 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,144.30 -8.88 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:51.654Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.05 %R -92.81 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,144.72 -8.46 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:54.053Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.06 %R -92.46 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,144.73 -8.45 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:56.453Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.06 %R -92.45 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,144.73 -8.45 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:05:57.654Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.27 %R -92.45 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,149.71 -3.47 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:00.054Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.31 %R -88.29 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,153.18 L 60,135.70 C 60,153.15 -0.03 (-0.00%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:02.453Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.36 %R -85.42 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,156.20 L 60,135.70 C 60,156.20 +3.02 (+0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:03.653Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.36 %R -82.87 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,153.18 H 60,156.20 L 60,135.70 C 60,156.20 +3.02 (+0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:06.053Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.17 %R BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,148.00 C 60,148.00 -8.20 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:07.254Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.17 %R -89.72 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,148.00 C 60,148.00 -8.20 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:12.054Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.17 %R -89.72 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,147.68 -8.52 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:13.253Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.17 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,147.68 -8.52 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:15.779Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.17 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,147.69 -8.51 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:16.854Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.18 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,147.69 -8.51 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:18.053Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 6.34 %R -19.36 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 59,871.97 H 59,871.97 L 59,849.68 C 59,858.10 -13.87 (-0.02%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:20.454Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.35 %R -96.15 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 59,940.23 H 59,940.23 L 59,935.85 C 59,939.10 -1.13 (-0.00%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:21.963Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "% L A Volume 0.20 %R -89.98 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,147.69 -8.51 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:24.053Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "% L A Volume 0.20 %R -89.98 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,147.68 -8.52 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:25.343Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 2.78 %R -67.76 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,128.39 H 60,140.88 L 60,116.32 C 60,116.33 -12.06 (-0.02%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:26.453Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.21 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,147.69 -8.51 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:29.803Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.21 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,147.68 -8.52 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:31.804Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.21 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,149.75 -6.45 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:33.818Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.21 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,151.87 -4.33 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:35.802Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.21 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,152.84 -3.36 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:39.804Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.21 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,155.21 -0.99 (-0.00%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:51.805Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 0.21 %R -89.99 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,155.22 -0.98 (-0.00%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:57.655Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.03 %R -83.69 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,156.20 H 60,156.20 L 60,147.68 C 60,155.22 -0.98 (-0.00%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    },
+    {
+      "time": "2026-11-28T02:06:58.855Z",
+      "timeframe": {
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "quickEntryOpen": true,
+        "quickEntryValue": ""
+      },
+      "activeTab": "BTCUSDT 1m",
+      "activeTabLabel": "BTCUSDT, 1 minute, tab 1 of 1",
+      "chartStatus": "Volume 1.93 %R -31.13 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 59,988.00 H 60,003.00 L 59,982.12 C 59,982.12 -5.88 (-0.01%)",
+      "canvasCount": 26,
+      "overlayCount": 0,
+      "overlays": [],
+      "alerts": []
+    }
+  ],
+  "network": {
+    "existingMarketResources": [
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 305,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 306,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 308,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 309,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 309,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 310,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 312,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 312,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 313,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/info",
+        "initiator": "fetch",
+        "durationMs": 303,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/symbols",
+        "initiator": "fetch",
+        "durationMs": 431,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance.us/symbols",
+        "initiator": "fetch",
+        "durationMs": 450,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/coinbase/symbols",
+        "initiator": "fetch",
+        "durationMs": 450,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/hyperliquid/symbols",
+        "initiator": "fetch",
+        "durationMs": 467,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/bybit/symbols",
+        "initiator": "fetch",
+        "durationMs": 538,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/okx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/edgx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1881,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/commodities/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fred/symbols",
+        "initiator": "fetch",
+        "durationMs": 1283,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/economics/symbols",
+        "initiator": "fetch",
+        "durationMs": 1283,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=300",
+        "initiator": "fetch",
+        "durationMs": 1284,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=5000",
+        "initiator": "fetch",
+        "durationMs": 1808,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=300",
+        "initiator": "fetch",
+        "durationMs": 1285,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=5000",
+        "initiator": "fetch",
+        "durationMs": 1960,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/pine/scripts?limit=200",
+        "initiator": "fetch",
+        "durationMs": 515,
+        "transferSize": 0
+      }
+    ],
+    "capturedRequests": [
+      {
+        "id": 1,
+        "time": "2026-11-28T02:05:39.827Z",
+        "transport": "fetch",
+        "method": "GET",
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?from=1795831320000&limit=6",
+        "endpoint": "candles",
+        "bodyFields": []
+      },
+      {
+        "id": 2,
+        "time": "2026-11-28T02:06:57.478Z",
+        "transport": "fetch",
+        "method": "GET",
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?from=1795831440000&limit=6",
+        "endpoint": "candles",
+        "bodyFields": []
+      }
+    ],
+    "capturedResponses": [
+      {
+        "requestId": 1,
+        "time": "2026-11-28T02:05:40.106Z",
+        "endpoint": "candles",
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?from=1795831320000&limit=6",
+        "status": 200,
+        "ok": true,
+        "payload": {
+          "type": "candles",
+          "rootType": "object",
+          "rootKeys": [
+            "bars",
+            "meta"
+          ],
+          "arrays": [
+            {
+              "path": "$.bars",
+              "count": 4,
+              "firstRowKeys": [
+                "t",
+                "o",
+                "h",
+                "l",
+                "c",
+                "v"
+              ],
+              "firstRows": [
+                {
+                  "t": 1795831320000,
+                  "o": 60196.94,
+                  "h": 60196.94,
+                  "l": 60168.84,
+                  "c": 60184.01,
+                  "v": 3.80296
+                },
+                {
+                  "t": 1795831380000,
+                  "o": 60184.01,
+                  "h": 60202.28,
+                  "l": 60183.87,
+                  "c": 60194.57,
+                  "v": 2.49726
+                },
+                {
+                  "t": 1795831440000,
+                  "o": 60194.57,
+                  "h": 60201.19,
+                  "l": 60153.17,
+                  "c": 60153.18,
+                  "v": 3.68263
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "requestId": 2,
+        "time": "2026-11-28T02:06:58.836Z",
+        "endpoint": "candles",
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?from=1795831440000&limit=6",
+        "status": 200,
+        "ok": true,
+        "payload": {
+          "type": "candles",
+          "rootType": "object",
+          "rootKeys": [
+            "bars",
+            "meta"
+          ],
+          "arrays": [
+            {
+              "path": "$.bars",
+              "count": 3,
+              "firstRowKeys": [
+                "t",
+                "o",
+                "h",
+                "l",
+                "c",
+                "v"
+              ],
+              "firstRows": [
+                {
+                  "t": 1795831440000,
+                  "o": 60194.57,
+                  "h": 60201.19,
+                  "l": 60153.17,
+                  "c": 60153.18,
+                  "v": 3.68263
+                },
+                {
+                  "t": 1795831500000,
+                  "o": 60153.18,
+                  "h": 60156.21,
+                  "l": 60135.7,
+                  "c": 60156.21,
+                  "v": 2.36454
+                },
+                {
+                  "t": 1795831560000,
+                  "o": 60156.2,
+                  "h": 60156.2,
+                  "l": 60147.68,
+                  "c": 60155.22,
+                  "v": 1.02739
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "finalMarketResources": [
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 305,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 306,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 307,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 308,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 309,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 309,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 310,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 312,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 312,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+        "initiator": "fetch",
+        "durationMs": 313,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/info",
+        "initiator": "fetch",
+        "durationMs": 303,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/symbols",
+        "initiator": "fetch",
+        "durationMs": 431,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance.us/symbols",
+        "initiator": "fetch",
+        "durationMs": 450,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/coinbase/symbols",
+        "initiator": "fetch",
+        "durationMs": 450,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/hyperliquid/symbols",
+        "initiator": "fetch",
+        "durationMs": 467,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/bybit/symbols",
+        "initiator": "fetch",
+        "durationMs": 538,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/okx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/edgx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1881,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fx/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/commodities/symbols",
+        "initiator": "fetch",
+        "durationMs": 1282,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/fred/symbols",
+        "initiator": "fetch",
+        "durationMs": 1283,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/economics/symbols",
+        "initiator": "fetch",
+        "durationMs": 1283,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=300",
+        "initiator": "fetch",
+        "durationMs": 1284,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=5000",
+        "initiator": "fetch",
+        "durationMs": 1808,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=300",
+        "initiator": "fetch",
+        "durationMs": 1285,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles?limit=5000",
+        "initiator": "fetch",
+        "durationMs": 1960,
+        "transferSize": 0
+      },
+      {
+        "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/pine/scripts?limit=200",
+        "initiator": "fetch",
+        "durationMs": 515,
+        "transferSize": 0
+      }
+    ],
+    "websockets": []
+  },
+  "runtime": {
+    "reactTrees": [
+      {
+        "selector": "#vela-topbar-tf",
+        "result": {
+          "fiberFound": false,
+          "propsFound": false,
+          "tree": []
+        }
+      },
+      {
+        "selector": ".vela-ws-main",
+        "result": {
+          "fiberFound": false,
+          "propsFound": false,
+          "tree": []
+        }
+      },
+      {
+        "selector": ".quant-chart-stack",
+        "result": {
+          "fiberFound": true,
+          "propsFound": true,
+          "tree": [
+            {
+              "componentName": "div",
+              "propKeys": [
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "$t",
+              "propKeys": [
+                "workspaceRef",
+                "latestBacktestRef",
+                "onWorkspaceReady",
+                "onWorkspaceHydrated",
+                "onBacktest",
+                "onBacktestCleared",
+                "onStrategiesChange",
+                "runToken",
+                "chatCode",
+                "sharedPreview",
+                "readOnly",
+                "chartTabs",
+                "workspaceTabs"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "ref",
+                "className",
+                "data-native-chrome",
+                "style",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "onPointerDownCapture",
+                "style",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "ref",
+                "id",
+                "role",
+                "aria-labelledby",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "P8",
+              "propKeys": [
+                "enabled",
+                "chart",
+                "renderView"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "data-dock-pane",
+                "style",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "ref",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "Ap",
+              "propKeys": [
+                "enabled",
+                "sidePanels",
+                "renderView",
+                "onCloseTab",
+                "main"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "className",
+                "style",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "data-slot",
+                "data-disabled",
+                "data-panel",
+                "data-testid",
+                "id",
+                "ref",
+                "style",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "Panel",
+              "propKeys": [
+                "data-slot",
+                "id",
+                "minSize",
+                "defaultSize",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "Va",
+              "propKeys": [
+                "id",
+                "minSize",
+                "defaultSize",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            }
+          ]
+        }
+      },
+      {
+        "selector": "#workspace-tab-main",
+        "result": {
+          "fiberFound": true,
+          "propsFound": true,
+          "tree": [
+            {
+              "componentName": "div",
+              "propKeys": [
+                "role",
+                "id",
+                "data-tab-id",
+                "aria-selected",
+                "aria-controls",
+                "aria-label",
+                "aria-describedby",
+                "tabIndex",
+                "onPointerDown",
+                "onPointerEnter",
+                "onPointerLeave",
+                "onAuxClick",
+                "onDoubleClick",
+                "onFocus",
+                "onKeyDown",
+                "data-framed",
+                "data-side",
+                "data-docked",
+                "style",
+                "className",
+                "onContextMenu",
+                "onTouchStart",
+                "onTouchMove",
+                "onTouchEnd",
+                "onTouchCancel",
+                "data-slot",
+                "children",
+                "ref"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "data-slot",
+                "className",
+                "render",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "anonymous",
+              "propKeys": [
+                "render",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "value",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "value",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "anonymous",
+              "propKeys": [
+                "externalTree",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "n",
+              "propKeys": [
+                "data-slot",
+                "onOpenChange",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "value",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "[object Object]",
+              "propKeys": [
+                "value",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "anonymous",
+              "propKeys": [
+                "data-slot",
+                "onOpenChange",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "anonymous",
+              "propKeys": [
+                "onOpenChange",
+                "children"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "",
+              "propKeys": [
+                "0",
+                "1"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "",
+              "propKeys": [
+                "0"
+              ],
+              "relevantProps": {}
+            },
+            {
+              "componentName": "div",
+              "propKeys": [
+                "ref",
+                "role",
+                "aria-label",
+                "onScroll",
+                "data-fade-left",
+                "data-fade-right",
+                "className",
+                "children"
+              ],
+              "relevantProps": {}
+            }
+          ]
+        }
+      }
+    ],
+    "scripts": [
+      "https://vela.luxalgo.com/_next/static/chunks/1cpbydqtsgdjk.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3oizq5-mc1px2.js",
+      "https://vela.luxalgo.com/_next/static/chunks/338eu3p8d_mjs.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0wrvr411g1-ys.js",
+      "https://vela.luxalgo.com/_next/static/chunks/03qa4mssezg33.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0pcognmywyt-c.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2uyy1hgj9m3u8.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2eidcktinm4fi.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2zeebv7f22bxn.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0f18pl0q614iy.js",
+      "https://vela.luxalgo.com/_next/static/chunks/29j_uc6kn06-7.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3ccgly19vt7se.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2edv39ao25v2s.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1bnd3a5wda6uu.js",
+      "https://vela.luxalgo.com/_next/static/chunks/23ej2qvmyhhu8.js",
+      "https://vela.luxalgo.com/_next/static/chunks/26by4mq331856.js",
+      "https://vela.luxalgo.com/_next/static/chunks/35-dv74ic6cle.js",
+      "https://vela.luxalgo.com/_next/static/chunks/35_83elg32npl.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3my_5x1o55sze.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2cntbzr3x7ku2.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0n_xzr0cxbq-7.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1_8nyf8vwbbyf.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1am_hivlm_d_l.js",
+      "https://vela.luxalgo.com/_next/static/chunks/37_mu1hiad5-4.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1akraqc9fwn25.js",
+      "https://vela.luxalgo.com/_next/static/chunks/13w7t2i1as29k.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0neov7nja2mx9.js",
+      "https://vela.luxalgo.com/_next/static/chunks/085ptngpsj7nr.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0ik1cwxn774rx.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3hlzag675c3fe.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2l-82ftuv0c4p.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1g5ne4-0eyvfc.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3fv__7y2jwtwy.js",
+      "https://vela.luxalgo.com/_next/static/chunks/39cjjss75ii6e.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1f7d-qilxwh9c.js",
+      "https://vela.luxalgo.com/_next/static/chunks/42_xx-it5-n3u.js",
+      "https://vela.luxalgo.com/_next/static/chunks/42m929vz05tac.js",
+      "https://vela.luxalgo.com/_next/static/chunks/29ltn-v8pahm-.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0bo037vi4j4x5.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0w-rd53ywv0w6.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0o-fwj2xsqdlt.js",
+      "https://vela.luxalgo.com/_next/static/chunks/13a0gnefb0531.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3jao-uoh_1h0i.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0irgzrjl-n7jt.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3zeqdakfh_33o.js",
+      "https://vela.luxalgo.com/_next/static/chunks/36-o0l1soum28.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0yilnopxdrrga.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0x-6t60np6f5n.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3uobr2gkkqhri.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1i838t0f4ith2.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2symsc3jcpppb.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3u63-wuznw1qy.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3oz177pzau8hi.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3y0_p-rzoaoai.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0-8cgc8epo8bc.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0oker1yawb_7u.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2ozjxzkqck7ab.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0ju1fdqoykuth.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2114hk3s18wgj.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0qcv7o64zi_84.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2vvxfb3pqo6oz.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0w9drapgrfwuk.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0isz1_p4sx0zl.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0qb92ywd6h4sh.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1a6klwy2piu2s.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1i45nqmawyrrv.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1cv2jfcbdlhts.js",
+      "https://vela.luxalgo.com/_next/static/chunks/093ukgztazssm.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3ijsisih_zkql.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3nhykjnxrox6l.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0r98n2pw9_56k.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1rmx-3anbpebj.js",
+      "https://vela.luxalgo.com/_next/static/chunks/11853wohdb8zg.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2jzvhboxuoa_-.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2ir555dp8owx-.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2c8n4gutus5hg.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1b_u5wvxh-ano.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0xjzmmr6fcocj.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3gno6am39twqq.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2n69qig9kz-u3.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2fnxx9xzup4st.js",
+      "https://vela.luxalgo.com/_next/static/chunks/002g19kxyb7vz.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1kgbhijouwglz.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2zhvwqmwgifqc.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2832k9o8-1ht2.js",
+      "https://vela.luxalgo.com/_next/static/chunks/329vaikk_5v3o.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "https://vela.luxalgo.com/_next/static/chunks/12f0xyxo6180v.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1-gxmqqp5cfm6.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3fgkp8kd2w58w.js",
+      "https://vela.luxalgo.com/_next/static/chunks/03sd8mz_xtgpq.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2rku3lztulco-.js",
+      "https://vela.luxalgo.com/_next/static/chunks/2_izi_wob5lzs.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1j3ozwqfozisy.js",
+      "https://vela.luxalgo.com/_next/static/chunks/43p9pv9ma6m7l.js",
+      "https://vela.luxalgo.com/_next/static/chunks/19siy7292gne5.js",
+      "https://vela.luxalgo.com/_next/static/chunks/1qgb5if-igrzt.js",
+      "https://vela.luxalgo.com/_next/static/chunks/3_24ds_fwl2ov.js",
+      "https://vela.luxalgo.com/_next/static/chunks/0o6-py4wz8zw6.js",
+      "https://vela.luxalgo.com/_next/static/chunks/00gwrk93n8mva.js"
+    ],
+    "canvasCount": 26,
+    "svgCount": 296
+  },
+  "safety": [
+    "No cookies, localStorage or sessionStorage values collected.",
+    "No authentication headers or tokens collected.",
+    "Only whitelisted query and body fields collected.",
+    "Only market-data API response structure and selected candle fields collected.",
+    "WebSocket payloads were not recorded; only message counts and sizes.",
+    "No orders, account operations or trading API actions performed.",
+    "No chart setting was changed by the audit script itself.",
+    "The user may change the chart timeframe manually during this audit."
+  ]
+}
