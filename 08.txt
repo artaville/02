@@ -1,0 +1,3601 @@
+{
+  "reportName": "VELA_ENHANCER_DIAGNOSTIC_REPORT",
+  "version": "1.1",
+  "generatedAt": "2026-11-28T06:08:24.658Z",
+  "extension": {
+    "settings": {
+      "secondsEnabled": true,
+      "chartCountdownEnabled": true,
+      "floatingTimerEnabled": true,
+      "activeTimeframe": "20S"
+    },
+    "activeTab": {
+      "url": "https://vela.luxalgo.com/chart/uakinrtq1fgjq8wojvenhvk7",
+      "title": "ZECUSDT.P 736.59 · Vela by LuxAlgo"
+    },
+    "connected": true
+  },
+  "page": {
+    "version": "1.1",
+    "generatedAt": "2026-11-28T06:08:24.650Z",
+    "settings": {
+      "secondsEnabled": true,
+      "chartCountdownEnabled": true,
+      "floatingTimerEnabled": false,
+      "activeTimeframe": "20S"
+    },
+    "snapshot": {
+      "workspaceFound": true,
+      "active": {
+        "symbol": "velaenhancer:ZECUSDT.P",
+        "timeframe": "20S",
+        "requestedTimeframe": "20S"
+      },
+      "market": {
+        "symbol": "velaenhancer:ZECUSDT.P",
+        "provider": "velaenhancer",
+        "timeframe": "20S",
+        "offline": false
+      },
+      "providerRegistered": true,
+      "secondsEnabled": true,
+      "chartTimer": {
+        "supported": true,
+        "enabled": true,
+        "desired": true
+      }
+    },
+    "seconds": {
+      "enabled": true,
+      "registered": true,
+      "providerName": "velaenhancer",
+      "currentPair": "ZECUSDT",
+      "currentSymbol": "velaenhancer:ZECUSDT.P",
+      "timeframe": "20S",
+      "originalMarket": {
+        "symbol": "binance:BTCUSDT.P",
+        "timeframe": "1",
+        "bars": 5000,
+        "provider": "binance"
+      },
+      "serverOffsetMs": -212,
+      "currentMarket": {
+        "symbol": "velaenhancer:ZECUSDT.P",
+        "timeframe": "20S",
+        "bars": 5000,
+        "provider": "velaenhancer"
+      },
+      "requests": [
+        {
+          "at": "2026-11-28T06:05:25.859Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795827910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 688,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:26.677Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795826410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 756,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:27.564Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795824910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 830,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:28.217Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795823410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 590,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:28.924Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795821910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 656,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:29.590Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795820410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 605,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:30.402Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795818910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 751,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:31.090Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795817410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 642,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:31.720Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795815910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 589,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:32.390Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795814410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 606,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:33.213Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795812910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 761,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:34.001Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795811410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 728,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:34.659Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795809910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 593,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:35.322Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795808410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 592,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:36.021Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795806910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 638,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:36.672Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795805410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 581,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:37.766Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795803910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1053,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:38.555Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795802410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 721,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:39.720Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795800910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1087,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:40.379Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795799410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 617,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:41.118Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795797910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 690,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:41.811Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795796410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 621,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:42.688Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795794910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 827,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:43.461Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795793410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 708,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:44.237Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795791910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 726,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:45.093Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795790410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 782,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:46.128Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795788910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 986,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:46.828Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795787410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 653,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:47.976Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795785910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1079,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:51.358Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795784410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 3315,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:53.245Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795782910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1838,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:54.607Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795781410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1315,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:55.724Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795779910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1042,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:56.910Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795778410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1137,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:57.874Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795776910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 920,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:05:58.859Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795775410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 936,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:00.103Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795773910999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1198,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:00.972Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795772410999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 820,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:03.335Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "startTime": 1795845900000,
+            "endTime": 1795845962451,
+            "limit": 105
+          },
+          "status": 200,
+          "durationMs": 467,
+          "rowCount": 59
+        },
+        {
+          "at": "2026-11-28T06:06:47.435Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795846006235,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 998,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:48.241Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795844503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 745,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:49.210Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795843003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 908,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:50.125Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795841503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 872,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:50.896Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795840003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 706,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:51.874Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795838503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 936,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:52.652Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795837003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 707,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:53.549Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795835503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 836,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:54.291Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795834003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 687,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:55.185Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795832503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 850,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:55.990Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795831003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 755,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:57.090Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795829503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1033,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:57.972Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795828003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 837,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:58.692Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795826503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 645,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:06:59.386Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795825003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 650,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:00.275Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795823503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 825,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:00.965Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795822003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 630,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:01.776Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795820503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 748,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:02.611Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795819003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 775,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:03.325Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795817503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 653,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:04.042Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795816003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 654,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:04.735Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795814503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 630,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:05.468Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795813003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 686,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:06.141Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795811503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 624,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:06.851Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795810003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 669,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:07.737Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795808503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 838,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:08.654Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795807003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 855,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:09.334Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795805503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 625,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:10.073Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795804003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 674,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:11.151Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795802503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1016,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:11.956Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795801003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 759,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:12.670Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795799503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 672,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:13.473Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795798003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 740,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:14.366Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795796503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 791,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:15.149Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795795003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 737,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:15.879Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795793503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 684,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:16.715Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795792003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 786,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:17.417Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795790503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 657,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:18.151Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795789003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 668,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:19.018Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795787503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 805,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:19.836Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795786003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 692,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:20.756Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795784503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 878,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:21.604Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795783003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 790,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:22.749Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795781503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1105,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:23.444Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795780003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 650,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:24.307Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795778503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 813,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:25.120Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795777003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 724,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:25.859Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795775503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 684,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:26.676Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795774003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 769,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:27.398Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795772503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 673,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:28.429Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795771003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 968,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:29.149Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795769503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 675,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:30.394Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795768003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 1186,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:31.093Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795766503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 652,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:31.878Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795765003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 738,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:32.607Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795763503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 683,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:33.359Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795762003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 702,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:34.028Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795760503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 621,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:34.716Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795759003999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 644,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:35.596Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "endTime": 1795757503999,
+            "limit": 1500
+          },
+          "status": 200,
+          "durationMs": 758,
+          "rowCount": 1500
+        },
+        {
+          "at": "2026-11-28T06:07:38.510Z",
+          "endpoint": "continuousKlines",
+          "pair": "ZECUSDT",
+          "params": {
+            "startTime": 1795846000000,
+            "endTime": 1795846057885,
+            "limit": 120
+          },
+          "status": 200,
+          "durationMs": 424,
+          "rowCount": 57
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-28T06:01:52.444Z",
+          "pair": "BTCUSDT",
+          "timeframe": "5S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "rawBars": 25000,
+          "outputBars": 5000,
+          "firstTime": 1795820700000,
+          "lastTime": 1795845695000
+        },
+        {
+          "at": "2026-11-28T06:01:54.452Z",
+          "pair": "BTCUSDT",
+          "timeframe": "5S",
+          "range": {
+            "from": 1795845695000,
+            "to": null,
+            "limit": 7
+          },
+          "rawBars": 14,
+          "outputBars": 3,
+          "firstTime": 1795845695000,
+          "lastTime": 1795845705000
+        },
+        {
+          "at": "2026-11-28T06:02:49.050Z",
+          "pair": "BTCUSDT",
+          "timeframe": "10S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "rawBars": 50000,
+          "outputBars": 5000,
+          "firstTime": 1795795740000,
+          "lastTime": 1795845730000
+        },
+        {
+          "at": "2026-11-28T06:02:51.095Z",
+          "pair": "BTCUSDT",
+          "timeframe": "10S",
+          "range": {
+            "from": 1795845730000,
+            "to": null,
+            "limit": 7
+          },
+          "rawBars": 37,
+          "outputBars": 4,
+          "firstTime": 1795845730000,
+          "lastTime": 1795845760000
+        },
+        {
+          "at": "2026-11-28T06:03:58.851Z",
+          "pair": "BTCUSDT",
+          "timeframe": "15S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "rawBars": 75000,
+          "outputBars": 5000,
+          "firstTime": 1795770810000,
+          "lastTime": 1795845795000
+        },
+        {
+          "at": "2026-11-28T06:04:00.902Z",
+          "pair": "BTCUSDT",
+          "timeframe": "15S",
+          "range": {
+            "from": 1795845795000,
+            "to": null,
+            "limit": 6
+          },
+          "rawBars": 44,
+          "outputBars": 3,
+          "firstTime": 1795845795000,
+          "lastTime": 1795845825000
+        },
+        {
+          "at": "2026-11-28T06:06:01.112Z",
+          "pair": "ZECUSDT",
+          "timeframe": "15S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "rawBars": 75000,
+          "outputBars": 5000,
+          "firstTime": 1795770915000,
+          "lastTime": 1795845900000
+        },
+        {
+          "at": "2026-11-28T06:06:03.336Z",
+          "pair": "ZECUSDT",
+          "timeframe": "15S",
+          "range": {
+            "from": 1795845900000,
+            "to": null,
+            "limit": 7
+          },
+          "rawBars": 59,
+          "outputBars": 4,
+          "firstTime": 1795845900000,
+          "lastTime": 1795845945000
+        },
+        {
+          "at": "2026-11-28T06:07:35.741Z",
+          "pair": "ZECUSDT",
+          "timeframe": "20S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "rawBars": 90000,
+          "outputBars": 4501,
+          "firstTime": 1795756000000,
+          "lastTime": 1795846000000
+        },
+        {
+          "at": "2026-11-28T06:07:38.511Z",
+          "pair": "ZECUSDT",
+          "timeframe": "20S",
+          "range": {
+            "from": 1795846000000,
+            "to": null,
+            "limit": 6
+          },
+          "rawBars": 57,
+          "outputBars": 3,
+          "firstTime": 1795846000000,
+          "lastTime": 1795846040000
+        }
+      ],
+      "live": [
+        {
+          "pair": "BTCUSDT",
+          "timeframe": "5S",
+          "seconds": 5,
+          "opened": false,
+          "messageCount": 72,
+          "updateCount": 78,
+          "reconnects": 1,
+          "lastMessageAt": 1795845742303,
+          "pollingFallback": false,
+          "errors": []
+        },
+        {
+          "pair": "BTCUSDT",
+          "timeframe": "10S",
+          "seconds": 10,
+          "opened": false,
+          "messageCount": 92,
+          "updateCount": 95,
+          "reconnects": 1,
+          "lastMessageAt": 1795845803272,
+          "pollingFallback": false,
+          "errors": []
+        },
+        {
+          "pair": "BTCUSDT",
+          "timeframe": "15S",
+          "seconds": 15,
+          "opened": false,
+          "messageCount": 165,
+          "updateCount": 168,
+          "reconnects": 1,
+          "lastMessageAt": 1795845897605,
+          "pollingFallback": false,
+          "errors": []
+        },
+        {
+          "pair": "ZECUSDT",
+          "timeframe": "15S",
+          "seconds": 15,
+          "opened": false,
+          "messageCount": 120,
+          "updateCount": 123,
+          "reconnects": 1,
+          "lastMessageAt": 1795846006244,
+          "pollingFallback": false,
+          "errors": []
+        },
+        {
+          "pair": "ZECUSDT",
+          "timeframe": "20S",
+          "seconds": 20,
+          "opened": true,
+          "messageCount": 118,
+          "updateCount": 121,
+          "reconnects": 1,
+          "lastMessageAt": 1795846104230,
+          "pollingFallback": false,
+          "errors": []
+        }
+      ],
+      "chartEvents": [
+        {
+          "at": "2026-11-28T06:01:40.424Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "1"
+          }
+        },
+        {
+          "at": "2026-11-28T06:01:40.523Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "1",
+            "bars": 0
+          }
+        },
+        {
+          "at": "2026-11-28T06:01:40.547Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "1"
+          }
+        },
+        {
+          "at": "2026-11-28T06:01:40.749Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "5S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:01:52.451Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "5S",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-11-28T06:01:52.529Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "5S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:02:22.510Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "10S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:02:49.056Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "10S",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-11-28T06:02:49.106Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "10S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:03:24.069Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "15S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:03:58.856Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "15S",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-11-28T06:03:58.912Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "15S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:04:57.811Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "binance:ZECUSDT.P",
+            "timeframe": "15S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:05:00.573Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "binance:ZECUSDT.P",
+            "timeframe": "15S",
+            "bars": 300
+          }
+        },
+        {
+          "at": "2026-11-28T06:05:00.629Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "binance:ZECUSDT.P",
+            "timeframe": "15S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:05:13.779Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "15S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:06:01.118Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "15S",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-11-28T06:06:01.220Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "15S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:06:46.370Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "20S"
+          }
+        },
+        {
+          "at": "2026-11-28T06:07:35.747Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "20S",
+            "bars": 4501
+          }
+        },
+        {
+          "at": "2026-11-28T06:07:35.798Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "20S"
+          }
+        }
+      ],
+      "errors": []
+    },
+    "chartTimer": {
+      "desired": true,
+      "supported": true,
+      "applied": true,
+      "renderer": "native",
+      "attempts": 49,
+      "lastAppliedAt": "2026-11-28T06:08:22.315Z",
+      "errors": []
+    },
+    "diagnostics": [
+      {
+        "at": "2026-11-28T06:01:18.373Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "INITIALIZE_SETTINGS",
+          "payload": {
+            "settings": {
+              "secondsEnabled": false,
+              "chartCountdownEnabled": true,
+              "floatingTimerEnabled": false,
+              "activeTimeframe": "1S"
+            }
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:21.891Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:21.892Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:21.937Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:21.937Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:23.702Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:23.702Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:34.202Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:34.202Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:34.202Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:34.203Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:34.220Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:36.478Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:37.868Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:37.868Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.021Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "5S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.422Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.547Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -201
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.558Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.558Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.624Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.624Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.648Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.648Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.819Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.819Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.819Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "5S",
+            "serverOffset": -201
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.819Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "5S",
+          "result": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "5S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.819Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:40.819Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:52.530Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "5S",
+            "serverOffset": -201
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:52.558Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:52.558Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:52.619Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:52.619Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:52.662Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:01:52.662Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.076Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.077Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.077Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.077Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.104Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.521Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.521Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.523Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "5S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:20.928Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:21.188Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:21.188Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:21.188Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "5S",
+            "serverOffset": -212
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:21.189Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "5S",
+          "result": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "5S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:21.189Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:21.189Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:21.197Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:21.821Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "10S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:22.258Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:22.574Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:22.574Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:22.574Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "10S",
+            "serverOffset": -212
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:22.575Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "10S",
+          "result": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "10S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:22.575Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:22.575Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:49.107Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "10S",
+            "serverOffset": -212
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:49.141Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:49.141Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:49.210Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:49.210Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:49.247Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:02:49.247Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.071Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.071Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.071Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.071Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.091Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.556Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.556Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.558Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "10S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:21.965Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:22.218Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:22.218Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:22.218Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "10S",
+            "serverOffset": -213
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:22.218Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "10S",
+          "result": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "10S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:22.218Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:22.218Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:22.221Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:23.406Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "15S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:23.816Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:24.139Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:24.139Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:24.139Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "15S",
+            "serverOffset": -213
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:24.139Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "15S",
+          "result": {
+            "symbol": "velaenhancer:BTCUSDT.P",
+            "timeframe": "15S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:24.139Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:24.139Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:58.913Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "15S",
+            "serverOffset": -213
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:58.962Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:58.962Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:59.039Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:59.039Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:59.082Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:03:59.082Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:00.716Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:00.716Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:00.762Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:00.762Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:11.918Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:11.918Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:11.918Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:11.919Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:11.931Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:13.381Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:13.381Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:13.383Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "15S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:13.777Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:13.939Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "15S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.141Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.141Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.142Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "ZECUSDT",
+            "timeframe": "15S",
+            "serverOffset": -200
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.142Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "15S",
+          "result": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "15S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.142Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.142Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.207Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.552Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.888Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.888Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.888Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "ZECUSDT",
+            "timeframe": "15S",
+            "serverOffset": -417
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.889Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "15S",
+          "result": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "15S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.890Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:05:14.890Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:01.220Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "ZECUSDT",
+            "timeframe": "15S",
+            "serverOffset": -417
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:01.270Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:01.270Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:01.380Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:01.380Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:01.442Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:01.442Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:39.211Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:39.211Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:39.211Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:39.211Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:39.226Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:39.621Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:39.621Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:39.622Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "15S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:40.032Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:40.285Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:40.285Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:40.285Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "ZECUSDT",
+            "timeframe": "15S",
+            "serverOffset": -216
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:40.285Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "15S",
+          "result": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "15S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:40.285Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:40.285Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:40.287Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:45.530Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:46.118Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:46.436Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:46.436Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:46.436Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "ZECUSDT",
+            "timeframe": "20S",
+            "serverOffset": -202
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:46.437Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "20S",
+          "result": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "20S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:46.437Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:06:46.437Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:07:35.798Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "ZECUSDT",
+            "timeframe": "20S",
+            "serverOffset": -202
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:07:35.834Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:07:35.834Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:07:35.917Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:07:35.917Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:07:35.966Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:07:35.966Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:21.201Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:21.201Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:21.201Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:21.201Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:21.217Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:21.648Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:21.648Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:21.650Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:22.056Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "ZECUSDT",
+            "provider": "velaenhancer"
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:22.315Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:22.315Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:22.315Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "ZECUSDT",
+            "timeframe": "20S",
+            "serverOffset": -212
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:22.315Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "20S",
+          "result": {
+            "symbol": "velaenhancer:ZECUSDT.P",
+            "timeframe": "20S",
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:22.315Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:22.315Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:22.318Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-11-28T06:08:24.650Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_REPORT",
+          "payload": {}
+        }
+      }
+    ],
+    "floatingTimer": {
+      "enabled": true,
+      "pair": "ZECUSDT",
+      "displaySymbol": "ZECUSDT.P",
+      "timeframe": "20S",
+      "durationMs": 20000,
+      "barOpenTime": 1795846100000,
+      "serverOffsetMs": -212,
+      "lastBarAt": "2026-11-28T06:08:24.231Z",
+      "display": "00:16",
+      "progressPercent": 22,
+      "urgentColor": false,
+      "position": {
+        "left": 1283,
+        "top": 153.00003051757812
+      },
+      "draggableSurface": "entire timer panel",
+      "dragCount": 3,
+      "lastDragAt": "2026-11-28T06:07:44.581Z",
+      "lastDragOrigin": "value",
+      "toggleEvents": [
+        {
+          "at": "2026-11-28T06:02:03.426Z",
+          "enabled": true
+        }
+      ],
+      "errors": []
+    },
+    "bridge": {
+      "installed": true,
+      "generatedAt": "2026-11-28T06:08:24.654Z"
+    }
+  },
+  "pageError": null
+}
