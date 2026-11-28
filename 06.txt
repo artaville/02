@@ -1,0 +1,852 @@
+{
+  "reportName": "VELA_PERPETUAL_DATA_AUDIT",
+  "version": "1.6",
+  "market": {
+    "exchange": "Binance",
+    "marketType": "USD_M_PERPETUAL",
+    "pair": "BTCUSDT",
+    "contractType": "PERPETUAL"
+  },
+  "startedAt": "2026-11-28T02:27:47.951Z",
+  "rest": {
+    "aggregateTrades": {
+      "success": true,
+      "httpStatus": 200,
+      "durationMs": 1173,
+      "url": "https://fapi.binance.com/fapi/v1/aggTrades?symbol=BTCUSDT&limit=10",
+      "data": {
+        "count": 10,
+        "firstRows": [
+          {
+            "a": 3555174564,
+            "p": "60124.80",
+            "q": "0.082",
+            "nq": "0.082",
+            "f": 8351627720,
+            "l": 8351627720,
+            "T": 1795832861370,
+            "m": false
+          },
+          {
+            "a": 3555174565,
+            "p": "60124.70",
+            "q": "0.003",
+            "nq": "0.003",
+            "f": 8351627721,
+            "l": 8351627721,
+            "T": 1795832861523,
+            "m": true
+          },
+          {
+            "a": 3555174566,
+            "p": "60124.70",
+            "q": "0.910",
+            "nq": "0.910",
+            "f": 8351627722,
+            "l": 8351627730,
+            "T": 1795832862054,
+            "m": true
+          }
+        ],
+        "lastRows": [
+          {
+            "a": 3555174571,
+            "p": "60124.70",
+            "q": "0.006",
+            "nq": "0.006",
+            "f": 8351627735,
+            "l": 8351627736,
+            "T": 1795832863320,
+            "m": true
+          },
+          {
+            "a": 3555174572,
+            "p": "60124.80",
+            "q": "0.001",
+            "nq": "0.001",
+            "f": 8351627737,
+            "l": 8351627737,
+            "T": 1795832863892,
+            "m": false
+          },
+          {
+            "a": 3555174573,
+            "p": "60124.80",
+            "q": "0.002",
+            "nq": "0.002",
+            "f": 8351627738,
+            "l": 8351627738,
+            "T": 1795832865252,
+            "m": false
+          }
+        ]
+      }
+    },
+    "ordinaryKlines1s": {
+      "success": false,
+      "httpStatus": 400,
+      "durationMs": 1178,
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1s&limit=5",
+      "data": {
+        "type": "object",
+        "keys": [
+          "code",
+          "msg"
+        ],
+        "response": {
+          "code": -1120,
+          "msg": "Invalid interval."
+        }
+      }
+    },
+    "recentTrades": {
+      "success": true,
+      "httpStatus": 200,
+      "durationMs": 1219,
+      "url": "https://fapi.binance.com/fapi/v1/trades?symbol=BTCUSDT&limit=10",
+      "data": {
+        "count": 10,
+        "firstRows": [
+          {},
+          {},
+          {}
+        ],
+        "lastRows": [
+          {
+            "id": 8351627736,
+            "price": "60124.70",
+            "qty": "0.001",
+            "quoteQty": "60.12",
+            "time": 1795832863395,
+            "isBuyerMaker": true,
+            "isRPITrade": false
+          },
+          {
+            "id": 8351627737,
+            "price": "60124.80",
+            "qty": "0.001",
+            "quoteQty": "60.12",
+            "time": 1795832863892,
+            "isBuyerMaker": false,
+            "isRPITrade": false
+          },
+          {
+            "id": 8351627738,
+            "price": "60124.80",
+            "qty": "0.002",
+            "quoteQty": "120.24",
+            "time": 1795832865252,
+            "isBuyerMaker": false,
+            "isRPITrade": false
+          }
+        ]
+      }
+    },
+    "perpetualKlines1s": {
+      "success": true,
+      "httpStatus": 200,
+      "durationMs": 1226,
+      "url": "https://fapi.binance.com/fapi/v1/continuousKlines?pair=BTCUSDT&contractType=PERPETUAL&interval=1s&limit=10",
+      "data": {
+        "count": 10,
+        "uniqueTimeDeltasMs": [
+          1000
+        ],
+        "firstRows": [
+          [
+            1795832855000,
+            "60115.80",
+            "60115.90",
+            "60115.70",
+            "60115.70",
+            "2.157",
+            1795832855999,
+            "129669.77850",
+            47,
+            "0.006",
+            "360.69540",
+            "0"
+          ],
+          [
+            1795832856000,
+            "60115.70",
+            "60115.80",
+            "60115.70",
+            "60115.70",
+            "0.855",
+            1795832856999,
+            "51398.92450",
+            8,
+            "0.010",
+            "601.15800",
+            "0"
+          ],
+          [
+            1795832857000,
+            "60115.70",
+            "60115.70",
+            "60115.70",
+            "60115.70",
+            "0",
+            1795832857999,
+            "0",
+            0,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            1795832858000,
+            "60115.70",
+            "60115.70",
+            "60115.70",
+            "60115.70",
+            "0.798",
+            1795832858999,
+            "47972.32860",
+            14,
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "lastRows": [
+          [
+            1795832862000,
+            "60124.70",
+            "60124.80",
+            "60124.70",
+            "60124.80",
+            "0.947",
+            1795832862999,
+            "56938.09150",
+            12,
+            "0.006",
+            "360.74880",
+            "0"
+          ],
+          [
+            1795832863000,
+            "60124.70",
+            "60124.80",
+            "60124.70",
+            "60124.80",
+            "0.008",
+            1795832863999,
+            "480.99770",
+            4,
+            "0.001",
+            "60.12480",
+            "0"
+          ],
+          [
+            1795832864000,
+            "60124.80",
+            "60124.80",
+            "60124.80",
+            "60124.80",
+            "0",
+            1795832864999,
+            "0",
+            0,
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "rowLength": 12
+      }
+    },
+    "exchangeInfo": {
+      "success": true,
+      "httpStatus": 200,
+      "durationMs": 1885,
+      "url": "https://fapi.binance.com/fapi/v1/exchangeInfo?symbol=BTCUSDT",
+      "data": {
+        "symbolFound": true,
+        "contract": {
+          "symbol": "BTCUSDT",
+          "pair": "BTCUSDT",
+          "contractType": "PERPETUAL",
+          "status": "TRADING",
+          "baseAsset": "BTC",
+          "quoteAsset": "USDT",
+          "marginAsset": "USDT",
+          "pricePrecision": 2,
+          "quantityPrecision": 3,
+          "onboardDate": 1567965300000
+        }
+      }
+    }
+  },
+  "websocket": {
+    "perpetualContinuousKline1s": {
+      "name": "perpetualContinuousKline1s",
+      "url": "wss://fstream.binance.com/market/ws/btcusdt_perpetual@continuousKline_1s",
+      "opened": true,
+      "closed": true,
+      "messages": 18,
+      "samples": [
+        {
+          "event": "continuous_kline",
+          "pair": "BTCUSDT",
+          "contractType": "PERPETUAL",
+          "eventTime": 1795832866463,
+          "candle": {
+            "interval": "1s",
+            "openTime": 1795832866000,
+            "closeTime": 1795832866999,
+            "open": "60124.80",
+            "high": "60124.80",
+            "low": "60124.80",
+            "close": "60124.80",
+            "volume": "0.004",
+            "tradeCount": 1,
+            "closed": false,
+            "quoteVolume": "240.49920",
+            "takerBuyVolume": "0.004",
+            "takerBuyQuoteVolume": "240.49920"
+          }
+        },
+        {
+          "event": "continuous_kline",
+          "pair": "BTCUSDT",
+          "contractType": "PERPETUAL",
+          "eventTime": 1795832867101,
+          "candle": {
+            "interval": "1s",
+            "openTime": 1795832866000,
+            "closeTime": 1795832866999,
+            "open": "60124.80",
+            "high": "60124.80",
+            "low": "60124.70",
+            "close": "60124.80",
+            "volume": "0.028",
+            "tradeCount": 3,
+            "closed": true,
+            "quoteVolume": "1683.49410",
+            "takerBuyVolume": "0.025",
+            "takerBuyQuoteVolume": "1503.12000"
+          }
+        },
+        {
+          "event": "continuous_kline",
+          "pair": "BTCUSDT",
+          "contractType": "PERPETUAL",
+          "eventTime": 1795832867603,
+          "candle": {
+            "interval": "1s",
+            "openTime": 1795832867000,
+            "closeTime": 1795832867999,
+            "open": "60124.70",
+            "high": "60124.80",
+            "low": "60124.70",
+            "close": "60124.70",
+            "volume": "0.014",
+            "tradeCount": 3,
+            "closed": false,
+            "quoteVolume": "841.74590",
+            "takerBuyVolume": "0.001",
+            "takerBuyQuoteVolume": "60.12480"
+          }
+        },
+        {
+          "event": "continuous_kline",
+          "pair": "BTCUSDT",
+          "contractType": "PERPETUAL",
+          "eventTime": 1795832868056,
+          "candle": {
+            "interval": "1s",
+            "openTime": 1795832867000,
+            "closeTime": 1795832867999,
+            "open": "60124.70",
+            "high": "60124.80",
+            "low": "60124.70",
+            "close": "60124.80",
+            "volume": "0.537",
+            "tradeCount": 7,
+            "closed": true,
+            "quoteVolume": "32286.97400",
+            "takerBuyVolume": "0.101",
+            "takerBuyQuoteVolume": "6072.60480"
+          }
+        },
+        {
+          "event": "continuous_kline",
+          "pair": "BTCUSDT",
+          "contractType": "PERPETUAL",
+          "eventTime": 1795832869101,
+          "candle": {
+            "interval": "1s",
+            "openTime": 1795832868000,
+            "closeTime": 1795832868999,
+            "open": "60124.80",
+            "high": "60124.80",
+            "low": "60124.80",
+            "close": "60124.80",
+            "volume": "0.006",
+            "tradeCount": 1,
+            "closed": true,
+            "quoteVolume": "360.74880",
+            "takerBuyVolume": "0.006",
+            "takerBuyQuoteVolume": "360.74880"
+          }
+        }
+      ],
+      "errors": [],
+      "openedAt": "2026-11-28T02:27:50.077Z",
+      "finishedAt": "2026-11-28T02:28:00.205Z"
+    },
+    "perpetualAggregateTrade": {
+      "name": "perpetualAggregateTrade",
+      "url": "wss://fstream.binance.com/market/ws/btcusdt@aggTrade",
+      "opened": true,
+      "closed": true,
+      "messages": 21,
+      "samples": [
+        {
+          "event": "aggTrade",
+          "eventTime": 1795832867307,
+          "symbol": "BTCUSDT",
+          "aggregateTradeId": 3555174578,
+          "price": "60124.70",
+          "quantity": "0.008",
+          "normalQuantity": "0.008",
+          "firstTradeId": 8351627744,
+          "lastTradeId": 8351627744,
+          "tradeTime": 1795832867286,
+          "buyerIsMaker": true,
+          "symbolType": 1
+        },
+        {
+          "event": "aggTrade",
+          "eventTime": 1795832867457,
+          "symbol": "BTCUSDT",
+          "aggregateTradeId": 3555174579,
+          "price": "60124.80",
+          "quantity": "0.001",
+          "normalQuantity": "0.001",
+          "firstTradeId": 8351627745,
+          "lastTradeId": 8351627745,
+          "tradeTime": 1795832867306,
+          "buyerIsMaker": false,
+          "symbolType": 1
+        },
+        {
+          "event": "aggTrade",
+          "eventTime": 1795832867753,
+          "symbol": "BTCUSDT",
+          "aggregateTradeId": 3555174580,
+          "price": "60124.70",
+          "quantity": "0.428",
+          "normalQuantity": "0.428",
+          "firstTradeId": 8351627746,
+          "lastTradeId": 8351627749,
+          "tradeTime": 1795832867603,
+          "buyerIsMaker": true,
+          "symbolType": 1
+        },
+        {
+          "event": "aggTrade",
+          "eventTime": 1795832867998,
+          "symbol": "BTCUSDT",
+          "aggregateTradeId": 3555174581,
+          "price": "60124.80",
+          "quantity": "0.100",
+          "normalQuantity": "0.100",
+          "firstTradeId": 8351627750,
+          "lastTradeId": 8351627750,
+          "tradeTime": 1795832867847,
+          "buyerIsMaker": false,
+          "symbolType": 1
+        },
+        {
+          "event": "aggTrade",
+          "eventTime": 1795832868206,
+          "symbol": "BTCUSDT",
+          "aggregateTradeId": 3555174582,
+          "price": "60124.80",
+          "quantity": "0.006",
+          "normalQuantity": "0.006",
+          "firstTradeId": 8351627751,
+          "lastTradeId": 8351627751,
+          "tradeTime": 1795832868056,
+          "buyerIsMaker": false,
+          "symbolType": 1
+        }
+      ],
+      "errors": [],
+      "openedAt": "2026-11-28T02:27:50.201Z",
+      "finishedAt": "2026-11-28T02:28:00.205Z"
+    }
+  },
+  "vela": {
+    "workspaceFound": true,
+    "activeCell": {
+      "id": "c1",
+      "symbol": "binance:BTCUSDT",
+      "timeframe": "60",
+      "requestedTimeframe": "60"
+    },
+    "market": {
+      "symbol": "binance:BTCUSDT",
+      "provider": "binance",
+      "timeframe": "60",
+      "bars": 5000,
+      "offline": false
+    },
+    "providers": [
+      {
+        "name": "binance",
+        "displayName": "Binance",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "binance.us",
+        "displayName": "Binance.US",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "coinbase",
+        "displayName": "Coinbase",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "hyperliquid",
+        "displayName": "Hyperliquid",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "bybit",
+        "displayName": "Bybit",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "okx",
+        "displayName": "OKX",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "edgx",
+        "displayName": "Cboe EDGX",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "fx",
+        "displayName": "Forex",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "commodities",
+        "displayName": "Commodities",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "cme",
+        "displayName": "CME Globex",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "fred",
+        "displayName": "FRED",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      },
+      {
+        "name": "economics",
+        "displayName": "Economics",
+        "requiresApiKey": false,
+        "supportedTimeframes": [
+          "1",
+          "3",
+          "5",
+          "15",
+          "30",
+          "45",
+          "60",
+          "120",
+          "180",
+          "240",
+          "360",
+          "480",
+          "720",
+          "D",
+          "W",
+          "M"
+        ],
+        "capabilities": {
+          "enumerate": true,
+          "stream": true,
+          "symbolInfo": true
+        }
+      }
+    ]
+  },
+  "errors": [],
+  "conclusion": {
+    "perpetualContractVerified": true,
+    "nativeOneSecondHistory": true,
+    "nativeOneSecondLive": true,
+    "aggregateTradesAvailable": true,
+    "aggregateTradeStreamAvailable": true,
+    "corsOrNetworkLimitations": [
+      {
+        "test": "ordinaryKlines1s",
+        "error": 400
+      }
+    ]
+  },
+  "finishedAt": "2026-11-28T02:28:00.206Z"
+}
