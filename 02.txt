@@ -1,0 +1,194 @@
+{
+  "reportName": "VELA_MENU_AUDIT",
+  "version": "1.1",
+  "mode": "READ_ONLY",
+  "timestamp": "2026-11-28T01:58:24.038Z",
+  "currentChart": {
+    "timeframeButton": {
+      "id": "vela-topbar-tf",
+      "text": "1m",
+      "ariaLabel": "Timeframe — 1m",
+      "className": "vela-widget-tf-caret quant-chrome-hover-row"
+    },
+    "chartSymbol": "BTCUSDT · 1m",
+    "chartStatus": "Volume 1.25 %R -52.42 BTCUSDT · 1m BTCUSDT · BINANCE · 1m O 60,199.16 H 60,199.16 L 60,189.01 C 60,189.02 -10.14 (-0.02%)"
+  },
+  "dropdown": {
+    "detectedOverlayCount": 0,
+    "overlays": [],
+    "menuItems": [
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "Search chats",
+        "ariaLabel": null,
+        "title": null,
+        "className": "cursor-pointer group/button inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding t"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "1m",
+        "ariaLabel": "Timeframe — 1m",
+        "title": null,
+        "className": "vela-widget-tf-caret quant-chrome-hover-row"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "1D",
+        "ariaLabel": null,
+        "title": null,
+        "className": "vela-bb-range quant-chrome-hover-row"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "7D",
+        "ariaLabel": null,
+        "title": null,
+        "className": "vela-bb-range quant-chrome-hover-row"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "1M",
+        "ariaLabel": null,
+        "title": null,
+        "className": "vela-bb-range quant-chrome-hover-row"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "3M",
+        "ariaLabel": null,
+        "title": null,
+        "className": "vela-bb-range quant-chrome-hover-row"
+      },
+      {
+        "tag": "BUTTON",
+        "role": null,
+        "text": "6M",
+        "ariaLabel": null,
+        "title": null,
+        "className": "vela-bb-range quant-chrome-hover-row"
+      }
+    ],
+    "visibleInputs": []
+  },
+  "marketDataResources": [
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 305
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 306
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 307
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 307
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 307
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 308
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 309
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 309
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 310
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 312
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 312
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/sources",
+      "initiator": "fetch",
+      "durationMs": 313
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/info",
+      "initiator": "fetch",
+      "durationMs": 303
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/symbols",
+      "initiator": "fetch",
+      "durationMs": 431
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance.us/symbols",
+      "initiator": "fetch",
+      "durationMs": 450
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/coinbase/symbols",
+      "initiator": "fetch",
+      "durationMs": 450
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/bybit/symbols",
+      "initiator": "fetch",
+      "durationMs": 538
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles",
+      "initiator": "fetch",
+      "durationMs": 1284
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles",
+      "initiator": "fetch",
+      "durationMs": 1808
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles",
+      "initiator": "fetch",
+      "durationMs": 1285
+    },
+    {
+      "url": "https://ap-south-1.01.data.prod.api.luxalgo.com/v1/binance/BTCUSDT/candles",
+      "initiator": "fetch",
+      "durationMs": 1960
+    }
+  ],
+  "safety": [
+    "Only the timeframe menu was opened.",
+    "No timeframe was selected.",
+    "No network requests were created.",
+    "No account data, passwords or tokens collected.",
+    "No input values or request payloads collected.",
+    "No chart settings were changed."
+  ]
+}
