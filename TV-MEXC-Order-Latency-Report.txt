@@ -1,0 +1,34 @@
+TV MEXC ORDER LATENCY REPORT V1
+Started: 2026-12-05T14:13:30.769Z
+Generated: 2026-12-05T14:14:07.486Z
+
+SUMMARY
+{
+  "capturedOrders": 1,
+  "HTTP200": 1,
+  "API_success": 0,
+  "API_code_zero": 0,
+  "TTFB": {
+    "mean": 1185.8,
+    "median": 1185.8,
+    "p95": 1185.8,
+    "min": 1185.8,
+    "max": 1185.8
+  },
+  "total": {
+    "mean": 1192.3,
+    "median": 1192.3,
+    "p95": 1192.3,
+    "min": 1192.3,
+    "max": 1192.3
+  }
+}
+
+ORDER REQUESTS
+#1 | fetch | 2026-12-05T14:13:38.272Z | HTTP 200 | TTFB 1185.8 ms | TOTAL 1192.3 ms | API code n/a | API success n/a
+
+SECURITY
+- No order was created by this monitor.
+- No request body or response body was saved.
+- No tokens, cookies, authorization headers or order IDs were saved.
+- No request was modified or delayed intentionally.
