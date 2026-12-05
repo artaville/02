@@ -1,0 +1,1009 @@
+{
+  "title": "MEXC Signature Inspector V1",
+  "startedAt": "2026-12-05T12:22:34.091Z",
+  "generatedAt": "2026-12-05T12:23:05.414Z",
+  "page": "https://www.mexc.com/futures/SUI_USDT",
+  "scanFinished": true,
+  "scannedFileCount": 136,
+  "failedFileCount": 4,
+  "totalCharactersScanned": 13965448,
+  "signatureMatches": [],
+  "cryptoIndicators": [
+    {
+      "file": "ytag.js",
+      "term": "crypto.subtle",
+      "characterPosition": 19196
+    },
+    {
+      "file": "ytag.js",
+      "term": "subtle.digest",
+      "characterPosition": 19203
+    },
+    {
+      "file": "ytag.js",
+      "term": "SHA-256",
+      "characterPosition": 19218
+    },
+    {
+      "file": "ytag.js",
+      "term": "getRandomValues",
+      "characterPosition": 19844
+    },
+    {
+      "file": "ytag.js",
+      "term": "TextEncoder",
+      "characterPosition": 19165
+    },
+    {
+      "file": "tag_ww.js",
+      "term": "crypto.subtle",
+      "characterPosition": 50206
+    },
+    {
+      "file": "tag_ww.js",
+      "term": "crypto.subtle",
+      "characterPosition": 50372
+    },
+    {
+      "file": "tag_ww.js",
+      "term": "subtle.digest",
+      "characterPosition": 50213
+    },
+    {
+      "file": "tag_ww.js",
+      "term": "subtle.digest",
+      "characterPosition": 50379
+    },
+    {
+      "file": "tag_ww.js",
+      "term": "SHA-256",
+      "characterPosition": 50394
+    },
+    {
+      "file": "tag_ww.js",
+      "term": "TextEncoder",
+      "characterPosition": 50237
+    },
+    {
+      "file": "tag_ww.js",
+      "term": "TextEncoder",
+      "characterPosition": 50347
+    },
+    {
+      "file": "twitter-ads-uwt.js",
+      "term": "HmacSHA256",
+      "characterPosition": 5215
+    },
+    {
+      "file": "twitter-ads-uwt.js",
+      "term": "SHA256",
+      "characterPosition": 4234
+    },
+    {
+      "file": "twitter-ads-uwt.js",
+      "term": "SHA256",
+      "characterPosition": 5187
+    },
+    {
+      "file": "twitter-ads-uwt.js",
+      "term": "SHA256",
+      "characterPosition": 5258
+    },
+    {
+      "file": "twitter-ads-uwt.js",
+      "term": "HMAC",
+      "characterPosition": 3819
+    },
+    {
+      "file": "twitter-ads-uwt.js",
+      "term": "getRandomValues",
+      "characterPosition": 462
+    },
+    {
+      "file": "twitter-ads-uwt.js",
+      "term": "getRandomValues",
+      "characterPosition": 491
+    },
+    {
+      "file": "twitter-ads-uwt.js",
+      "term": "getRandomValues",
+      "characterPosition": 15962
+    },
+    {
+      "file": "recaptcha__en.js",
+      "term": "crypto.subtle",
+      "characterPosition": 134488
+    },
+    {
+      "file": "recaptcha__en.js",
+      "term": "getRandomValues",
+      "characterPosition": 383551
+    },
+    {
+      "file": "recaptcha__en.js",
+      "term": "TextEncoder",
+      "characterPosition": 119940
+    },
+    {
+      "file": "recaptcha__en.js",
+      "term": "TextEncoder",
+      "characterPosition": 223234
+    },
+    {
+      "file": "recaptcha__en.js",
+      "term": "TextEncoder",
+      "characterPosition": 373715
+    },
+    {
+      "file": "2i8ohq12_x2e0.js",
+      "term": "TextEncoder",
+      "characterPosition": 3482
+    },
+    {
+      "file": "0fpn57pe85dpj.js",
+      "term": "crypto.subtle",
+      "characterPosition": 140309
+    },
+    {
+      "file": "0fpn57pe85dpj.js",
+      "term": "subtle.digest",
+      "characterPosition": 140316
+    },
+    {
+      "file": "0fpn57pe85dpj.js",
+      "term": "SHA-256",
+      "characterPosition": 140331
+    },
+    {
+      "file": "0fpn57pe85dpj.js",
+      "term": "TextEncoder",
+      "characterPosition": 140049
+    },
+    {
+      "file": "0k13uqa4wsz_k.js",
+      "term": "TextEncoder",
+      "characterPosition": 24915
+    },
+    {
+      "file": "27ss798ylit5f.js",
+      "term": "hmac",
+      "characterPosition": 11714
+    },
+    {
+      "file": "0acrf_6tth-lm.js",
+      "term": "crypto.subtle",
+      "characterPosition": 36205
+    },
+    {
+      "file": "0acrf_6tth-lm.js",
+      "term": "crypto.subtle",
+      "characterPosition": 36309
+    },
+    {
+      "file": "0acrf_6tth-lm.js",
+      "term": "crypto.subtle",
+      "characterPosition": 36446
+    },
+    {
+      "file": "0acrf_6tth-lm.js",
+      "term": "subtle.digest",
+      "characterPosition": 36316
+    },
+    {
+      "file": "0acrf_6tth-lm.js",
+      "term": "SHA-256",
+      "characterPosition": 36331
+    },
+    {
+      "file": "0acrf_6tth-lm.js",
+      "term": "TextEncoder",
+      "characterPosition": 36344
+    },
+    {
+      "file": "0acrf_6tth-lm.js",
+      "term": "TextEncoder",
+      "characterPosition": 36510
+    },
+    {
+      "file": "3j4q-4i8ypy6y.js",
+      "term": "TextEncoder",
+      "characterPosition": 418197
+    },
+    {
+      "file": "3j4q-4i8ypy6y.js",
+      "term": "TextEncoder",
+      "characterPosition": 418210
+    },
+    {
+      "file": "3j4q-4i8ypy6y.js",
+      "term": "TextEncoder",
+      "characterPosition": 418250
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "term": "crypto.subtle",
+      "characterPosition": 311043
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "term": "crypto.subtle",
+      "characterPosition": 311159
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "term": "subtle.sign",
+      "characterPosition": 311166
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "term": "SHA-256",
+      "characterPosition": 311094
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "term": "HMAC",
+      "characterPosition": 311082
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "term": "HMAC",
+      "characterPosition": 311179
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "term": "hmac",
+      "characterPosition": 311196
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "term": "TextEncoder",
+      "characterPosition": 310950
+    },
+    {
+      "file": "30-v5hs6i90to.js",
+      "term": "getRandomValues",
+      "characterPosition": 20811
+    },
+    {
+      "file": "30-v5hs6i90to.js",
+      "term": "getRandomValues",
+      "characterPosition": 20844
+    },
+    {
+      "file": "2ka-b2712cwlp.js",
+      "term": "getRandomValues",
+      "characterPosition": 248951
+    },
+    {
+      "file": "3jhbp9bokept1.js",
+      "term": "hmac",
+      "characterPosition": 524658
+    },
+    {
+      "file": "3jhbp9bokept1.js",
+      "term": "hmac",
+      "characterPosition": 524935
+    },
+    {
+      "file": "3jhbp9bokept1.js",
+      "term": "hmac",
+      "characterPosition": 524965
+    },
+    {
+      "file": "3jhbp9bokept1.js",
+      "term": "getRandomValues",
+      "characterPosition": 531043
+    },
+    {
+      "file": "3jhbp9bokept1.js",
+      "term": "getRandomValues",
+      "characterPosition": 531073
+    },
+    {
+      "file": "3jhbp9bokept1.js",
+      "term": "getRandomValues",
+      "characterPosition": 531133
+    }
+  ],
+  "scannedFiles": [
+    {
+      "name": "ytag.js",
+      "url": "https://static.mocortech.com/mx-remote-packages/mxc-web-remote-script/lib/ytag.js",
+      "characters": 36390
+    },
+    {
+      "name": "tag_ww.js",
+      "url": "https://static.mocortech.com/mx-remote-packages/mxc-web-remote-script/lib/tag_ww.js",
+      "characters": 266468
+    },
+    {
+      "name": "fbevents.js",
+      "url": "https://static.mocortech.com/mx-remote-packages/mxc-web-remote-script/lib/fbevents.js?v=2.9.208",
+      "characters": 284921
+    },
+    {
+      "name": "twitter-ads-uwt.js",
+      "url": "https://static.mocortech.com/mx-remote-packages/mxc-web-remote-script/lib/twitter-ads-uwt.js",
+      "characters": 57571
+    },
+    {
+      "name": "recaptcha__en.js",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+      "characters": 875833
+    },
+    {
+      "name": "0q9qv1q880qxf.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js",
+      "characters": 26120
+    },
+    {
+      "name": "1lpsp_0pvseuh.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1lpsp_0pvseuh.js",
+      "characters": 46696
+    },
+    {
+      "name": "2aa926msfxi2a.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2aa926msfxi2a.js",
+      "characters": 31373
+    },
+    {
+      "name": "2i8ohq12_x2e0.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2i8ohq12_x2e0.js",
+      "characters": 165384
+    },
+    {
+      "name": "2cvd0assw1giz.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js",
+      "characters": 207585
+    },
+    {
+      "name": "0bs4wrmdhn2x2.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0bs4wrmdhn2x2.js",
+      "characters": 80742
+    },
+    {
+      "name": "0fpn57pe85dpj.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0fpn57pe85dpj.js",
+      "characters": 143793
+    },
+    {
+      "name": "0k13uqa4wsz_k.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0k13uqa4wsz_k.js",
+      "characters": 50631
+    },
+    {
+      "name": "turbopack-27gopagw982w0.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/turbopack-27gopagw982w0.js",
+      "characters": 10371
+    },
+    {
+      "name": "05lvxcf83nr23.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/05lvxcf83nr23.js",
+      "characters": 13854
+    },
+    {
+      "name": "1rnqd_ymqxy5t.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1rnqd_ymqxy5t.js",
+      "characters": 4041
+    },
+    {
+      "name": "1_1m79nl6z3r6.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1_1m79nl6z3r6.js",
+      "characters": 21218
+    },
+    {
+      "name": "35ba8t2iy69e4.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/35ba8t2iy69e4.js",
+      "characters": 23441
+    },
+    {
+      "name": "0cfx0_ro5w78b.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0cfx0_ro5w78b.js",
+      "characters": 22598
+    },
+    {
+      "name": "0lp3-wshmrmmf.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0lp3-wshmrmmf.js",
+      "characters": 17142
+    },
+    {
+      "name": "3krjzlrnsis8w.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3krjzlrnsis8w.js",
+      "characters": 22223
+    },
+    {
+      "name": "1qs1t4le8lyry.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1qs1t4le8lyry.js",
+      "characters": 14106
+    },
+    {
+      "name": "0n20t175uvh6u.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0n20t175uvh6u.js",
+      "characters": 27362
+    },
+    {
+      "name": "1xace5gdskiu_.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1xace5gdskiu_.js",
+      "characters": 30425
+    },
+    {
+      "name": "1wh7o007bp9tf.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1wh7o007bp9tf.js",
+      "characters": 23221
+    },
+    {
+      "name": "1rqcxutlg79-_.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1rqcxutlg79-_.js",
+      "characters": 30958
+    },
+    {
+      "name": "27ss798ylit5f.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/27ss798ylit5f.js",
+      "characters": 22894
+    },
+    {
+      "name": "24d0bcpcdgg2x.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js",
+      "characters": 25499
+    },
+    {
+      "name": "18rj2ls3ka99l.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/18rj2ls3ka99l.js",
+      "characters": 41271
+    },
+    {
+      "name": "0pxr-qelvdoch.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0pxr-qelvdoch.js",
+      "characters": 21734
+    },
+    {
+      "name": "1x-3yrtroyray.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1x-3yrtroyray.js",
+      "characters": 41422
+    },
+    {
+      "name": "0knaea6ilped_.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0knaea6ilped_.js",
+      "characters": 32979
+    },
+    {
+      "name": "23fwz3za-qu37.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/23fwz3za-qu37.js",
+      "characters": 52853
+    },
+    {
+      "name": "0yn_k7usl8smr.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0yn_k7usl8smr.js",
+      "characters": 28435
+    },
+    {
+      "name": "0acrf_6tth-lm.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0acrf_6tth-lm.js",
+      "characters": 72639
+    },
+    {
+      "name": "1k27ssqw2pu56.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1k27ssqw2pu56.js",
+      "characters": 38858
+    },
+    {
+      "name": "29us6k2cl_ca6.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/29us6k2cl_ca6.js",
+      "characters": 242880
+    },
+    {
+      "name": "3lfbygz806_mz.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3lfbygz806_mz.js",
+      "characters": 44067
+    },
+    {
+      "name": "3j4q-4i8ypy6y.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3j4q-4i8ypy6y.js",
+      "characters": 447382
+    },
+    {
+      "name": "1xtnz-1g98lys.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1xtnz-1g98lys.js",
+      "characters": 62285
+    },
+    {
+      "name": "2blbzfne8jtm1.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js",
+      "characters": 119794
+    },
+    {
+      "name": "0ufgwlxsd_i08.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0ufgwlxsd_i08.js",
+      "characters": 30697
+    },
+    {
+      "name": "3qbi1_v6qv-ow.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3qbi1_v6qv-ow.js",
+      "characters": 165689
+    },
+    {
+      "name": "0l55poihvj9_n.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0l55poihvj9_n.js",
+      "characters": 27706
+    },
+    {
+      "name": "2cp82kk_lom3w.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cp82kk_lom3w.js",
+      "characters": 59837
+    },
+    {
+      "name": "1pam77wigm485.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1pam77wigm485.js",
+      "characters": 26878
+    },
+    {
+      "name": "34_ymwfkd_1l7.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/34_ymwfkd_1l7.js",
+      "characters": 341833
+    },
+    {
+      "name": "3cec856d0-2g8.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3cec856d0-2g8.js",
+      "characters": 51738
+    },
+    {
+      "name": "1milmp4a7oapz.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1milmp4a7oapz.js",
+      "characters": 202052
+    },
+    {
+      "name": "17gugnqrdt1rd.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/17gugnqrdt1rd.js",
+      "characters": 26826
+    },
+    {
+      "name": "24ty6jf15h6c6.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js",
+      "characters": 807253
+    },
+    {
+      "name": "3gp7nl22-6--6.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3gp7nl22-6--6.js",
+      "characters": 52770
+    },
+    {
+      "name": "2ow942k8g1c6u.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2ow942k8g1c6u.js",
+      "characters": 41365
+    },
+    {
+      "name": "0j7vztypuaon4.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0j7vztypuaon4.js",
+      "characters": 76493
+    },
+    {
+      "name": "1drnsb4nsp11r.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1drnsb4nsp11r.js",
+      "characters": 150134
+    },
+    {
+      "name": "3tkubkh7fgf1n.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3tkubkh7fgf1n.js",
+      "characters": 59463
+    },
+    {
+      "name": "30-v5hs6i90to.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/30-v5hs6i90to.js",
+      "characters": 150085
+    },
+    {
+      "name": "0t2uk6xjc-xvi.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0t2uk6xjc-xvi.js",
+      "characters": 33987
+    },
+    {
+      "name": "02uc021t0y6n2.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/02uc021t0y6n2.js",
+      "characters": 738
+    },
+    {
+      "name": "11alq_1k97527.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/11alq_1k97527.js",
+      "characters": 7250
+    },
+    {
+      "name": "1pi3jifwk1s3r.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1pi3jifwk1s3r.js",
+      "characters": 22209
+    },
+    {
+      "name": "2k4-3r-4lzgdj.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2k4-3r-4lzgdj.js",
+      "characters": 19951
+    },
+    {
+      "name": "3qa-ghwdxwaa8.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3qa-ghwdxwaa8.js",
+      "characters": 22160
+    },
+    {
+      "name": "2h4w0zc7wa780.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2h4w0zc7wa780.js",
+      "characters": 28594
+    },
+    {
+      "name": "1d-sr36qigka3.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1d-sr36qigka3.js",
+      "characters": 23007
+    },
+    {
+      "name": "3d-db-1vmt4fw.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3d-db-1vmt4fw.js",
+      "characters": 35462
+    },
+    {
+      "name": "42hht0byzg6n6.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/42hht0byzg6n6.js",
+      "characters": 29219
+    },
+    {
+      "name": "0-qaypheokou9.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0-qaypheokou9.js",
+      "characters": 21765
+    },
+    {
+      "name": "1dr7x9mu42_bc.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1dr7x9mu42_bc.js",
+      "characters": 16053
+    },
+    {
+      "name": "3p-s6tz4wb5ei.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3p-s6tz4wb5ei.js",
+      "characters": 44998
+    },
+    {
+      "name": "25rkmhzq7fhiw.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/25rkmhzq7fhiw.js",
+      "characters": 29588
+    },
+    {
+      "name": "43e0dqf75lvv7.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/43e0dqf75lvv7.js",
+      "characters": 45471
+    },
+    {
+      "name": "351mg36ti1i3i.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/351mg36ti1i3i.js",
+      "characters": 68016
+    },
+    {
+      "name": "27d5ve9q6i1xj.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/27d5ve9q6i1xj.js",
+      "characters": 27443
+    },
+    {
+      "name": "2e5-6rnkaq31n.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2e5-6rnkaq31n.js",
+      "characters": 24677
+    },
+    {
+      "name": "2fa2m621bi1p8.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2fa2m621bi1p8.js",
+      "characters": 30444
+    },
+    {
+      "name": "0v-exx5216v-c.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0v-exx5216v-c.js",
+      "characters": 20405
+    },
+    {
+      "name": "24gmm3ivok18b.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24gmm3ivok18b.js",
+      "characters": 27941
+    },
+    {
+      "name": "3w-0llh5gjznt.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3w-0llh5gjznt.js",
+      "characters": 30256
+    },
+    {
+      "name": "018z8q1k5_a_o.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/018z8q1k5_a_o.js",
+      "characters": 30172
+    },
+    {
+      "name": "3ysk7vhhv059i.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3ysk7vhhv059i.js",
+      "characters": 52975
+    },
+    {
+      "name": "3gm00p49obg6s.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3gm00p49obg6s.js",
+      "characters": 34441
+    },
+    {
+      "name": "106a8f73cz7q6.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/106a8f73cz7q6.js",
+      "characters": 53045
+    },
+    {
+      "name": "41wwxkcd4i8gs.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/41wwxkcd4i8gs.js",
+      "characters": 35516
+    },
+    {
+      "name": "106co68rlxxj4.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/106co68rlxxj4.js",
+      "characters": 1448183
+    },
+    {
+      "name": "1tffezx_hqvmz.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1tffezx_hqvmz.js",
+      "characters": 42070
+    },
+    {
+      "name": "08e43_x57756z.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/08e43_x57756z.js",
+      "characters": 246863
+    },
+    {
+      "name": "1m45yrgoh0-zr.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1m45yrgoh0-zr.js",
+      "characters": 99967
+    },
+    {
+      "name": "2ka-b2712cwlp.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2ka-b2712cwlp.js",
+      "characters": 308715
+    },
+    {
+      "name": "0n4xlriiw5jm6.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0n4xlriiw5jm6.js",
+      "characters": 56840
+    },
+    {
+      "name": "38eui8pm2lx09.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/38eui8pm2lx09.js",
+      "characters": 202100
+    },
+    {
+      "name": "2ot91729y3611.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2ot91729y3611.js",
+      "characters": 97693
+    },
+    {
+      "name": "1m9wdb57mffq7.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1m9wdb57mffq7.js",
+      "characters": 6947
+    },
+    {
+      "name": "26knx_wdw5ox8.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/26knx_wdw5ox8.js",
+      "characters": 39472
+    },
+    {
+      "name": "2pae1_1rcy-c-.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2pae1_1rcy-c-.js",
+      "characters": 158617
+    },
+    {
+      "name": "1yfy2p5grrbz-.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1yfy2p5grrbz-.js",
+      "characters": 24814
+    },
+    {
+      "name": "0qlx1379h0tiq.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0qlx1379h0tiq.js",
+      "characters": 49257
+    },
+    {
+      "name": "2hoq0-82ytm_t.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2hoq0-82ytm_t.js",
+      "characters": 36471
+    },
+    {
+      "name": "0y8v5xon2axp0.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0y8v5xon2axp0.js",
+      "characters": 397692
+    },
+    {
+      "name": "0-6jp8fstb6gi.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0-6jp8fstb6gi.js",
+      "characters": 38222
+    },
+    {
+      "name": "1bpi402-fogjh.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1bpi402-fogjh.js",
+      "characters": 211007
+    },
+    {
+      "name": "33rs2etn2_hgg.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/33rs2etn2_hgg.js",
+      "characters": 62611
+    },
+    {
+      "name": "0xio6mjs2ew04.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0xio6mjs2ew04.js",
+      "characters": 452784
+    },
+    {
+      "name": "1odmq0vlawabi.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1odmq0vlawabi.js",
+      "characters": 37249
+    },
+    {
+      "name": "3ry8fumamq6yl.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3ry8fumamq6yl.js",
+      "characters": 54585
+    },
+    {
+      "name": "2__-hp0-yo6vd.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2__-hp0-yo6vd.js",
+      "characters": 54809
+    },
+    {
+      "name": "0j209m0edvwks.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0j209m0edvwks.js",
+      "characters": 147603
+    },
+    {
+      "name": "3o1tz22497iug.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3o1tz22497iug.js",
+      "characters": 181508
+    },
+    {
+      "name": "3p2myxa9ojenp.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3p2myxa9ojenp.js",
+      "characters": 667526
+    },
+    {
+      "name": "247at1dafontl.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/247at1dafontl.js",
+      "characters": 37252
+    },
+    {
+      "name": "index.js",
+      "url": "https://static.mocortech.com/mx-polyfill/cdn/index.js",
+      "characters": 152
+    },
+    {
+      "name": "0cz1d0mv5g_q7.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "characters": 112541
+    },
+    {
+      "name": "3jh785t8hqama.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3jh785t8hqama.js",
+      "characters": 2168
+    },
+    {
+      "name": "25auh_8nvk43r.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/25auh_8nvk43r.js",
+      "characters": 54012
+    },
+    {
+      "name": "13q_e55beny0p.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/13q_e55beny0p.js",
+      "characters": 486
+    },
+    {
+      "name": "3bmdl9p9klhmr.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3bmdl9p9klhmr.js",
+      "characters": 1530
+    },
+    {
+      "name": "30llwzjetot2c.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/30llwzjetot2c.js",
+      "characters": 25403
+    },
+    {
+      "name": "0yei1p9kjlxut.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0yei1p9kjlxut.js",
+      "characters": 25307
+    },
+    {
+      "name": "2t9dq7ngo6m63.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2t9dq7ngo6m63.js",
+      "characters": 30262
+    },
+    {
+      "name": "0ygr46xo8fm4r.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0ygr46xo8fm4r.js",
+      "characters": 27610
+    },
+    {
+      "name": "0qoh9r7wmwdka.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0qoh9r7wmwdka.js",
+      "characters": 27821
+    },
+    {
+      "name": "2ikill_150ipu.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2ikill_150ipu.js",
+      "characters": 34099
+    },
+    {
+      "name": "3jhbp9bokept1.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3jhbp9bokept1.js",
+      "characters": 919045
+    },
+    {
+      "name": "253evqafcj1j3.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/253evqafcj1j3.js",
+      "characters": 25145
+    },
+    {
+      "name": "2lvh1gc9erd0y.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2lvh1gc9erd0y.js",
+      "characters": 37092
+    },
+    {
+      "name": "2aptkq8d2wllo.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2aptkq8d2wllo.js",
+      "characters": 74720
+    },
+    {
+      "name": "2tk7fh20vh605.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2tk7fh20vh605.js",
+      "characters": 197012
+    },
+    {
+      "name": "3r6t_7xeqkrb6.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3r6t_7xeqkrb6.js",
+      "characters": 199742
+    },
+    {
+      "name": "0hhq4zim8y-le.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0hhq4zim8y-le.js",
+      "characters": 2937
+    },
+    {
+      "name": "0p32ays8n7die.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0p32ays8n7die.js",
+      "characters": 2894
+    },
+    {
+      "name": "1ng4sod8rk2rp.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/1ng4sod8rk2rp.js",
+      "characters": 29283
+    },
+    {
+      "name": "2n7jcxszj7r5e.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2n7jcxszj7r5e.js",
+      "characters": 1030
+    },
+    {
+      "name": "27hbq52qalfe5.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/27hbq52qalfe5.js",
+      "characters": 4662
+    },
+    {
+      "name": "09rsmq_a4a_2o.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/09rsmq_a4a_2o.js",
+      "characters": 1508
+    },
+    {
+      "name": "37y1szshvlt1q.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/37y1szshvlt1q.js",
+      "characters": 47511
+    },
+    {
+      "name": "0d95uywt669bh.js",
+      "url": "https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0d95uywt669bh.js",
+      "characters": 4558
+    }
+  ],
+  "sourceMapFiles": [],
+  "failedFiles": [
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WX9LQSVW",
+      "reason": "Failed to fetch (www.googletagmanager.com)"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-MJQKJST",
+      "reason": "Failed to fetch (www.googletagmanager.com)"
+    },
+    {
+      "url": "https://watchman-sdk.gotoda.co/watchman.umd.js",
+      "reason": "Failed to fetch (watchman-sdk.gotoda.co)"
+    },
+    {
+      "url": "https://trochilus-web.gotoda.co/trochilus-web-sdk-integration.js",
+      "reason": "Failed to fetch (trochilus-web.gotoda.co)"
+    }
+  ]
+}
