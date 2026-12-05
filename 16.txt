@@ -1,0 +1,1648 @@
+{
+  "title": "MEXC Futures Order and TP-SL Capture V4",
+  "startedAt": "2026-12-05T12:15:22.838Z",
+  "generatedAt": "2026-12-05T12:17:59.657Z",
+  "active": false,
+  "page": "https://www.mexc.com/futures/SUI_USDT",
+  "totalEvents": 29,
+  "droppedEvents": 0,
+  "events": [
+    {
+      "seq": 1,
+      "time": "2026-12-05T12:15:29.906Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/profile/compliance/order_query_export_limit",
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 1511.8,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "seq": 2,
+      "time": "2026-12-05T12:15:32.298Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "type",
+        "positionMode",
+        "longParam",
+        "longParam.vol",
+        "longParam.leverage",
+        "longParam.openType",
+        "shortParam",
+        "shortParam.vol",
+        "shortParam.leverage",
+        "shortParam.openType"
+      ],
+      "protectedFieldsPresent": [],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam.vol": 1,
+        "longParam.leverage": 1,
+        "longParam.openType": 1,
+        "shortParam.vol": 1,
+        "shortParam.leverage": 1,
+        "shortParam.openType": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 559.3,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      }
+    },
+    {
+      "seq": 3,
+      "time": "2026-12-05T12:15:34.544Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "type",
+        "positionMode",
+        "longParam",
+        "longParam.vol",
+        "longParam.leverage",
+        "longParam.openType",
+        "shortParam",
+        "shortParam.vol",
+        "shortParam.leverage",
+        "shortParam.openType"
+      ],
+      "protectedFieldsPresent": [],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam.vol": 1,
+        "longParam.leverage": 1,
+        "longParam.openType": 1,
+        "shortParam.vol": 1,
+        "shortParam.leverage": 1,
+        "shortParam.openType": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 724,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      }
+    },
+    {
+      "seq": 4,
+      "time": "2026-12-05T12:15:39.548Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "type",
+        "positionMode",
+        "longParam",
+        "longParam.vol",
+        "longParam.leverage",
+        "longParam.openType",
+        "shortParam",
+        "shortParam.vol",
+        "shortParam.leverage",
+        "shortParam.openType"
+      ],
+      "protectedFieldsPresent": [],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam.vol": 1,
+        "longParam.leverage": 1,
+        "longParam.openType": 1,
+        "shortParam.vol": 1,
+        "shortParam.leverage": 1,
+        "shortParam.openType": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 552.6,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      }
+    },
+    {
+      "seq": 5,
+      "time": "2026-12-05T12:15:42.133Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "type",
+        "positionMode",
+        "longParam",
+        "longParam.vol",
+        "longParam.leverage",
+        "longParam.openType",
+        "shortParam",
+        "shortParam.vol",
+        "shortParam.leverage",
+        "shortParam.openType"
+      ],
+      "protectedFieldsPresent": [],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam.vol": 1,
+        "longParam.leverage": 1,
+        "longParam.openType": 1,
+        "shortParam.vol": 1,
+        "shortParam.leverage": 1,
+        "shortParam.openType": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 788.6,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      }
+    },
+    {
+      "seq": 6,
+      "time": "2026-12-05T12:15:44.654Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "type",
+        "positionMode",
+        "longParam",
+        "longParam.vol",
+        "longParam.leverage",
+        "longParam.openType",
+        "shortParam",
+        "shortParam.vol",
+        "shortParam.leverage",
+        "shortParam.openType"
+      ],
+      "protectedFieldsPresent": [],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam.vol": 1,
+        "longParam.leverage": 1,
+        "longParam.openType": 1,
+        "shortParam.vol": 1,
+        "shortParam.leverage": 1,
+        "shortParam.openType": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 521.9,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      }
+    },
+    {
+      "seq": 7,
+      "time": "2026-12-05T12:15:47.321Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "type",
+        "positionMode",
+        "longParam",
+        "longParam.vol",
+        "longParam.leverage",
+        "longParam.openType",
+        "shortParam",
+        "shortParam.vol",
+        "shortParam.leverage",
+        "shortParam.openType"
+      ],
+      "protectedFieldsPresent": [],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam.vol": 1,
+        "longParam.leverage": 1,
+        "longParam.openType": 1,
+        "shortParam.vol": 1,
+        "shortParam.leverage": 1,
+        "shortParam.openType": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 782.2,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      }
+    },
+    {
+      "seq": 8,
+      "time": "2026-12-05T12:15:49.859Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "type",
+        "positionMode",
+        "longParam",
+        "longParam.vol",
+        "longParam.leverage",
+        "longParam.openType",
+        "shortParam",
+        "shortParam.vol",
+        "shortParam.leverage",
+        "shortParam.openType"
+      ],
+      "protectedFieldsPresent": [],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam.vol": 1,
+        "longParam.leverage": 1,
+        "longParam.openType": 1,
+        "shortParam.vol": 1,
+        "shortParam.leverage": 1,
+        "shortParam.openType": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 528.6,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      }
+    },
+    {
+      "seq": 9,
+      "time": "2026-12-05T12:15:54.728Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "type",
+        "positionMode",
+        "longParam",
+        "longParam.vol",
+        "longParam.leverage",
+        "longParam.openType",
+        "shortParam",
+        "shortParam.vol",
+        "shortParam.leverage",
+        "shortParam.openType"
+      ],
+      "protectedFieldsPresent": [],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam.vol": 1,
+        "longParam.leverage": 1,
+        "longParam.openType": 1,
+        "shortParam.vol": 1,
+        "shortParam.leverage": 1,
+        "shortParam.openType": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 541.6,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      }
+    },
+    {
+      "seq": 10,
+      "time": "2026-12-05T12:15:56.071Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/order/create",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "mtoken",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "side",
+        "openType",
+        "type",
+        "vol",
+        "leverage",
+        "marketCeiling",
+        "volWay",
+        "stopLossPrice",
+        "takeProfitPrice",
+        "lossTrend",
+        "profitTrend",
+        "priceProtect",
+        "p0",
+        "k0",
+        "chash",
+        "mtoken",
+        "ts",
+        "mhash"
+      ],
+      "protectedFieldsPresent": [
+        "p0",
+        "k0",
+        "chash",
+        "mtoken",
+        "mhash"
+      ],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "side": 1,
+        "openType": 1,
+        "type": "5",
+        "vol": 1,
+        "leverage": 1,
+        "stopLossPrice": "0.5440",
+        "takeProfitPrice": "0.5520",
+        "priceProtect": "0"
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 1387.1,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "orderId",
+          "ts"
+        ]
+      }
+    },
+    {
+      "seq": 11,
+      "time": "2026-12-05T12:15:57.284Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/order/list/history_orders",
+      "query": {
+        "symbol": "SUI_USDT",
+        "page_size": "100",
+        "page_num": "1",
+        "states": "3"
+      },
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 588,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "array",
+        "dataCount": 1,
+        "dataItemKeys": [
+          "orderId",
+          "symbol",
+          "positionId",
+          "price",
+          "priceStr",
+          "vol",
+          "leverage",
+          "side",
+          "category",
+          "orderType",
+          "dealAvgPrice",
+          "dealAvgPriceStr",
+          "dealVol",
+          "orderMargin",
+          "takerFee",
+          "makerFee",
+          "profit",
+          "feeCurrency",
+          "openType",
+          "state",
+          "externalOid",
+          "errorCode",
+          "usedMargin",
+          "createTime",
+          "updateTime",
+          "lossTrend",
+          "profitTrend",
+          "stopLossPrice",
+          "takeProfitPrice",
+          "priceProtect",
+          "positionMode",
+          "version",
+          "showCancelReason",
+          "showProfitRateShare",
+          "bboTypeNum",
+          "totalFee",
+          "zeroSaveTotalFeeBinance",
+          "zeroTradeTotalFeeBinance",
+          "lowSaveTotalFee",
+          "fee",
+          "positionDrop",
+          "takerFeeRate",
+          "makerFeeRate",
+          "feeRates"
+        ]
+      }
+    },
+    {
+      "seq": 12,
+      "time": "2026-12-05T12:15:57.903Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/position/profit_sharing/all",
+      "query": {
+        "symbol": "SUI_USDT"
+      },
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 685.1,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "msg",
+          "data"
+        ],
+        "success": true,
+        "code": 200,
+        "message": "success",
+        "dataType": "object",
+        "dataKeys": [
+          "symbol",
+          "positionId",
+          "isAirDropPosition",
+          "isFirstWin",
+          "consecutiveProfits",
+          "isOpenLong",
+          "isOpenShort",
+          "isCloseLong",
+          "isCloseShort",
+          "isHighPnlRatePopup"
+        ]
+      }
+    },
+    {
+      "seq": 13,
+      "time": "2026-12-05T12:15:58.932Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/order/list/open_orders",
+      "query": {
+        "page_size": "200"
+      },
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 661.7,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "array",
+        "dataCount": 0
+      }
+    },
+    {
+      "seq": 14,
+      "time": "2026-12-05T12:15:59.098Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/position/open_positions",
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 679.5,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "array",
+        "dataCount": 1,
+        "dataItemKeys": [
+          "positionId",
+          "symbol",
+          "positionType",
+          "openType",
+          "state",
+          "holdVol",
+          "frozenVol",
+          "closeVol",
+          "holdAvgPrice",
+          "holdAvgPriceFullyScale",
+          "openAvgPrice",
+          "openAvgPriceFullyScale",
+          "closeAvgPrice",
+          "liquidatePrice",
+          "oim",
+          "im",
+          "holdFee",
+          "realised",
+          "leverage",
+          "marginRatio",
+          "createTime",
+          "updateTime",
+          "autoAddIm",
+          "version",
+          "profitRatio",
+          "newOpenAvgPrice",
+          "newCloseAvgPrice",
+          "closeProfitLoss",
+          "fee",
+          "deductFeeList",
+          "totalFee",
+          "zeroSaveTotalFeeBinance",
+          "zeroTradeTotalFeeBinance",
+          "lowSaveTotalFee",
+          "positionDrop",
+          "feeRates",
+          "unRealizedPnl"
+        ]
+      }
+    },
+    {
+      "seq": 15,
+      "time": "2026-12-05T12:16:12.441Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/position/leverage",
+      "query": {
+        "symbol": "SUI_USDT"
+      },
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 522.4,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "array",
+        "dataCount": 2,
+        "dataItemKeys": [
+          "level",
+          "maxVol",
+          "mmr",
+          "imr",
+          "positionType",
+          "openType",
+          "leverage",
+          "limitBySys",
+          "currentMmr",
+          "maxLeverageView"
+        ]
+      }
+    },
+    {
+      "seq": 16,
+      "time": "2026-12-05T12:16:22.335Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/stoporder/place/v2",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "mtoken",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "stopLossPrice",
+        "lossTrend",
+        "ensureStopLoss",
+        "positionId",
+        "profitLossVolType",
+        "volType",
+        "takeProfitReverse",
+        "stopLossReverse",
+        "priceProtect",
+        "p0",
+        "k0",
+        "chash",
+        "mtoken",
+        "ts",
+        "mhash"
+      ],
+      "protectedFieldsPresent": [
+        "positionId",
+        "p0",
+        "k0",
+        "chash",
+        "mtoken",
+        "mhash"
+      ],
+      "safeBody": {
+        "stopLossPrice": 0.5435,
+        "priceProtect": "0"
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 617,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "string"
+      }
+    },
+    {
+      "seq": 17,
+      "time": "2026-12-05T12:16:30.358Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/stoporder/cancel",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "0",
+        "0.stopPlanOrderId"
+      ],
+      "protectedFieldsPresent": [
+        "0.stopPlanOrderId"
+      ],
+      "safeBody": {},
+      "status": 200,
+      "ok": true,
+      "durationMs": 562,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code"
+        ],
+        "success": true,
+        "code": 0
+      }
+    },
+    {
+      "seq": 18,
+      "time": "2026-12-05T12:16:36.521Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/profile/compliance/order_query_export_limit",
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 1226.4,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "seq": 19,
+      "time": "2026-12-05T12:16:54.691Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/stoporder/change_plan_order",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "mtoken",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "takeProfitPrice",
+        "stopLossPrice",
+        "profitTrend",
+        "lossTrend",
+        "ensureStopLoss",
+        "orderId",
+        "takeProfitVolume",
+        "takeProfitReverse",
+        "stopLossVolume",
+        "stopLossReverse"
+      ],
+      "protectedFieldsPresent": [
+        "orderId"
+      ],
+      "safeBody": {
+        "takeProfitPrice": 0.552,
+        "stopLossPrice": 0.5435,
+        "takeProfitVolume": 1,
+        "stopLossVolume": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 829.3,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code"
+        ],
+        "success": true,
+        "code": 0
+      }
+    },
+    {
+      "seq": 20,
+      "time": "2026-12-05T12:17:09.853Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/stoporder/change_plan_order",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "mtoken",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "takeProfitPrice",
+        "stopLossPrice",
+        "profitTrend",
+        "lossTrend",
+        "ensureStopLoss",
+        "orderId",
+        "takeProfitVolume",
+        "takeProfitReverse",
+        "stopLossVolume",
+        "stopLossReverse"
+      ],
+      "protectedFieldsPresent": [
+        "orderId"
+      ],
+      "safeBody": {
+        "takeProfitPrice": 0.553,
+        "stopLossPrice": 0.5435,
+        "takeProfitVolume": 1,
+        "stopLossVolume": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 512.1,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code"
+        ],
+        "success": true,
+        "code": 0
+      }
+    },
+    {
+      "seq": 21,
+      "time": "2026-12-05T12:17:16.682Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/position/leverage",
+      "query": {
+        "symbol": "SUI_USDT"
+      },
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 818.5,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "array",
+        "dataCount": 2,
+        "dataItemKeys": [
+          "level",
+          "maxVol",
+          "mmr",
+          "imr",
+          "positionType",
+          "openType",
+          "leverage",
+          "limitBySys",
+          "currentMmr",
+          "maxLeverageView"
+        ]
+      }
+    },
+    {
+      "seq": 22,
+      "time": "2026-12-05T12:17:37.461Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/stoporder/change_plan_order",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "mtoken",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "takeProfitPrice",
+        "stopLossPrice",
+        "profitTrend",
+        "lossTrend",
+        "ensureStopLoss",
+        "orderId",
+        "takeProfitVolume",
+        "takeProfitReverse",
+        "stopLossVolume",
+        "stopLossReverse"
+      ],
+      "protectedFieldsPresent": [
+        "orderId"
+      ],
+      "safeBody": {
+        "takeProfitPrice": 0.553,
+        "stopLossPrice": 0.5435,
+        "takeProfitVolume": 1,
+        "stopLossVolume": 1
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 565.2,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code"
+        ],
+        "success": true,
+        "code": 0
+      }
+    },
+    {
+      "seq": 23,
+      "time": "2026-12-05T12:17:45.031Z",
+      "method": "POST",
+      "path": "/api/platform/futures/api/v1/private/order/create",
+      "headerNames": [
+        "authorization",
+        "content-type",
+        "language",
+        "mtoken",
+        "x-language",
+        "x-mxc-nonce",
+        "x-mxc-sign"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true,
+        "cookie": false
+      },
+      "bodyFields": [
+        "symbol",
+        "openType",
+        "positionId",
+        "leverage",
+        "type",
+        "vol",
+        "side",
+        "priceProtect",
+        "p0",
+        "k0",
+        "chash",
+        "mtoken",
+        "ts",
+        "mhash"
+      ],
+      "protectedFieldsPresent": [
+        "positionId",
+        "p0",
+        "k0",
+        "chash",
+        "mtoken",
+        "mhash"
+      ],
+      "safeBody": {
+        "symbol": "SUI_USDT",
+        "openType": 1,
+        "leverage": 1,
+        "type": 5,
+        "vol": 1,
+        "side": 4,
+        "priceProtect": "0"
+      },
+      "status": 200,
+      "ok": true,
+      "durationMs": 652.9,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "orderId",
+          "ts"
+        ]
+      }
+    },
+    {
+      "seq": 24,
+      "time": "2026-12-05T12:17:45.625Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/profile/compliance/order_query_export_limit",
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 624.9,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "seq": 25,
+      "time": "2026-12-05T12:17:45.820Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/order/list/history_orders",
+      "query": {
+        "symbol": "SUI_USDT",
+        "page_size": "100",
+        "page_num": "1",
+        "states": "3"
+      },
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 762.8,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "array",
+        "dataCount": 2,
+        "dataItemKeys": [
+          "orderId",
+          "symbol",
+          "positionId",
+          "price",
+          "priceStr",
+          "vol",
+          "leverage",
+          "side",
+          "category",
+          "orderType",
+          "dealAvgPrice",
+          "dealAvgPriceStr",
+          "dealVol",
+          "orderMargin",
+          "takerFee",
+          "makerFee",
+          "profit",
+          "feeCurrency",
+          "openType",
+          "state",
+          "externalOid",
+          "errorCode",
+          "usedMargin",
+          "createTime",
+          "updateTime",
+          "positionMode",
+          "version",
+          "showCancelReason",
+          "showProfitRateShare",
+          "pnlRate",
+          "openAvgPrice",
+          "bboTypeNum",
+          "totalFee",
+          "zeroSaveTotalFeeBinance",
+          "zeroTradeTotalFeeBinance",
+          "lowSaveTotalFee",
+          "fee",
+          "positionDrop",
+          "takerFeeRate",
+          "makerFeeRate",
+          "feeRates"
+        ]
+      }
+    },
+    {
+      "seq": 26,
+      "time": "2026-12-05T12:17:46.916Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/position/profit_sharing/all",
+      "query": {
+        "symbol": "SUI_USDT"
+      },
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 553.2,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "msg",
+          "data"
+        ],
+        "success": true,
+        "code": 200,
+        "message": "success",
+        "dataType": "object",
+        "dataKeys": [
+          "symbol",
+          "positionId",
+          "isAirDropPosition",
+          "isFirstWin",
+          "consecutiveProfits",
+          "isOpenLong",
+          "isOpenShort",
+          "isCloseLong",
+          "isCloseShort",
+          "isHighPnlRatePopup"
+        ]
+      }
+    },
+    {
+      "seq": 27,
+      "time": "2026-12-05T12:17:47.565Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/position/list/history_positions",
+      "query": {
+        "symbol": "SUI_USDT",
+        "page_size": "20",
+        "page_num": "1"
+      },
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 530.8,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "array",
+        "dataCount": 1,
+        "dataItemKeys": [
+          "positionId",
+          "symbol",
+          "positionType",
+          "openType",
+          "state",
+          "holdVol",
+          "frozenVol",
+          "closeVol",
+          "holdAvgPrice",
+          "holdAvgPriceFullyScale",
+          "openAvgPrice",
+          "openAvgPriceFullyScale",
+          "closeAvgPrice",
+          "liquidatePrice",
+          "oim",
+          "im",
+          "holdFee",
+          "realised",
+          "leverage",
+          "createTime",
+          "updateTime",
+          "autoAddIm",
+          "version",
+          "profitRatio",
+          "newOpenAvgPrice",
+          "newCloseAvgPrice",
+          "closeProfitLoss",
+          "fee",
+          "positionShowStatus",
+          "deductFeeList",
+          "totalFee",
+          "zeroSaveTotalFeeBinance",
+          "zeroTradeTotalFeeBinance",
+          "lowSaveTotalFee",
+          "positionDrop",
+          "feeRates"
+        ]
+      }
+    },
+    {
+      "seq": 28,
+      "time": "2026-12-05T12:17:47.809Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/position/open_positions",
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 867,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "array",
+        "dataCount": 0
+      }
+    },
+    {
+      "seq": 29,
+      "time": "2026-12-05T12:17:49.369Z",
+      "method": "GET",
+      "path": "/api/platform/futures/api/v1/private/profile/compliance/order_query_export_limit",
+      "headerNames": [
+        "authorization",
+        "language",
+        "x-language"
+      ],
+      "securityHeadersPresent": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false,
+        "cookie": false
+      },
+      "bodyFields": [],
+      "protectedFieldsPresent": [],
+      "safeBody": null,
+      "status": 200,
+      "ok": true,
+      "durationMs": 1364.8,
+      "response": {
+        "responseKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "success": true,
+        "code": 0,
+        "dataType": "object",
+        "dataKeys": [
+          "hit"
+        ]
+      }
+    }
+  ]
+}
