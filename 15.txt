@@ -1,0 +1,732 @@
+{
+  "title": "MEXC Futures Order API Capture V2",
+  "startedAt": "2026-12-05T12:02:46.383Z",
+  "generatedAt": "2026-12-05T12:03:34.271Z",
+  "active": true,
+  "page": "https://www.mexc.com/futures/SNDKSTOCK_USDT",
+  "totalEvents": 20,
+  "events": [
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/profile/compliance/order_query_export_limit",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 1668.6,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "hit"
+        ]
+      },
+      "error": null,
+      "sequence": 1,
+      "time": "2026-12-05T12:02:50.506Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/profile/compliance/order_query_export_limit",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 1019.7,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "hit"
+        ]
+      },
+      "error": null,
+      "sequence": 2,
+      "time": "2026-12-05T12:02:56.534Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "symbol": "SNDKSTOCK_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam": "[VALUE HIDDEN]",
+        "shortParam": "[VALUE HIDDEN]"
+      },
+      "status": 200,
+      "durationMs": 535.3,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      },
+      "error": null,
+      "sequence": 3,
+      "time": "2026-12-05T12:03:00.111Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "symbol": "SNDKSTOCK_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam": "[VALUE HIDDEN]",
+        "shortParam": "[VALUE HIDDEN]"
+      },
+      "status": 200,
+      "durationMs": 685.9,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      },
+      "error": null,
+      "sequence": 4,
+      "time": "2026-12-05T12:03:02.136Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "symbol": "SNDKSTOCK_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam": "[VALUE HIDDEN]",
+        "shortParam": "[VALUE HIDDEN]"
+      },
+      "status": 200,
+      "durationMs": 515.6,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      },
+      "error": null,
+      "sequence": 5,
+      "time": "2026-12-05T12:03:07.167Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/change_leverage",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "leverageMode": 1,
+        "leverage": 1,
+        "positionType": 1,
+        "symbol": "SNDKSTOCK_USDT",
+        "openType": "1",
+        "marginSelected": true,
+        "leverageSelected": true
+      },
+      "status": 200,
+      "durationMs": 647.3,
+      "response": {
+        "success": true,
+        "code": 0
+      },
+      "error": null,
+      "sequence": 6,
+      "time": "2026-12-05T12:03:09.163Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/leverage?symbol=SNDKSTOCK_USDT",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 560.8,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "0",
+          "1"
+        ]
+      },
+      "error": null,
+      "sequence": 7,
+      "time": "2026-12-05T12:03:09.857Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "symbol": "SNDKSTOCK_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam": "[VALUE HIDDEN]",
+        "shortParam": "[VALUE HIDDEN]"
+      },
+      "status": 200,
+      "durationMs": 514.2,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      },
+      "error": null,
+      "sequence": 8,
+      "time": "2026-12-05T12:03:10.144Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/change_leverage",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "leverageMode": 1,
+        "leverage": 1,
+        "positionType": 2,
+        "symbol": "SNDKSTOCK_USDT",
+        "openType": "1",
+        "marginSelected": true,
+        "leverageSelected": true
+      },
+      "status": 200,
+      "durationMs": 495.8,
+      "response": {
+        "success": true,
+        "code": 0
+      },
+      "error": null,
+      "sequence": 9,
+      "time": "2026-12-05T12:03:13.225Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/leverage?symbol=SNDKSTOCK_USDT",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 549.6,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "0",
+          "1"
+        ]
+      },
+      "error": null,
+      "sequence": 10,
+      "time": "2026-12-05T12:03:13.830Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "symbol": "SNDKSTOCK_USDT",
+        "type": 5,
+        "positionMode": 1,
+        "longParam": "[VALUE HIDDEN]",
+        "shortParam": "[VALUE HIDDEN]"
+      },
+      "status": 200,
+      "durationMs": 546.6,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "longLiquidatePrice",
+          "shortLiquidatePrice"
+        ]
+      },
+      "error": null,
+      "sequence": 11,
+      "time": "2026-12-05T12:03:14.130Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/order/create?mhash=%5BHIDDEN%5D",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "mtoken",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "symbol": "SNDKSTOCK_USDT",
+        "side": 1,
+        "openType": 1,
+        "type": "5",
+        "vol": 1,
+        "leverage": 1,
+        "marketCeiling": "[VALUE HIDDEN]",
+        "volWay": "[VALUE HIDDEN]",
+        "priceProtect": "0",
+        "p0": "[VALUE HIDDEN]",
+        "k0": "[VALUE HIDDEN]",
+        "chash": "[VALUE HIDDEN]",
+        "mtoken": "[VALUE HIDDEN]",
+        "ts": "[VALUE HIDDEN]",
+        "mhash": "[VALUE HIDDEN]"
+      },
+      "status": 200,
+      "durationMs": 833.7,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "orderId",
+          "ts"
+        ]
+      },
+      "error": null,
+      "sequence": 12,
+      "time": "2026-12-05T12:03:15.649Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/order/list/history_orders?category=1&page_num=1&page_size=100&states=3&symbol=SNDKSTOCK_USDT",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 763.5,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "error": null,
+      "sequence": 13,
+      "time": "2026-12-05T12:03:16.695Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/profit_sharing/all?lang=%5BHIDDEN%5D&orderId=%5BHIDDEN%5D&orderState=%5BHIDDEN%5D&symbol=SNDKSTOCK_USDT",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 536.9,
+      "response": {
+        "success": true,
+        "code": 200,
+        "message": "success",
+        "dataKeys": [
+          "symbol",
+          "positionId",
+          "isAirDropPosition",
+          "isFirstWin",
+          "consecutiveProfits",
+          "isOpenLong",
+          "isOpenShort",
+          "isCloseLong",
+          "isCloseShort",
+          "isHighPnlRatePopup"
+        ]
+      },
+      "error": null,
+      "sequence": 14,
+      "time": "2026-12-05T12:03:17.514Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/open_positions",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 807.4,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "0"
+        ]
+      },
+      "error": null,
+      "sequence": 15,
+      "time": "2026-12-05T12:03:18.532Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/order/create?mhash=%5BHIDDEN%5D",
+      "headers": {
+        "names": [
+          "authorization",
+          "content-type",
+          "language",
+          "mtoken",
+          "x-language",
+          "x-mxc-nonce",
+          "x-mxc-sign"
+        ],
+        "authorization": true,
+        "mexcSignature": true,
+        "mexcNonce": true
+      },
+      "credentials": "include",
+      "requestBody": {
+        "symbol": "SNDKSTOCK_USDT",
+        "openType": 1,
+        "positionId": "[VALUE HIDDEN]",
+        "leverage": 1,
+        "type": 5,
+        "vol": 1,
+        "side": 4,
+        "flashClose": "[VALUE HIDDEN]",
+        "priceProtect": "0",
+        "p0": "[VALUE HIDDEN]",
+        "k0": "[VALUE HIDDEN]",
+        "chash": "[VALUE HIDDEN]",
+        "mtoken": "[VALUE HIDDEN]",
+        "ts": "[VALUE HIDDEN]",
+        "mhash": "[VALUE HIDDEN]"
+      },
+      "status": 200,
+      "durationMs": 888.3,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "orderId",
+          "ts"
+        ]
+      },
+      "error": null,
+      "sequence": 16,
+      "time": "2026-12-05T12:03:22.492Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/order/list/history_orders?category=1&page_num=1&page_size=100&states=3&symbol=SNDKSTOCK_USDT",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 679.1,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "error": null,
+      "sequence": 17,
+      "time": "2026-12-05T12:03:23.314Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/profit_sharing/all?lang=%5BHIDDEN%5D&orderId=%5BHIDDEN%5D&orderState=%5BHIDDEN%5D&symbol=SNDKSTOCK_USDT",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 493.6,
+      "response": {
+        "success": true,
+        "code": 200,
+        "message": "success",
+        "dataKeys": [
+          "symbol",
+          "positionId",
+          "isAirDropPosition",
+          "isFirstWin",
+          "consecutiveProfits",
+          "isOpenLong",
+          "isOpenShort",
+          "isCloseLong",
+          "isCloseShort",
+          "isHighPnlRatePopup"
+        ]
+      },
+      "error": null,
+      "sequence": 18,
+      "time": "2026-12-05T12:03:24.247Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/list/history_positions?page_num=1&page_size=20&symbol=SNDKSTOCK_USDT",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 536.3,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "error": null,
+      "sequence": 19,
+      "time": "2026-12-05T12:03:24.744Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/position/open_positions",
+      "headers": {
+        "names": [
+          "authorization",
+          "language",
+          "x-language"
+        ],
+        "authorization": true,
+        "mexcSignature": false,
+        "mexcNonce": false
+      },
+      "credentials": "include",
+      "requestBody": null,
+      "status": 200,
+      "durationMs": 650.8,
+      "response": {
+        "success": true,
+        "code": 0,
+        "dataKeys": []
+      },
+      "error": null,
+      "sequence": 20,
+      "time": "2026-12-05T12:03:25.278Z"
+    }
+  ]
+}
