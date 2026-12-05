@@ -1,0 +1,32 @@
+MEXC NATIVE SIGNED LATENCY V1
+Generated: 2026-12-05T13:47:00.149Z
+Page: https://www.mexc.com/futures/SUI_USDT
+Samples per endpoint: 30
+
+Native Futures signed calculator preflight: HTTP 200 | TTFB 567.9 ms | Total 601.5 ms
+Preflight API: {"success":true,"code":0}
+
+SUMMARY
+MEXC Common Ping: responses=30/30, HTTP200=30, API-success=30, TTFB mean=472.08 ms, median=434.8 ms, p95=589.26 ms, min=413.6 ms, max=1024.7 ms, total median=448.2 ms
+TradingView unauthenticated invalid POST: responses=30/30, HTTP200=30, API-success=0, TTFB mean=450.84 ms, median=444.85 ms, p95=493.61 ms, min=399.5 ms, max=730.2 ms, total median=476.05 ms
+Native Futures signed calculator: responses=30/30, HTTP200=30, API-success=30, TTFB mean=540.26 ms, median=520.95 ms, p95=620.74 ms, min=485 ms, max=687 ms, total median=547.95 ms
+
+TIME OFFSET
+MEXC frontend store offset: -1176 ms
+Common ping estimate: -458 ms
+
+SIGNER CHECK
+Local MD5 self-test: PASS
+Captured body length: 144
+Captured body keys: symbol, type, positionMode, longParam, shortParam
+
+SAFETY / INTERPRETATION
+- Native signed endpoint only calculates liquidation price; no order was placed.
+- Authorization token, cookies, signatures, raw request body and response bodies are not included.
+- TradingView path remains an unauthenticated invalid {} POST; not equivalent to a valid trading operation.
+- Requests were sequential with randomized endpoint order.
+
+SAMPLE DETAILS
+Native: 1:631.9ms/HTTP200/{"success":true,"code":0} | 2:594.2ms/HTTP200/{"success":true,"code":0} | 3:543.2ms/HTTP200/{"success":true,"code":0} | 4:551.9ms/HTTP200/{"success":true,"code":0} | 5:518.7ms/HTTP200/{"success":true,"code":0} | 6:500.1ms/HTTP200/{"success":true,"code":0} | 7:552.8ms/HTTP200/{"success":true,"code":0} | 8:687ms/HTTP200/{"success":true,"code":0} | 9:564.2ms/HTTP200/{"success":true,"code":0} | 10:485ms/HTTP200/{"success":true,"code":0} | 11:565.8ms/HTTP200/{"success":true,"code":0} | 12:500.9ms/HTTP200/{"success":true,"code":0} | 13:523.2ms/HTTP200/{"success":true,"code":0} | 14:518.4ms/HTTP200/{"success":true,"code":0} | 15:516.5ms/HTTP200/{"success":true,"code":0} | 16:531.2ms/HTTP200/{"success":true,"code":0} | 17:524.4ms/HTTP200/{"success":true,"code":0} | 18:509.2ms/HTTP200/{"success":true,"code":0} | 19:501.1ms/HTTP200/{"success":true,"code":0} | 20:497.7ms/HTTP200/{"success":true,"code":0} | 21:517.7ms/HTTP200/{"success":true,"code":0} | 22:582.4ms/HTTP200/{"success":true,"code":0} | 23:500.1ms/HTTP200/{"success":true,"code":0} | 24:590.3ms/HTTP200/{"success":true,"code":0} | 25:607.1ms/HTTP200/{"success":true,"code":0} | 26:489.3ms/HTTP200/{"success":true,"code":0} | 27:510.4ms/HTTP200/{"success":true,"code":0} | 28:502.2ms/HTTP200/{"success":true,"code":0} | 29:578.5ms/HTTP200/{"success":true,"code":0} | 30:512.3ms/HTTP200/{"success":true,"code":0}
+Common: 1:596.1ms/HTTP200 | 2:539.8ms/HTTP200 | 3:498.7ms/HTTP200 | 4:439.8ms/HTTP200 | 5:413.7ms/HTTP200 | 6:431.8ms/HTTP200 | 7:419.1ms/HTTP200 | 8:475.7ms/HTTP200 | 9:415.1ms/HTTP200 | 10:434.8ms/HTTP200 | 11:500.5ms/HTTP200 | 12:580.9ms/HTTP200 | 13:418.1ms/HTTP200 | 14:462.8ms/HTTP200 | 15:475.9ms/HTTP200 | 16:443.5ms/HTTP200 | 17:423.3ms/HTTP200 | 18:467.4ms/HTTP200 | 19:1024.7ms/HTTP200 | 20:448.2ms/HTTP200 | 21:435.7ms/HTTP200 | 22:416.6ms/HTTP200 | 23:427.4ms/HTTP200 | 24:433.1ms/HTTP200 | 25:413.6ms/HTTP200 | 26:434.8ms/HTTP200 | 27:419.8ms/HTTP200 | 28:422.1ms/HTTP200 | 29:430.1ms/HTTP200 | 30:419.3ms/HTTP200
+TV: 1:730.2ms/HTTP200 | 2:452.2ms/HTTP200 | 3:455.9ms/HTTP200 | 4:497.3ms/HTTP200 | 5:406.2ms/HTTP200 | 6:402.2ms/HTTP200 | 7:481.6ms/HTTP200 | 8:409.1ms/HTTP200 | 9:489.1ms/HTTP200 | 10:455ms/HTTP200 | 11:415.1ms/HTTP200 | 12:422ms/HTTP200 | 13:423.9ms/HTTP200 | 14:466ms/HTTP200 | 15:431.1ms/HTTP200 | 16:444.2ms/HTTP200 | 17:444.5ms/HTTP200 | 18:460.4ms/HTTP200 | 19:434.4ms/HTTP200 | 20:447.1ms/HTTP200 | 21:417.1ms/HTTP200 | 22:421ms/HTTP200 | 23:449.6ms/HTTP200 | 24:403.8ms/HTTP200 | 25:445.2ms/HTTP200 | 26:473.1ms/HTTP200 | 27:433.8ms/HTTP200 | 28:464.4ms/HTTP200 | 29:450.1ms/HTTP200 | 30:399.5ms/HTTP200
