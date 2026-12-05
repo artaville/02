@@ -1,0 +1,906 @@
+{
+  "title": "MEXC Endpoint Signer Inspector V1",
+  "startedAt": "2026-12-05T13:24:52.126Z",
+  "generatedAt": "2026-12-05T13:24:58.769Z",
+  "page": "https://www.mexc.com/futures/SUI_USDT",
+  "finished": true,
+  "discoveredFileCount": 152,
+  "scannedFileCount": 152,
+  "totalCharacters": 12904746,
+  "endpointFindingCount": 7,
+  "signerFindingCount": 9,
+  "endpointFindings": [
+    {
+      "file": "2blbzfne8jtm1.js",
+      "endpoint": "ORDER_CREATE",
+      "endpointLabel": "Create Order",
+      "position": 72621,
+      "sourceLength": 119794,
+      "signerOptionInNearbyCode": "NOT_EXPLICIT_IN_CONTEXT",
+      "context": "posure.General_hoverShow\"}ep({requirement_id:64,track_sign:t,hover_name:r})},\"yC\",0,function(e){(0,c.a)(\"General_navigationBarQuicklyFunctionClick\",{...e})},\"Op\",0,e=>{(0,c.a)(\"General_popupCheckBoxClick\",{requirement_id:194,track_sign:\"amochaWeb.b2763.c3462.d3465.click.General_popupCheckBoxClick\",popup_id:\"Future0052\",popup_name:\"编辑自选交易对\",is_select:e.is_select,box_rank:1})},\"B7\",0,function(e){(0,c.a)(\"General_popupSecondaryButtonClick\",{page_name:window.location.href,...e})},\"HJ\",0,function(e){(0,c.a)(\"General_popupSecondaryButtonClick\",{...e})},\"CA\",0,function(){(0,c.a)(\"General_popupShow\",{requirement_id:194,track_sign:\"amochaWeb.b2763.c3462.d3463.pageview.General_popupShow\",popup_id:\"Future0052\",popup_name:\"编辑自选交易对\"})},\"O9\",0,function({button_name:e}){(0,c.a)(\"General_popupClick\",{requirement_id:154,track_sign:\"amochaWeb.b2763.c3368.d3370.click.General_popupClick\",button_name:e,popup_id:\"Future0044\",popup_name:\"默认滑杆推荐\"})},\"Fa\",0,function(){(0,c.a)(\"General_popupShow\",{requirement_id:154,track_sign:\"amochaWeb.b2763.c3368.d3369.pageview.General_popupShow\",popup_id:\"Future0044\",popup_name:\"默认滑杆推荐\"})},\"x_\",0,function(e){(0,c.a)(\"b3920_c4359_popupClick\",{requirement_id:251,track_sign:\"aWEB.b3920.c4359.click.b3920_c4359_popupClick\",...e})},\"Lg\",0,function(e){(0,c.a)(\"b3920_c4359_popupShow\",{requirement_id:251,track_sign:\"aWEB.b3920.c4359.exposure.b3920_c4359_popupShow\",...e})},\"mv\",0,function(e){(0,c.a)(\"b3920_c4360_popupShow\",{requirement_id:251,track_sign:\"aWEB.b3920.c4360.exposure.b3920_c4360_popupShow\",...e})}],283508)},236605,e=>{\"use strict\";var t=e.i(922044),r=e.i(230062);let n=(e,t)=>{let{duration:r=0,count:n=1,maxExecGap:o=0}=t||{},i=0,a=0,c=0,s=0;function u(t){if(0===i&&(a=Date.now(),0===c&&(s=Date.now())),i>=n&&Date.now()-a>=r){if(i=0,a=Date.now(),Date.now()-s<o&&c>0)return;return s=Date.now(),c++,e(t)}i++}return u.clear=()=>{i=0,a=0},u},o=[\"/order/submit\",\"/order/create\",\"/planorder/place\",\"/trackorder/place\"],i=n((e={})=>{try{setTimeout(()=>{(0,r.f)({error:Error(\"tv push kline error4\"),tags:{type:\"tv-subscribeBars4\"},extra:e})})}catch(e){}},{count:10,duration:6e4,maxExecGap:18e5}),a=e=>{if(window?._appStore?.store?.getState()?.com?.multipleLayout&&!window?._appStore?.store?.getState()?.com?.multipleLayout?.isSingleLayout){let t=e?.realtimeStorageCnt||0,r=window?._appStore?.store?.getState()?.com?.multipleLayout;t>0&&t!==parseInt(r?.layoutType||\"0\")&&i({...e,activeIndex:r?.activeIndex,layoutType:r?.layoutType,symbolList:r?.symbolList})}};a.clear=i.clear;let c=n((e={})=>{try{setTimeout(()=>{(0,r.f)({error:Error(\"tv no update error\"),tags:{type:\"tv-noupdate\"},extra:e})})}catch(e){}},{count:0,duration:0,maxExecGap:18e5}),s=[\"/account/assets\",\"/position/open_positions\",\"/order/list/open_orders\",\"/order/create\",\"/planorder/place/v2\",\"/trackorder/place\",\"/stoporder/place/v2\",\"/order/cancel_all\",\"/order/cancel\",\"/planorder/cancel\",\"/planorder/cancel_all\",\"/stoporder/cancel\",\"/stoporder/cancel_all\",\"/trackorder/cancel\",\"/position/close_all\",\"/position/reverse\"];e.s([\"P\",0,({url:e})=>{try{if(\"mock\"!==(0,t.f)(\"PUBLIC_CONTRACT_DEPLOY\"))return;let n=`https://${document.location.hostname}`;s.some(t=>e.indexOf(t)>-1)&&e.startsWith(\"http\")&&!e.startsWith(n)&&setTimeout(()=>{try{(0,r.f)({level:\"fatal\",error:Error(\"mockRequetDomainError\"),tags:{type:\"mockRequetDomainError\"},extra:{url:e}})}catch(e){}})}catch(e){}},\"Q\",0,({symbol:e,productMap:t,positionId:n}={})=>{try{let o=[];o=\"object\"==typeof t&&t?Object.keys(t):String(t),(0,r.f)({level:\"error\",error:Error(\"ProductInfo Missing\"),tags:{type:\"position\",symbol:e},extra:{symbol:e,positionId:n,productMapSymbolListLen:o?.length}})}catch(e){}},\"m\",0,e=>{try{let t=new URL(e.url),n=t.hostname.startsWith(\"www.\"),o=t.pathname.startsWith(\"/api/v1\");n&&o&&setTimeout(()=>{(0,r.f)({level:\"fatal\",error:Error(\"futuresRequestPathError\"),tags:{type:\"futuresRequestPathError\"},extra:{reqUrl:e.url}})})}catch(e){}},\"M\",0,a,\"d\",0,c,\"Z\",0,e=>{setTimeout(()=>{try{let t=window?._appStore?.store?.getState()||{};(0,r.f)({level:\"error\",error:Error(\"leverageNotMatchError2\"),tags:{type:\"leverageNotMatchError2\"},extra:{data:e,logData:JSON.stringify(t?.global?.leverageLogData||[])}})}catch(e){}})},\"$\",0,e=>{setTimeout(()=>{try{let t=null,n=null;t=window?._appStore?.store?.getState()?.com?.wsStatus,n=window?.document?.visibilityState,(0,r.f)({level:\"error\",error:Error(\"cabinListMultipleError\"),tags:{type:\"cabinListMultipleError\",visibility:n,wsStatus:t},extra:{data:e}})}catch(e){}})},\"v\",0,e=>{try{setTimeo"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "endpoint": "ORDER_CREATE",
+      "endpointLabel": "Create Order",
+      "position": 73473,
+      "sourceLength": 119794,
+      "signerOptionInNearbyCode": "NOT_EXPLICIT_IN_CONTEXT",
+      "context": "70.click.General_popupClick\",button_name:e,popup_id:\"Future0044\",popup_name:\"默认滑杆推荐\"})},\"Fa\",0,function(){(0,c.a)(\"General_popupShow\",{requirement_id:154,track_sign:\"amochaWeb.b2763.c3368.d3369.pageview.General_popupShow\",popup_id:\"Future0044\",popup_name:\"默认滑杆推荐\"})},\"x_\",0,function(e){(0,c.a)(\"b3920_c4359_popupClick\",{requirement_id:251,track_sign:\"aWEB.b3920.c4359.click.b3920_c4359_popupClick\",...e})},\"Lg\",0,function(e){(0,c.a)(\"b3920_c4359_popupShow\",{requirement_id:251,track_sign:\"aWEB.b3920.c4359.exposure.b3920_c4359_popupShow\",...e})},\"mv\",0,function(e){(0,c.a)(\"b3920_c4360_popupShow\",{requirement_id:251,track_sign:\"aWEB.b3920.c4360.exposure.b3920_c4360_popupShow\",...e})}],283508)},236605,e=>{\"use strict\";var t=e.i(922044),r=e.i(230062);let n=(e,t)=>{let{duration:r=0,count:n=1,maxExecGap:o=0}=t||{},i=0,a=0,c=0,s=0;function u(t){if(0===i&&(a=Date.now(),0===c&&(s=Date.now())),i>=n&&Date.now()-a>=r){if(i=0,a=Date.now(),Date.now()-s<o&&c>0)return;return s=Date.now(),c++,e(t)}i++}return u.clear=()=>{i=0,a=0},u},o=[\"/order/submit\",\"/order/create\",\"/planorder/place\",\"/trackorder/place\"],i=n((e={})=>{try{setTimeout(()=>{(0,r.f)({error:Error(\"tv push kline error4\"),tags:{type:\"tv-subscribeBars4\"},extra:e})})}catch(e){}},{count:10,duration:6e4,maxExecGap:18e5}),a=e=>{if(window?._appStore?.store?.getState()?.com?.multipleLayout&&!window?._appStore?.store?.getState()?.com?.multipleLayout?.isSingleLayout){let t=e?.realtimeStorageCnt||0,r=window?._appStore?.store?.getState()?.com?.multipleLayout;t>0&&t!==parseInt(r?.layoutType||\"0\")&&i({...e,activeIndex:r?.activeIndex,layoutType:r?.layoutType,symbolList:r?.symbolList})}};a.clear=i.clear;let c=n((e={})=>{try{setTimeout(()=>{(0,r.f)({error:Error(\"tv no update error\"),tags:{type:\"tv-noupdate\"},extra:e})})}catch(e){}},{count:0,duration:0,maxExecGap:18e5}),s=[\"/account/assets\",\"/position/open_positions\",\"/order/list/open_orders\",\"/order/create\",\"/planorder/place/v2\",\"/trackorder/place\",\"/stoporder/place/v2\",\"/order/cancel_all\",\"/order/cancel\",\"/planorder/cancel\",\"/planorder/cancel_all\",\"/stoporder/cancel\",\"/stoporder/cancel_all\",\"/trackorder/cancel\",\"/position/close_all\",\"/position/reverse\"];e.s([\"P\",0,({url:e})=>{try{if(\"mock\"!==(0,t.f)(\"PUBLIC_CONTRACT_DEPLOY\"))return;let n=`https://${document.location.hostname}`;s.some(t=>e.indexOf(t)>-1)&&e.startsWith(\"http\")&&!e.startsWith(n)&&setTimeout(()=>{try{(0,r.f)({level:\"fatal\",error:Error(\"mockRequetDomainError\"),tags:{type:\"mockRequetDomainError\"},extra:{url:e}})}catch(e){}})}catch(e){}},\"Q\",0,({symbol:e,productMap:t,positionId:n}={})=>{try{let o=[];o=\"object\"==typeof t&&t?Object.keys(t):String(t),(0,r.f)({level:\"error\",error:Error(\"ProductInfo Missing\"),tags:{type:\"position\",symbol:e},extra:{symbol:e,positionId:n,productMapSymbolListLen:o?.length}})}catch(e){}},\"m\",0,e=>{try{let t=new URL(e.url),n=t.hostname.startsWith(\"www.\"),o=t.pathname.startsWith(\"/api/v1\");n&&o&&setTimeout(()=>{(0,r.f)({level:\"fatal\",error:Error(\"futuresRequestPathError\"),tags:{type:\"futuresRequestPathError\"},extra:{reqUrl:e.url}})})}catch(e){}},\"M\",0,a,\"d\",0,c,\"Z\",0,e=>{setTimeout(()=>{try{let t=window?._appStore?.store?.getState()||{};(0,r.f)({level:\"error\",error:Error(\"leverageNotMatchError2\"),tags:{type:\"leverageNotMatchError2\"},extra:{data:e,logData:JSON.stringify(t?.global?.leverageLogData||[])}})}catch(e){}})},\"$\",0,e=>{setTimeout(()=>{try{let t=null,n=null;t=window?._appStore?.store?.getState()?.com?.wsStatus,n=window?.document?.visibilityState,(0,r.f)({level:\"error\",error:Error(\"cabinListMultipleError\"),tags:{type:\"cabinListMultipleError\",visibility:n,wsStatus:t},extra:{data:e}})}catch(e){}})},\"v\",0,e=>{try{setTimeout(()=>{(0,r.f)({level:\"error\",error:Error(\"ws common info\"),tags:{type:\"WsCommonInfo\"},extra:e})})}catch(e){}},\"r\",0,()=>{try{setTimeout(()=>{(0,r.f)({level:\"error\",error:Error(\"WsStatusInCorrect\"),tags:{type:\"WsStatusInCorrect\"}})})}catch(e){}},\"H\",0,({url:e,reqParams:t})=>{o.some(t=>e.indexOf(t)>-1)&&setTimeout(()=>{try{let{market:e,swapauth:n,global:o,auth:i}=window?.store?.getState()||{},{long:a,short:c}=e?.leverage||{},{leverageMode:s,positionMode:u}=n||{};2===s&&Number(a)!==Number(c)&&(0,r.f)({level:\"error\",error:Error(\"DifferentLeverage\"),tags:{type:\"DifferentLeverage\"},extra:{reqParams:t,userData:{digitalId:i?.loginMember?.digitalId,leverageMode:s,positionMode:u,leverage:e?.leverage||{}},logData:JSON.stringify(o?.leverageLogData||[])}})}catch(e){}})},\"R\",0,({timeoutCount:e,url:t})=>{try{(0,r.f)({level:\"error\",error:Error(\"WsPending"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "endpoint": "ORDER_CREATE",
+      "endpointLabel": "Create Order",
+      "position": 76579,
+      "sourceLength": 119794,
+      "signerOptionInNearbyCode": "NOT_EXPLICIT_IN_CONTEXT",
+      "context": "t t=window?._appStore?.store?.getState()||{};(0,r.f)({level:\"error\",error:Error(\"leverageNotMatchError2\"),tags:{type:\"leverageNotMatchError2\"},extra:{data:e,logData:JSON.stringify(t?.global?.leverageLogData||[])}})}catch(e){}})},\"$\",0,e=>{setTimeout(()=>{try{let t=null,n=null;t=window?._appStore?.store?.getState()?.com?.wsStatus,n=window?.document?.visibilityState,(0,r.f)({level:\"error\",error:Error(\"cabinListMultipleError\"),tags:{type:\"cabinListMultipleError\",visibility:n,wsStatus:t},extra:{data:e}})}catch(e){}})},\"v\",0,e=>{try{setTimeout(()=>{(0,r.f)({level:\"error\",error:Error(\"ws common info\"),tags:{type:\"WsCommonInfo\"},extra:e})})}catch(e){}},\"r\",0,()=>{try{setTimeout(()=>{(0,r.f)({level:\"error\",error:Error(\"WsStatusInCorrect\"),tags:{type:\"WsStatusInCorrect\"}})})}catch(e){}},\"H\",0,({url:e,reqParams:t})=>{o.some(t=>e.indexOf(t)>-1)&&setTimeout(()=>{try{let{market:e,swapauth:n,global:o,auth:i}=window?.store?.getState()||{},{long:a,short:c}=e?.leverage||{},{leverageMode:s,positionMode:u}=n||{};2===s&&Number(a)!==Number(c)&&(0,r.f)({level:\"error\",error:Error(\"DifferentLeverage\"),tags:{type:\"DifferentLeverage\"},extra:{reqParams:t,userData:{digitalId:i?.loginMember?.digitalId,leverageMode:s,positionMode:u,leverage:e?.leverage||{}},logData:JSON.stringify(o?.leverageLogData||[])}})}catch(e){}})},\"R\",0,({timeoutCount:e,url:t})=>{try{(0,r.f)({level:\"error\",error:Error(\"WsPendingTimeout\"),tags:{type:\"ws\"},extra:{timeoutCount:e,url:t}})}catch(e){}}],236605)},514892,664488,e=>{\"use strict\";var t=e.i(230062);e.s([\"f\",0,({url:e,res:r,reqParams:n,signData:o}={})=>{try{r?.code===602&&-1===e.indexOf(\"profile/kline/save\")&&(0,t.f)({level:\"error\",error:Error(\"Sign Error\"),tags:{type:\"signError\",errorCode:r?.code,reqUrl:e},extra:{reqParams:n,...o||{}}})}catch(e){}}],514892);let r=[\"/order/cancel\",\"/position/change_leverage\",\"/order/cancel_all\",\"/planorder/cancel_all\",\"/order/submit\",\"/order/create\",\"/planorder/place\",\"/planorder/cancel\",\"/account/asset/\",\"/account/assets\",\"/contract/support_currencies\",\"/position/open_positions\",\"/order/list/open_orders\",\"/planorder/list/orders\",\"/contract/detail?type=all\",\"/contract/depth/\",\"/contract/kline/\",\"/platform/asset/sys_balances\",\"/contract/kline/index_price/\",\"/contract/kline/fair_price/\",\"/stoporder/list/orders\",\"/stoporder/open_orders\",\"/stoporder/order_details\",\"/stoporder/cancel\",\"/stoporder/cancel_all\",\"/stoporder/change_price\",\"/stoporder/change_plan_price\",\"/position/change_auto_add_im\",\"/position/change_margin\",\"/stoporder/place\",\"/position/position_mode\",\"/position/change_position_mode\",\"/contract/asset/receive\",\"/position/leverage\",\"/trackorder/place\",\"/trackorder/cancel\",\"/trackorder/list/orders\",\"/position/close_all\",\"/position/reverse\",\"/order/change_order_price\",\"/planorder/change_price\",\"/user_pref/change_leverage_mode\",\"/user_pref/leverage_mode\",\"/account/contract/fee_rate\"],n=[510,602,603,801,1e3,1001,1002,2003,2004,2005,2008,2009,2013,2014,2016,2018,2032,2033,2037,2041,2044,2049,5003,5004,6001,6002,6003,6005,6007,7001,8815,8816,8818,8819,8820,9998,9999,200005,300001,300002];e.s([\"f\",0,({url:e,reqParams:o,res:i}={})=>{r.some(t=>e.indexOf(t)>-1)&&-1===n.indexOf(i?.code)&&(0,t.f)({level:\"error\",error:Error(\"L1 Request Error\"),tags:{type:\"L1\",errorCode:i?.code,reqUrl:e},extra:{reqUrl:e,reqParams:o,res:i}})}],664488)},615043,e=>{\"use strict\";let t=\"eryeyeuefddgddy66666\",r={skipLayoutRemoteSsr:t,lazyPolyfill:t,parallelPageFetch:t,lazyWatchman:t,noRemotePackages:\"eryeyeuefddgddy77777\",lazyTrochilus:\"eryeyeuefddgddy87696\",mockFullListApi:\"eryeyeuefddgddy88888\",deferNonCritical:\"eryeyeuefddgddy33333\",tickerPlaceholderLook:\"eryeyeuefddgddy44444\",skipLocalStorageUsageReport:\"eryeyeuefddgddy99999\"},n=(e,t)=>!!e&&e.split(\"/\").includes(r[t]);e.s([\"U\",0,e=>n(window.location?.pathname,e),\"p\",0,n])},564347,e=>{\"use strict\";let t=e.i(853411).b;e.s([\"f\",0,t])},830455,574751,610810,701529,e=>{\"use strict\";e.s([\"yx\",()=>rd,\"Ks\",()=>rl,\"cS\",()=>rp,\"wk\",()=>r_,\"$j\",()=>ez,\"ac\",()=>eK,\"Fh\",()=>rb,\"c5\",()=>eZ,\"zY\",()=>M,\"_7\",()=>G,\"CL\",()=>N,\"fy\",()=>J,\"IM\",()=>eM,\"XZ\",()=>eG,\"rv\",()=>tu,\"mz\",()=>ri,\"HD\",()=>eJ,\"oK\",()=>tD,\"JP\",()=>tT,\"Tr\",()=>e6,\"Ml\",()=>tE,\"CK\",()=>tB,\"US\",()=>ty,\"oi\",()=>eS,\"QU\",()=>tt,\"DD\",()=>eV,\"Yc\",()=>to,\"Ic\",()=>eq,\"gM\",()=>ex,\"dT\",()=>eW,\"pp\",()=>eI,\"jH\",()=>e2,\"Rx\",()=>I,\"IP\",()=>Z,\"TM\",()=>eD,\"Oo\",()=>t3,\"UB\",()=>tA,\"Z4\",()=>ei,\"vN\",()=>eo,\"Hd\",()=>tC,\"ZI\",()=>ro,\"Zz\",()=>e3,\"XH\",()=>e9,\"i9\",()=>e1,\"VC\",()=>e0,\"eY\",()=>D,\"hD\",()=>ti,\"zN\",()=>th,\"lh\",()=>U,\"kZ\",()=>R,\""
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "endpoint": "ORDER_CREATE",
+      "endpointLabel": "Create Order",
+      "position": 86448,
+      "sourceLength": 119794,
+      "signerOptionInNearbyCode": "NOT_EXPLICIT_IN_CONTEXT",
+      "context": "function R(){return(0,i.default)(`${T.j}/private/profile/compliance/order_query_export_limit`,{method:\"GET\",needLogin:!0,showErrorMsg:!1})}async function N(e){return(0,i.default)(`${T.j}/private/order/cancel`,{method:\"POST\",body:e,needLogin:!0})}async function B(e,t=!0){return(0,i.default)(`${T.j}/private/position/change_leverage`,{method:\"POST\",body:e,needLogin:!0,showErrorMsg:t})}async function A(e){return(0,i.default)(`${T.j}/private/position/open_position/leverage_history`,{method:\"GET\",params:{positionId:e.positionId,index:e.index,limit:e.limit},needLogin:!0,showErrorMsg:!0})}async function M(e){return(0,i.default)(`${T.j}/private/order/cancel_all`,{method:\"POST\",body:e,needLogin:!0})}async function G(e){return(0,i.default)(`${T.j}/private/planorder/cancel_all`,{method:\"POST\",body:e,needLogin:!0})}async function q(e,t){return(0,y.v)({key:t,fetcher:()=>(0,i.default)(`${T.j}/private/account/risk_limit`,{method:\"GET\",params:e,needLogin:!0,showErrorMsg:!1})})}async function I(e){return(0,i.default)(`${T.j}/private/position/calc_liquidate_price?${s.f.stringify(e)}`,{needLogin:!0})}async function x(){return(0,i.default)(`${T.j}/contract/ping`,{showErrorMsg:!1})}async function W(){return(0,i.default)(\"/futures/exploration/explorationNoCache.json\",{showErrorMsg:!1})}async function D(){return(0,i.default)(\"/futures/exploration/exploration.json\",{showErrorMsg:!1})}async function U(e){return(0,i.default)(`${T.j}/private/order/list/close_orders?${s.f.stringify(e)}`,{needLogin:!0})}let H=({params:e,res:t}={})=>{try{if(5===Number(e.type)&&!(0,_.f)()&&window?._appStore?.dispatch){let r=t?{orderId:t?.data?.orderId,params:e,ts:t?.data?.ts}:{params:e,ts:Date.now()};window?._appStore?.dispatch({type:\"market/mergeOrderRecordMap\",payload:r})}}catch(e){}};async function z(e,t){let r=JSON.parse(window.localStorage.getItem(\"mxc.settings\"))?.triggerProtect,n=(0,d.Oz)(),o=`${T.j}/private/order/create`;n?.mhash&&(o+=`?mhash=${n.mhash}`);let a=n?.mtoken?{mtoken:n.mtoken}:{};H({params:e});let c=[...t?.skipErrorCode??[],6009];return(0,i.default)(o,{method:\"POST\",body:{...e,priceProtect:r,...n},headers:a,needLogin:!0,skipErrorCode:c}).then(t=>(t?.success&&(window?.dataLayer?.push({event:\"furture_trade\"}),H({params:e,res:t})),t))}async function V(e,t){let r=JSON.parse(window.localStorage.getItem(\"mxc.settings\"))?.triggerProtect,n=(0,d.Oz)(),o=`${T.j}/private/order/create_split`;n?.mhash&&(o+=`?mhash=${n.mhash}`);let a=n?.mtoken?{mtoken:n.mtoken}:{},c=[...t?.skipErrorCode??[],6009,9920];return(0,i.default)(o,{method:\"POST\",body:{...e,priceProtect:r,...n},headers:a,needLogin:!0,skipErrorCode:c}).then(e=>(e?.success&&window?.dataLayer?.push({event:\"furture_trade\"}),e))}async function K(e){return(0,i.default)(`${T.j}/private/order/split_config`,{method:\"GET\",params:e?{symbol:e}:void 0,needLogin:!0,needLoginJump:!1,showErrorMsg:!1})}async function Y(e){let t=JSON.parse(window.localStorage.getItem(\"mxc.settings\"))?.triggerProtect,r=(0,d.Oz)(),n=`${T.j}/private/planorder/place/v2`;r?.mhash&&(n+=`?mhash=${r.mhash}`);let o=r?.mtoken?{mtoken:r.mtoken}:{};return(0,i.default)(n,{method:\"POST\",body:{...e,priceProtect:t,...r},headers:o,needLogin:!0}).then(e=>(e?.success&&window?.dataLayer?.push({event:\"furture_trade\"}),e))}async function J(e){return(0,i.default)(`${T.j}/private/planorder/cancel`,{method:\"POST\",body:e,needLogin:!0})}async function Z(){return(0,i.default)(`${T.j}/private/account/assets`,{needLogin:!0})}async function X(){return(0,i.default)(`${T.j}/private/multiAssets/getMultiAssets`,{needLogin:!0})}async function Q(e){return(0,i.default)(`${T.j}/private/multiAssets/pageMultiAssetsInterestRecord?${s.f.stringify(e,{skipNull:!0,skipEmptyString:!0})}`,{needLogin:!0})}async function ee(e){return(0,i.default)(`${T.j}/private/multiAssets/pageMultiAssetsDebtRepaymentRecord?${s.f.stringify(e,{skipNull:!0,skipEmptyString:!0})}`,{needLogin:!0})}async function et(e){return(0,i.default)(`${T.j}/private/multiAssets/listDebtRepaymentRecordDetailByRecordId?${s.f.stringify(e,{skipNull:!0,skipEmptyString:!0})}`,{needLogin:!0})}async function er(e){return(0,i.default)(`${T.j}/private/multiAssets/prePayDebt`,{method:\"POST\",body:e,needLogin:!0})}async function en(e){return(0,i.default)(`${T.j}/private/multiAssets/payDebt/${e}`,{method:\"POST\",needLogin:!0})}async function eo(){return(0,i.default)(`${T.j}/private/multiAssets/listAllPledgeCurrencyConfig`)}async function ei(){return(0,i.default)(`${T.j}/private/multiAssets/listAllDebtCurrencyConfig`)}async function "
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "endpoint": "STOPORDER_PLACE",
+      "endpointLabel": "Place Stop Order",
+      "position": 73531,
+      "sourceLength": 119794,
+      "signerOptionInNearbyCode": "NOT_EXPLICIT_IN_CONTEXT",
+      "context": "e0044\",popup_name:\"默认滑杆推荐\"})},\"Fa\",0,function(){(0,c.a)(\"General_popupShow\",{requirement_id:154,track_sign:\"amochaWeb.b2763.c3368.d3369.pageview.General_popupShow\",popup_id:\"Future0044\",popup_name:\"默认滑杆推荐\"})},\"x_\",0,function(e){(0,c.a)(\"b3920_c4359_popupClick\",{requirement_id:251,track_sign:\"aWEB.b3920.c4359.click.b3920_c4359_popupClick\",...e})},\"Lg\",0,function(e){(0,c.a)(\"b3920_c4359_popupShow\",{requirement_id:251,track_sign:\"aWEB.b3920.c4359.exposure.b3920_c4359_popupShow\",...e})},\"mv\",0,function(e){(0,c.a)(\"b3920_c4360_popupShow\",{requirement_id:251,track_sign:\"aWEB.b3920.c4360.exposure.b3920_c4360_popupShow\",...e})}],283508)},236605,e=>{\"use strict\";var t=e.i(922044),r=e.i(230062);let n=(e,t)=>{let{duration:r=0,count:n=1,maxExecGap:o=0}=t||{},i=0,a=0,c=0,s=0;function u(t){if(0===i&&(a=Date.now(),0===c&&(s=Date.now())),i>=n&&Date.now()-a>=r){if(i=0,a=Date.now(),Date.now()-s<o&&c>0)return;return s=Date.now(),c++,e(t)}i++}return u.clear=()=>{i=0,a=0},u},o=[\"/order/submit\",\"/order/create\",\"/planorder/place\",\"/trackorder/place\"],i=n((e={})=>{try{setTimeout(()=>{(0,r.f)({error:Error(\"tv push kline error4\"),tags:{type:\"tv-subscribeBars4\"},extra:e})})}catch(e){}},{count:10,duration:6e4,maxExecGap:18e5}),a=e=>{if(window?._appStore?.store?.getState()?.com?.multipleLayout&&!window?._appStore?.store?.getState()?.com?.multipleLayout?.isSingleLayout){let t=e?.realtimeStorageCnt||0,r=window?._appStore?.store?.getState()?.com?.multipleLayout;t>0&&t!==parseInt(r?.layoutType||\"0\")&&i({...e,activeIndex:r?.activeIndex,layoutType:r?.layoutType,symbolList:r?.symbolList})}};a.clear=i.clear;let c=n((e={})=>{try{setTimeout(()=>{(0,r.f)({error:Error(\"tv no update error\"),tags:{type:\"tv-noupdate\"},extra:e})})}catch(e){}},{count:0,duration:0,maxExecGap:18e5}),s=[\"/account/assets\",\"/position/open_positions\",\"/order/list/open_orders\",\"/order/create\",\"/planorder/place/v2\",\"/trackorder/place\",\"/stoporder/place/v2\",\"/order/cancel_all\",\"/order/cancel\",\"/planorder/cancel\",\"/planorder/cancel_all\",\"/stoporder/cancel\",\"/stoporder/cancel_all\",\"/trackorder/cancel\",\"/position/close_all\",\"/position/reverse\"];e.s([\"P\",0,({url:e})=>{try{if(\"mock\"!==(0,t.f)(\"PUBLIC_CONTRACT_DEPLOY\"))return;let n=`https://${document.location.hostname}`;s.some(t=>e.indexOf(t)>-1)&&e.startsWith(\"http\")&&!e.startsWith(n)&&setTimeout(()=>{try{(0,r.f)({level:\"fatal\",error:Error(\"mockRequetDomainError\"),tags:{type:\"mockRequetDomainError\"},extra:{url:e}})}catch(e){}})}catch(e){}},\"Q\",0,({symbol:e,productMap:t,positionId:n}={})=>{try{let o=[];o=\"object\"==typeof t&&t?Object.keys(t):String(t),(0,r.f)({level:\"error\",error:Error(\"ProductInfo Missing\"),tags:{type:\"position\",symbol:e},extra:{symbol:e,positionId:n,productMapSymbolListLen:o?.length}})}catch(e){}},\"m\",0,e=>{try{let t=new URL(e.url),n=t.hostname.startsWith(\"www.\"),o=t.pathname.startsWith(\"/api/v1\");n&&o&&setTimeout(()=>{(0,r.f)({level:\"fatal\",error:Error(\"futuresRequestPathError\"),tags:{type:\"futuresRequestPathError\"},extra:{reqUrl:e.url}})})}catch(e){}},\"M\",0,a,\"d\",0,c,\"Z\",0,e=>{setTimeout(()=>{try{let t=window?._appStore?.store?.getState()||{};(0,r.f)({level:\"error\",error:Error(\"leverageNotMatchError2\"),tags:{type:\"leverageNotMatchError2\"},extra:{data:e,logData:JSON.stringify(t?.global?.leverageLogData||[])}})}catch(e){}})},\"$\",0,e=>{setTimeout(()=>{try{let t=null,n=null;t=window?._appStore?.store?.getState()?.com?.wsStatus,n=window?.document?.visibilityState,(0,r.f)({level:\"error\",error:Error(\"cabinListMultipleError\"),tags:{type:\"cabinListMultipleError\",visibility:n,wsStatus:t},extra:{data:e}})}catch(e){}})},\"v\",0,e=>{try{setTimeout(()=>{(0,r.f)({level:\"error\",error:Error(\"ws common info\"),tags:{type:\"WsCommonInfo\"},extra:e})})}catch(e){}},\"r\",0,()=>{try{setTimeout(()=>{(0,r.f)({level:\"error\",error:Error(\"WsStatusInCorrect\"),tags:{type:\"WsStatusInCorrect\"}})})}catch(e){}},\"H\",0,({url:e,reqParams:t})=>{o.some(t=>e.indexOf(t)>-1)&&setTimeout(()=>{try{let{market:e,swapauth:n,global:o,auth:i}=window?.store?.getState()||{},{long:a,short:c}=e?.leverage||{},{leverageMode:s,positionMode:u}=n||{};2===s&&Number(a)!==Number(c)&&(0,r.f)({level:\"error\",error:Error(\"DifferentLeverage\"),tags:{type:\"DifferentLeverage\"},extra:{reqParams:t,userData:{digitalId:i?.loginMember?.digitalId,leverageMode:s,positionMode:u,leverage:e?.leverage||{}},logData:JSON.stringify(o?.leverageLogData||[])}})}catch(e){}})},\"R\",0,({timeoutCount:e,url:t})=>{try{(0,r.f)({level:\"error\",error:Error(\"WsPendingTimeout\"),tags:{type:\"ws\"},extra:{timeoutCount:e,url:t}})}"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "endpoint": "STOPORDER_PLACE",
+      "endpointLabel": "Place Stop Order",
+      "position": 96189,
+      "sourceLength": 119794,
+      "signerOptionInNearbyCode": "NOT_EXPLICIT_IN_CONTEXT",
+      "context": "e`,{method:\"POST\",body:e,headers:r,needLogin:!0})}async function ex(e){let t=(0,d.Oz)(),r=t?.mtoken?{mtoken:t.mtoken}:{};return(0,i.default)(`${T.j}/private/stoporder/change_plan_order`,{method:\"POST\",body:e,headers:r,needLogin:!0})}async function eW(e){let t=(0,d.Oz)(),r=t?.mtoken?{mtoken:t.mtoken}:{};return(0,i.default)(`${T.j}/private/planorder/change_stop_order`,{method:\"POST\",body:e,headers:r,needLogin:!0})}async function eD(e){return(0,i.default)(`${T.j}/private/account/asset_book/v2?${s.f.stringify(e)}`,{needLogin:!0})}async function eU(e){return(0,i.default)(`${T.j}/private/account/tiered_fee_rate/v2?${s.f.stringify(e)}`,{showErrorMsg:!1,needLogin:!0})}async function eH(e){return(0,i.default)(`${T.j}/private/account/tiered_fee_rate/v2/next_level?${s.f.stringify(e)}`,{needLogin:!0})}async function ez(e){let t=await l();return(0,c.default)(`${t}/member_favorite/add`,{method:\"POST\",isUC:!0,body:{businessType:\"SWAP\",group:\"\",isAllGroup:!0,...e},needLogin:!0,headers:{\"Content-Type\":\"application/json\"}})}async function eV(e){let t=await l();return(0,c.default)(`${t}/member_favorite/delete`,{method:\"DELETE\",isUC:!0,body:JSON.stringify({businessType:\"SWAP\",group:\"\",isAllGroup:!0,...e}),needLogin:!0,headers:{\"Content-Type\":\"application/json\"}})}async function eK(e){let t=await l();return(0,c.default)(`${t}/member_favorite/v2/add/SWAP`,{method:\"POST\",isUC:!0,body:[{group:\"\",...e}],needLogin:!0,headers:{\"Content-Type\":\"application/json\"}})}async function eY(){let e=await l();return(0,c.default)(`${e}/member_favorite/list?businessType=SWAP&needAllGroup=true&needAll=true`,{method:\"GET\",needLogin:!0,showErrorMsg:!1,isUC:!0})}async function eJ(e){return(0,i.default)(`${T.j}/private/position/change_auto_add_im`,{method:\"POST\",body:e,needLogin:!0})}async function eZ(e){let t=JSON.parse(window.localStorage.getItem(\"mxc.settings\"))?.triggerProtect,r=(0,d.Oz)(),n=`${T.j}/private/stoporder/place/v2`;r?.mhash&&(n+=`?mhash=${r.mhash}`);let o=r?.mtoken?{mtoken:r.mtoken}:{};return(0,i.default)(n,{method:\"POST\",body:{...e,priceProtect:t,...r},headers:o,needLogin:!0})}function eX(e){return(0,i.default)(`${T.j}/private/order/list/order_deals?${s.f.stringify(e)}`,{method:\"GET\",needLogin:!0})}async function eQ(e=!1){let t=null,r=Date.now(),n=await x();if(n&&n.data&&!isNaN(Number(n.data))){let e=Date.now();t=Number(n.data)-r+parseInt((e-r)/2)}return t??0}async function e0(e){return(0,i.default)(`${T.j}/private/account/asset/analysis/v3`,{method:\"POST\",body:e,needLoginJump:!0})}async function e3(e){return(0,i.default)(`${T.j}/private/account/asset/analysis/calendar/daily/v3`,{method:\"POST\",body:e,needLoginJump:!0})}async function e9(e){return(0,i.default)(`${T.j}/private/account/asset/analysis/calendar/monthly/v3`,{method:\"POST\",body:e,needLoginJump:!0})}async function e1(e){return(0,i.default)(`${T.j}/private/account/asset/analysis/recent/v3`,{method:\"POST\",body:e,needLoginJump:!0})}async function e2(e){return(0,i.default)(`${T.j}/private/account/asset/analysis/export`,{method:\"GET\",responseType:\"blob\",headers:{responseType:\"blob\",\"timezone-login\":(0,d.qZ)()},needLogin:!0,params:e})}function e5(e){return(0,i.default)(`${T.j}/contract/big_data/position?${s.f.stringify(e)}`,{method:\"GET\"})}function e4(e){return(0,i.default)(`${T.j}/contract/big_data/active_trade_amount?${s.f.stringify(e)}`,{method:\"GET\"})}function e7(e){return(0,i.default)(`${T.j}/private/position/position_mode?${s.f.stringify(e)}`,{method:\"GET\",needLogin:!0})}function e6(e){return(0,i.default)(`${T.j}/private/position/change_position_mode`,{method:\"POST\",body:e,needLogin:!0})}function e8(e){return(0,i.default)(`${T.j}/private/deal_history/export_records?${s.f.stringify(e)}`,{method:\"GET\",needLogin:!0})}function te(){return(0,i.default)(`${T.j}/private/order/order/config`,{method:\"GET\",needLogin:!0,showErrorMsg:!1})}function tt(e){return(0,i.default)(`${T.j}/private/deal_history/export`,{method:\"POST\",body:e,needLogin:!0,headers:{\"timezone-login\":(0,d.qZ)()}})}function tr(e){return(0,i.default)(`${L}/contract/asset/receive`,{method:\"POST\",body:e,needLogin:!0})}function tn(e){return(0,i.default)(`${T.j}/private/deal_history/download_url/${e}`,{method:\"GET\",needLogin:!0})}function to(e){return(0,i.default)(`${T.j}/private/deal_history/direct_download`,{method:\"GET\",responseType:\"blob\",headers:{responseType:\"blob\",\"timezone-login\":(0,d.qZ)()},needLogin:!0,params:e})}function ti(){return(0,i.default)(`${L}/contract/asset/get_deposit_balance`,{method:\"GET\",needLogin:!0})}function"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "endpoint": "CHANGE_PLAN_ORDER",
+      "endpointLabel": "Change TP/SL Plan Order",
+      "position": 94446,
+      "sourceLength": 119794,
+      "signerOptionInNearbyCode": "NOT_EXPLICIT_IN_CONTEXT",
+      "context": ":t,type:r},needLogin:!0,...n?.skipErrorCode?.length&&{skipErrorCode:n.skipErrorCode}})}async function eP(e,t){let{symbol:r,interval:n,start:o,end:a,limit:c}=e;o&&(o=parseInt(o/1e3)),a&&(a=parseInt(a/1e3)),r=String(r=r||1);let u={interval:n,start:o,end:a,limit:c};return(0,i.default)(`${T.j}/contract/kline/index_price/${r}?${s.f.stringify(u)}`,t)}async function eF(e){return(0,i.default)(`${T.j}/contract/funding_rate/history?${s.f.stringify(e)}`,{showProgress:!1})}async function e$(e){return(0,i.default)(`${T.j}/contract/risk_reverse/history?${s.f.stringify(e)}`,{showProgress:!1})}async function ej(e){return(0,i.default)(`${T.j}/private/position/funding_records?${s.f.stringify(e)}`,{needLogin:!0})}async function eR(e){return(0,i.default)(`${T.j}/private/order/liquidate_price/${e}`,{needLogin:!0})}async function eN(e){return(0,i.default)(`${T.j}/private/position/list/history_positions_liquidate?${s.f.stringify(e)}`,{needLogin:!0,method:\"GET\"})}async function eB(e){return(0,i.swapRequestRetry)(`${T.j}/private/stoporder/list/orders?${s.f.stringify(e)}`,{needLogin:!0})}async function eA(e){return(0,i.swapRequestRetry)(`${T.j}/private/stoporder/open_orders?${s.f.stringify(e)}`,{needLogin:!0})}async function eM(e){return(0,i.default)(`${T.j}/private/stoporder/cancel`,{method:\"POST\",body:e,needLogin:!0})}async function eG(e){return(0,i.default)(`${T.j}/private/stoporder/cancel_all`,{needLogin:!0,method:\"POST\",body:e})}async function eq(e){let t=(0,d.Oz)(),r=t?.mtoken?{mtoken:t.mtoken}:{};return(0,i.default)(`${T.j}/private/stoporder/change_price`,{method:\"POST\",body:e,headers:r,needLogin:!0})}async function eI(e){let t=(0,d.Oz)(),r=t?.mtoken?{mtoken:t.mtoken}:{};return(0,i.default)(`${T.j}/private/stoporder/change_plan_price`,{method:\"POST\",body:e,headers:r,needLogin:!0})}async function ex(e){let t=(0,d.Oz)(),r=t?.mtoken?{mtoken:t.mtoken}:{};return(0,i.default)(`${T.j}/private/stoporder/change_plan_order`,{method:\"POST\",body:e,headers:r,needLogin:!0})}async function eW(e){let t=(0,d.Oz)(),r=t?.mtoken?{mtoken:t.mtoken}:{};return(0,i.default)(`${T.j}/private/planorder/change_stop_order`,{method:\"POST\",body:e,headers:r,needLogin:!0})}async function eD(e){return(0,i.default)(`${T.j}/private/account/asset_book/v2?${s.f.stringify(e)}`,{needLogin:!0})}async function eU(e){return(0,i.default)(`${T.j}/private/account/tiered_fee_rate/v2?${s.f.stringify(e)}`,{showErrorMsg:!1,needLogin:!0})}async function eH(e){return(0,i.default)(`${T.j}/private/account/tiered_fee_rate/v2/next_level?${s.f.stringify(e)}`,{needLogin:!0})}async function ez(e){let t=await l();return(0,c.default)(`${t}/member_favorite/add`,{method:\"POST\",isUC:!0,body:{businessType:\"SWAP\",group:\"\",isAllGroup:!0,...e},needLogin:!0,headers:{\"Content-Type\":\"application/json\"}})}async function eV(e){let t=await l();return(0,c.default)(`${t}/member_favorite/delete`,{method:\"DELETE\",isUC:!0,body:JSON.stringify({businessType:\"SWAP\",group:\"\",isAllGroup:!0,...e}),needLogin:!0,headers:{\"Content-Type\":\"application/json\"}})}async function eK(e){let t=await l();return(0,c.default)(`${t}/member_favorite/v2/add/SWAP`,{method:\"POST\",isUC:!0,body:[{group:\"\",...e}],needLogin:!0,headers:{\"Content-Type\":\"application/json\"}})}async function eY(){let e=await l();return(0,c.default)(`${e}/member_favorite/list?businessType=SWAP&needAllGroup=true&needAll=true`,{method:\"GET\",needLogin:!0,showErrorMsg:!1,isUC:!0})}async function eJ(e){return(0,i.default)(`${T.j}/private/position/change_auto_add_im`,{method:\"POST\",body:e,needLogin:!0})}async function eZ(e){let t=JSON.parse(window.localStorage.getItem(\"mxc.settings\"))?.triggerProtect,r=(0,d.Oz)(),n=`${T.j}/private/stoporder/place/v2`;r?.mhash&&(n+=`?mhash=${r.mhash}`);let o=r?.mtoken?{mtoken:r.mtoken}:{};return(0,i.default)(n,{method:\"POST\",body:{...e,priceProtect:t,...r},headers:o,needLogin:!0})}function eX(e){return(0,i.default)(`${T.j}/private/order/list/order_deals?${s.f.stringify(e)}`,{method:\"GET\",needLogin:!0})}async function eQ(e=!1){let t=null,r=Date.now(),n=await x();if(n&&n.data&&!isNaN(Number(n.data))){let e=Date.now();t=Number(n.data)-r+parseInt((e-r)/2)}return t??0}async function e0(e){return(0,i.default)(`${T.j}/private/account/asset/analysis/v3`,{method:\"POST\",body:e,needLoginJump:!0})}async function e3(e){return(0,i.default)(`${T.j}/private/account/asset/analysis/calendar/daily/v3`,{method:\"POST\",body:e,needLoginJump:!0})}async function e9(e){return(0,i.default)(`${T.j}/private/account/asset/analysis/calendar/monthly/v3`,{method:\"POST\",bo"
+    }
+  ],
+  "signerFindings": [
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "NEED_SIGNATURE",
+      "position": 12897,
+      "sourceLength": 119794,
+      "context": "|void 0,distinctId:t||void 0}}catch{return}},\"h\",0,(e,t)=>{e&&0!==e.length&&e.forEach(e=>{o({param_name:e,default_value:\"\",value_type:\"String\",cacheEnabled:!1,origin:t,strategy:\"cache\",enableLogging:!1}).catch(()=>{})})},\"k\",0,o,\"a\",0,(e,t)=>{if(n())try{window.sensors.track(e,t)}catch(e){r.logger.warn({error:e},\"[sensors](main) failed\")}}])},306099,566480,650699,e=>{\"use strict\";e.s([\"default\",()=>$,\"isResSuccess\",()=>F,\"swapRequestRetry\",()=>j],306099);var t=e.i(712802),r=e.i(716915),n=e.i(297355),o=e.i(940324),i=e.i(73319),a=e.i(288681),c=e.i(786346),s=e.i(564347),u=e.i(879121),l=e.i(366081),d=e.i(252491),p=e.i(283508),_=e.i(514892),m=e.i(664488),f=e.i(236605),g=e.i(210317),y=e.i(160097);let h=null,k=null,b=()=>({webClip:h,screenSizeType:k});e.s([\"k\",0,b,\"E\",0,(e,t)=>{h=e,k=t}],566480);let T=e=>e>=200001&&e<=200100,E=({code:e,type:t=\"contract\",defaultText:r})=>{try{return window?.store.getState().global.errorCodeMap?.[t]?.[e]??r}catch(e){return r}};e.s([\"f\",0,T,\"R\",0,E],650699);let w=()=>{try{if(window._appStore)return window._appStore.store.getState()}catch(e){return null}};var v=e.i(922044),C=e.i(875664);let L=(0,c.N)();a.default.interpolate=/{([\\s\\S]+?)}/g;let S=\"abcdefghijklmnopqrstuvwxyz-0123456789_\",O=null,P=[6009,6028],F=e=>!!(e?.success||e?.code===0);function $(e,a){let c,h,k,F,$,j={showProgress:!0,showErrorMsg:!0,crossDomain:!1,credentials:\"include\",customHeaders:!0,needSignature:!0,langHeaderType:\"full\",jsonNotString:!1,...a};if(j.customHeaders){let e=g.REQUEST_API_LANG_MAP[L]||L;j.headers={Language:\"short\"===j.langHeaderType?e:e.startsWith(\"zh\")?\"Chinese\":\"English\",\"X-Language\":e,...j.headers}}if(\"development\"===(0,v.f)(\"PUBLIC_MODE\")&&(j.credentials=\"include\"),b().webClip)j.headers={platform:\"H5-webclip\",...j.headers};else try{let t=new URL(e).pathname;/^https?:\\/\\/www/i.test(e)&&t.startsWith(\"/api/platform/futures/api/v1\")&&(b().screenSizeType===y.HT.MOBILE||b().screenSizeType===y.HT.PAD)&&(j.headers={platform:\"H5-web\",...j.headers})}catch{}let R=\"\",N=(\"POST\"===j.method||\"PUT\"===j.method)&&j.body;if((N||j.needLogin||j.needLoginJump||j.optionalNeedToken)&&(R=(0,u.Wn)()),N){let e=j.body,t=e instanceof FormData;if(j.headers={...t?{}:{\"Content-Type\":\"application/json\"},...j.headers},\"application/json\"===j.headers?.[\"Content-Type\"]?.toString().toLowerCase()?\"string\"!=typeof j.body&&(j.body=JSON.stringify(j.body)):t||\"string\"==typeof j.body||(j.body=n.f.stringify(j.body)),j.needSignature){F=Date.now(),void 0!==window&&($=window?.store.getState().global.serverClientTimeDiff??0,F+=$);let r=R;if(h=(0,o.default)(r+F).substr(7),t){let t=Object.fromEntries(e);c=n.f.stringify(t)}else c=j.jsonNotString?e:JSON.stringify(e);k=(0,o.default)(F+c+h);let i=[S[23],S[26],S[12],S[23],S[2],S[26],S[18],S[8],S[6],S[13]].join(\"\"),a=[S[23],S[26],S[12],S[23],S[2],S[26],S[13],S[14],S[13],S[2],S[4]].join(\"\"),s=[S[7],S[4],S[0],S[3],S[4],S[17],S[18]].join(\"\");j[s][i]=k,j[s][a]=F}}if(j.needLogin||j.needLoginJump||j.optionalNeedToken)try{let e=R;e&&(j.headers=j.headers||{},j.headers.Authorization=e)}catch{}let B={__localError__:!0},A=j.params?`${e}?${n.f.stringify(j.params)}`:e;try{(0,f.m)({url:A}),(0,f.H)({url:A,reqParams:j.body}),(0,f.P)({url:A})}catch{}return fetch(A,{...j}).then(t=>{if(t.status>=200&&t.status<300)return t;if(401===t.status){let t=j?.headers?.Authorization||\"\",r=(0,l.a)(\"uc_token\"),n=(0,l.a)(\"u_id\"),o=r||n,i=window?.store?.getState()?.auth?.loginMember?.digitalId;t&&t!==o&&clientErrorReport({level:\"error\",error:Error(\"401 Unauthorized\"),tags:{type:\"401\",reqUrl:e,uid:i},extra:{reqUrl:e,uid:i,reqToken:(0,u.yj)(t,{left:8,right:6}),curCoo"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "NEED_SIGNATURE",
+      "position": 19145,
+      "sourceLength": 119794,
+      "context": "code&&window?.store?.getState()?.global.setShowRiskControlModal(!0),6028==+e.response.code&&window?.store?.getState()?.global.triggerOrderForbidModal(a),\"short\"===j.langHeaderType&&403===e.response.code&&!j?.skipRoleRedirect&&(window.location.pathname.includes(\"/futures/copyTrade/home\")?window?.store?.getState()?.copyTrade?.getMyRoleData():window.location.pathname.match(/\\/futures\\/[^/]+$/)||location.replace(`/futures/copyTrade/home?lang=${L}`)),e.message.toLowerCase().endsWith(\"arguments\")&&window.location.reload()}else if(j.showErrorMsg){let e=window?.store.getState().global.errorCodeMap?.commonErrorMsg;-99!==O&&(O=-99,t.M.error({key:-99,content:e,onClose:()=>{O=null}}))}return{...e.response,isShowKycModal:r}}).finally(()=>{j.showProgress&&r.default.done()})}async function j(e,t,r=3){let n=0;for(;n<r;){let o=await $(e,t);if(!(void 0===o&&++n<r))return o}}},999606,e=>{\"use strict\";e.s([\"default\",()=>g]);var t=e.i(712802),r=e.i(297355),n=e.i(716915),o=e.i(940324),i=e.i(879121),a=e.i(366081),c=e.i(73319),s=e.i(288681),u=e.i(252491),l=e.i(786346),d=e.i(283508),p=e.i(210317);let _=(0,l.N)();s.default.interpolate=/{([\\s\\S]+?)}/g;let m=p.REQUEST_API_LANG_MAP[_]||_,f=\"abcdefghijklmnopqrstuvwxyz-0123456789_\",g=function(e,s){let{main:l,commonErrorMsg:p}=window?.store.getState().global.errorCodeMap,g={showProgress:!0,showErrorMsg:!0,crossDomain:!1,credentials:\"include\",customHeaders:!0,needSignature:!0,...s,isUC:s?.isUC||e.includes(\"/ucenter/api/\")};if(g.customHeaders&&(g.headers={language:m,...g.headers}),g.isUC&&(g.headers[\"Ucenter-Token\"]=(0,i.Wn)()||\"\"),(\"POST\"===g.method||\"PUT\"===g.method)&&g.body){g.headers={\"Content-Type\":\"application/x-www-form-urlencoded\",...g.headers};let e=g.body;if(\"application/json\"===g.headers[\"Content-Type\"].toString().toLowerCase()?\"string\"!=typeof g.body&&(g.body=JSON.stringify(g.body)):g.body instanceof FormData||\"string\"==typeof g.body||(g.body=r.f.stringify(g.body)),g.needSignature){let t=Date.now();void 0!==window&&(t+=window.store.getState().global.serverClientTimeDiff??0);let n=\"\";if(e instanceof FormData){let t=Object.fromEntries(e);n=r.f.stringify(t)}else if(\"string\"!=typeof e)n=r.f.stringify(e);else{let t;try{t=JSON.parse(e)}catch(e){}n=\"object\"==typeof t?r.f.stringify(t):e}let i=[f[20],f[37],f[8],f[3]].join(\"\"),c=(0,a.a)(i),s=(0,o.default)(c+t).substr(7),u=(0,o.default)(t+n+s),l=[f[23],f[26],f[12],f[23],f[2],f[26],f[18],f[8],f[6],f[13]].join(\"\"),d=[f[23],f[26],f[12],f[23],f[2],f[26],f[13],f[14],f[13],f[2],f[4]].join(\"\"),p=[f[7],f[4],f[0],f[3],f[4],f[17],f[18]].join(\"\");g[p][l]=u,g[p][d]=t}}g.showProgress&&n.default.start();let y={__localError__:!0};return fetch(e,g).then(e=>{if(e.status>=200&&e.status<300)return e;let t=Error(e.status||\"error\");throw t.response=e||y,t.name=e.status,t}).then(e=>204===e.status?e.text():e.json()).then(e=>{let{code:t,msg:r,message:n}=e;if(!e||t&&0!==t&&200!==t){let o=Error(r||n||\"error\");throw o.response=e||y,o.code=t,o.isBussinessError=!0,o}return e||y}).catch(async r=>{if(console.warn(e,r.response,r.message),500!==r.code||\"Maintenanceing\"!==r.message||window.location.pathname.includes(\"/maintain\")||(location.href=`/futures/maintain?lang=${_}&announcement=${encodeURIComponent(r.response.url||\"/\")}&redirect=${window.location.href}`),r.isBussinessError){if((0,u.f)(r.response),g.showErrorMsg)if(l?.[r.response.code]){let e=(0,c.default)(l[r.response.code]);t.M.error(e(r.response._extend));try{(0,d.wS)({code_data_map:\"main\",toast_code:r.response.code})}catch(e){}}else t.M.error(r.message);r.message.toLowerCase().endsWith(\"arguments\")&&window.location.reload()}else g.showErro"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "SIGNATURE_FORMULA",
+      "position": 14003,
+      "sourceLength": 119794,
+      "context": "try{if(window._appStore)return window._appStore.store.getState()}catch(e){return null}};var v=e.i(922044),C=e.i(875664);let L=(0,c.N)();a.default.interpolate=/{([\\s\\S]+?)}/g;let S=\"abcdefghijklmnopqrstuvwxyz-0123456789_\",O=null,P=[6009,6028],F=e=>!!(e?.success||e?.code===0);function $(e,a){let c,h,k,F,$,j={showProgress:!0,showErrorMsg:!0,crossDomain:!1,credentials:\"include\",customHeaders:!0,needSignature:!0,langHeaderType:\"full\",jsonNotString:!1,...a};if(j.customHeaders){let e=g.REQUEST_API_LANG_MAP[L]||L;j.headers={Language:\"short\"===j.langHeaderType?e:e.startsWith(\"zh\")?\"Chinese\":\"English\",\"X-Language\":e,...j.headers}}if(\"development\"===(0,v.f)(\"PUBLIC_MODE\")&&(j.credentials=\"include\"),b().webClip)j.headers={platform:\"H5-webclip\",...j.headers};else try{let t=new URL(e).pathname;/^https?:\\/\\/www/i.test(e)&&t.startsWith(\"/api/platform/futures/api/v1\")&&(b().screenSizeType===y.HT.MOBILE||b().screenSizeType===y.HT.PAD)&&(j.headers={platform:\"H5-web\",...j.headers})}catch{}let R=\"\",N=(\"POST\"===j.method||\"PUT\"===j.method)&&j.body;if((N||j.needLogin||j.needLoginJump||j.optionalNeedToken)&&(R=(0,u.Wn)()),N){let e=j.body,t=e instanceof FormData;if(j.headers={...t?{}:{\"Content-Type\":\"application/json\"},...j.headers},\"application/json\"===j.headers?.[\"Content-Type\"]?.toString().toLowerCase()?\"string\"!=typeof j.body&&(j.body=JSON.stringify(j.body)):t||\"string\"==typeof j.body||(j.body=n.f.stringify(j.body)),j.needSignature){F=Date.now(),void 0!==window&&($=window?.store.getState().global.serverClientTimeDiff??0,F+=$);let r=R;if(h=(0,o.default)(r+F).substr(7),t){let t=Object.fromEntries(e);c=n.f.stringify(t)}else c=j.jsonNotString?e:JSON.stringify(e);k=(0,o.default)(F+c+h);let i=[S[23],S[26],S[12],S[23],S[2],S[26],S[18],S[8],S[6],S[13]].join(\"\"),a=[S[23],S[26],S[12],S[23],S[2],S[26],S[13],S[14],S[13],S[2],S[4]].join(\"\"),s=[S[7],S[4],S[0],S[3],S[4],S[17],S[18]].join(\"\");j[s][i]=k,j[s][a]=F}}if(j.needLogin||j.needLoginJump||j.optionalNeedToken)try{let e=R;e&&(j.headers=j.headers||{},j.headers.Authorization=e)}catch{}let B={__localError__:!0},A=j.params?`${e}?${n.f.stringify(j.params)}`:e;try{(0,f.m)({url:A}),(0,f.H)({url:A,reqParams:j.body}),(0,f.P)({url:A})}catch{}return fetch(A,{...j}).then(t=>{if(t.status>=200&&t.status<300)return t;if(401===t.status){let t=j?.headers?.Authorization||\"\",r=(0,l.a)(\"uc_token\"),n=(0,l.a)(\"u_id\"),o=r||n,i=window?.store?.getState()?.auth?.loginMember?.digitalId;t&&t!==o&&clientErrorReport({level:\"error\",error:Error(\"401 Unauthorized\"),tags:{type:\"401\",reqUrl:e,uid:i},extra:{reqUrl:e,uid:i,reqToken:(0,u.yj)(t,{left:8,right:6}),curCookieUcToken:(0,u.yj)(r,{left:8,right:6}),curCookieUID:(0,u.yj)(n,{left:8,right:6})}}),(0,l.Z)(\"u_id\",s.f.domain),(0,l.Z)(\"uc_token\",s.f.domain),j.needLoginJump?(0,u.N4)():j.needLogin&&window.location.reload()}let r=Error(String(t.status)||\"error\");throw r.response=t||B,r.name=String(t.status),r}).then(e=>204===e.status?e.text():j?.responseType!==\"blob\"||e.headers.get(\"Content-Type\")?.includes(\"application/json\")?e.json():{code:0,success:!0,filename:decodeURIComponent(e.headers.get(\"Content-Disposition\")?.split(\"filename=\")[1]||\"file\"),Blob:e.blob()}).then(e=>{let{code:t,msg:r,message:n}=e;if(!e||t&&0!==t&&200!==t){let t=Error(r||n||\"error\");throw t.response=e||B,t.isBussinessError=!0,t}return e||B}).catch(async e=>{if(e?.name===\"AbortError\"||j.signal?.aborted)return B;let r=!1,{response:n}=e||{};if(n?.code!==500||n?.message!==\"Maintenanceing\"||window.location.pathname.includes(\"/maintain\")||(location.href=`/futures/maintain?lang=${L}&announcement=${encodeURIComponent(e.response.url||\"/\")}&redirect=${window.location.href}`),n?.code===401&&((0,l.Z)(\"u_id\",s.f.domain),(0,l.Z)(\"uc_token\",s.f.domain),j.needLoginJump?(0,u.N4)():j.needLogin&&window.location.reload()),e.isBussinessError){(0,m.f)("
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "SIGNATURE_FORMULA",
+      "position": 19758,
+      "sourceLength": 119794,
+      "context": "reload()}else if(j.showErrorMsg){let e=window?.store.getState().global.errorCodeMap?.commonErrorMsg;-99!==O&&(O=-99,t.M.error({key:-99,content:e,onClose:()=>{O=null}}))}return{...e.response,isShowKycModal:r}}).finally(()=>{j.showProgress&&r.default.done()})}async function j(e,t,r=3){let n=0;for(;n<r;){let o=await $(e,t);if(!(void 0===o&&++n<r))return o}}},999606,e=>{\"use strict\";e.s([\"default\",()=>g]);var t=e.i(712802),r=e.i(297355),n=e.i(716915),o=e.i(940324),i=e.i(879121),a=e.i(366081),c=e.i(73319),s=e.i(288681),u=e.i(252491),l=e.i(786346),d=e.i(283508),p=e.i(210317);let _=(0,l.N)();s.default.interpolate=/{([\\s\\S]+?)}/g;let m=p.REQUEST_API_LANG_MAP[_]||_,f=\"abcdefghijklmnopqrstuvwxyz-0123456789_\",g=function(e,s){let{main:l,commonErrorMsg:p}=window?.store.getState().global.errorCodeMap,g={showProgress:!0,showErrorMsg:!0,crossDomain:!1,credentials:\"include\",customHeaders:!0,needSignature:!0,...s,isUC:s?.isUC||e.includes(\"/ucenter/api/\")};if(g.customHeaders&&(g.headers={language:m,...g.headers}),g.isUC&&(g.headers[\"Ucenter-Token\"]=(0,i.Wn)()||\"\"),(\"POST\"===g.method||\"PUT\"===g.method)&&g.body){g.headers={\"Content-Type\":\"application/x-www-form-urlencoded\",...g.headers};let e=g.body;if(\"application/json\"===g.headers[\"Content-Type\"].toString().toLowerCase()?\"string\"!=typeof g.body&&(g.body=JSON.stringify(g.body)):g.body instanceof FormData||\"string\"==typeof g.body||(g.body=r.f.stringify(g.body)),g.needSignature){let t=Date.now();void 0!==window&&(t+=window.store.getState().global.serverClientTimeDiff??0);let n=\"\";if(e instanceof FormData){let t=Object.fromEntries(e);n=r.f.stringify(t)}else if(\"string\"!=typeof e)n=r.f.stringify(e);else{let t;try{t=JSON.parse(e)}catch(e){}n=\"object\"==typeof t?r.f.stringify(t):e}let i=[f[20],f[37],f[8],f[3]].join(\"\"),c=(0,a.a)(i),s=(0,o.default)(c+t).substr(7),u=(0,o.default)(t+n+s),l=[f[23],f[26],f[12],f[23],f[2],f[26],f[18],f[8],f[6],f[13]].join(\"\"),d=[f[23],f[26],f[12],f[23],f[2],f[26],f[13],f[14],f[13],f[2],f[4]].join(\"\"),p=[f[7],f[4],f[0],f[3],f[4],f[17],f[18]].join(\"\");g[p][l]=u,g[p][d]=t}}g.showProgress&&n.default.start();let y={__localError__:!0};return fetch(e,g).then(e=>{if(e.status>=200&&e.status<300)return e;let t=Error(e.status||\"error\");throw t.response=e||y,t.name=e.status,t}).then(e=>204===e.status?e.text():e.json()).then(e=>{let{code:t,msg:r,message:n}=e;if(!e||t&&0!==t&&200!==t){let o=Error(r||n||\"error\");throw o.response=e||y,o.code=t,o.isBussinessError=!0,o}return e||y}).catch(async r=>{if(console.warn(e,r.response,r.message),500!==r.code||\"Maintenanceing\"!==r.message||window.location.pathname.includes(\"/maintain\")||(location.href=`/futures/maintain?lang=${_}&announcement=${encodeURIComponent(r.response.url||\"/\")}&redirect=${window.location.href}`),r.isBussinessError){if((0,u.f)(r.response),g.showErrorMsg)if(l?.[r.response.code]){let e=(0,c.default)(l[r.response.code]);t.M.error(e(r.response._extend));try{(0,d.wS)({code_data_map:\"main\",toast_code:r.response.code})}catch(e){}}else t.M.error(r.message);r.message.toLowerCase().endsWith(\"arguments\")&&window.location.reload()}else g.showErrorMsg&&t.M.error(p);return r.response||y}).finally(()=>{g.showProgress&&n.default.done()})}},252491,e=>{\"use strict\";e.s([\"f\",()=>n]);var t=e.i(830455);let r=0,n=(e={})=>{e?.code===2009&&(Date.now()-r<1e3||void 0!==window&&(r=Date.now(),(0,t.gy)().then(e=>{e?.success&&(window?.store.getState().market).reduceCabinList({data:e.data,type:\"active\"})})))}},283508,722062,e=>{\"use strict\";let t;var r,n,o,i=e.i(629873),a=e.i(922044),c=e.i(60442),s=e.i(444162),u=e.i(822315),l=e.i(160097);let d={askbid:\"买卖盘\",ask:\"只看卖盘\",bid:\"只看买盘\"},p={1:\"修改保证金\",2:\"分享订单\",3:\"自动保证金-开启\",4:\"自动保证金-关闭\",5:\"闪电平仓\",6:\"反向开仓\",7:\"设置止盈止损\",8:\"平仓\",9:\"添加止盈止损\",10:\"查看止盈止损\",11:\"平仓价格类型切换\",12:\"平仓价格输入\",13:\"平仓数量填充\"},_={1:\"limit\",2:\"post_only\",3:\"ioc\",4:\"fok"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "MD5_AND_BODY",
+      "position": 12936,
+      "sourceLength": 119794,
+      "context": "ry\",()=>j],306099);var t=e.i(712802),r=e.i(716915),n=e.i(297355),o=e.i(940324),i=e.i(73319),a=e.i(288681),c=e.i(786346),s=e.i(564347),u=e.i(879121),l=e.i(366081),d=e.i(252491),p=e.i(283508),_=e.i(514892),m=e.i(664488),f=e.i(236605),g=e.i(210317),y=e.i(160097);let h=null,k=null,b=()=>({webClip:h,screenSizeType:k});e.s([\"k\",0,b,\"E\",0,(e,t)=>{h=e,k=t}],566480);let T=e=>e>=200001&&e<=200100,E=({code:e,type:t=\"contract\",defaultText:r})=>{try{return window?.store.getState().global.errorCodeMap?.[t]?.[e]??r}catch(e){return r}};e.s([\"f\",0,T,\"R\",0,E],650699);let w=()=>{try{if(window._appStore)return window._appStore.store.getState()}catch(e){return null}};var v=e.i(922044),C=e.i(875664);let L=(0,c.N)();a.default.interpolate=/{([\\s\\S]+?)}/g;let S=\"abcdefghijklmnopqrstuvwxyz-0123456789_\",O=null,P=[6009,6028],F=e=>!!(e?.success||e?.code===0);function $(e,a){let c,h,k,F,$,j={showProgress:!0,showErrorMsg:!0,crossDomain:!1,credentials:\"include\",customHeaders:!0,needSignature:!0,langHeaderType:\"full\",jsonNotString:!1,...a};if(j.customHeaders){let e=g.REQUEST_API_LANG_MAP[L]||L;j.headers={Language:\"short\"===j.langHeaderType?e:e.startsWith(\"zh\")?\"Chinese\":\"English\",\"X-Language\":e,...j.headers}}if(\"development\"===(0,v.f)(\"PUBLIC_MODE\")&&(j.credentials=\"include\"),b().webClip)j.headers={platform:\"H5-webclip\",...j.headers};else try{let t=new URL(e).pathname;/^https?:\\/\\/www/i.test(e)&&t.startsWith(\"/api/platform/futures/api/v1\")&&(b().screenSizeType===y.HT.MOBILE||b().screenSizeType===y.HT.PAD)&&(j.headers={platform:\"H5-web\",...j.headers})}catch{}let R=\"\",N=(\"POST\"===j.method||\"PUT\"===j.method)&&j.body;if((N||j.needLogin||j.needLoginJump||j.optionalNeedToken)&&(R=(0,u.Wn)()),N){let e=j.body,t=e instanceof FormData;if(j.headers={...t?{}:{\"Content-Type\":\"application/json\"},...j.headers},\"application/json\"===j.headers?.[\"Content-Type\"]?.toString().toLowerCase()?\"string\"!=typeof j.body&&(j.body=JSON.stringify(j.body)):t||\"string\"==typeof j.body||(j.body=n.f.stringify(j.body)),j.needSignature){F=Date.now(),void 0!==window&&($=window?.store.getState().global.serverClientTimeDiff??0,F+=$);let r=R;if(h=(0,o.default)(r+F).substr(7),t){let t=Object.fromEntries(e);c=n.f.stringify(t)}else c=j.jsonNotString?e:JSON.stringify(e);k=(0,o.default)(F+c+h);let i=[S[23],S[26],S[12],S[23],S[2],S[26],S[18],S[8],S[6],S[13]].join(\"\"),a=[S[23],S[26],S[12],S[23],S[2],S[26],S[13],S[14],S[13],S[2],S[4]].join(\"\"),s=[S[7],S[4],S[0],S[3],S[4],S[17],S[18]].join(\"\");j[s][i]=k,j[s][a]=F}}if(j.needLogin||j.needLoginJump||j.optionalNeedToken)try{let e=R;e&&(j.headers=j.headers||{},j.headers.Authorization=e)}catch{}let B={__localError__:!0},A=j.params?`${e}?${n.f.stringify(j.params)}`:e;try{(0,f.m)({url:A}),(0,f.H)({url:A,reqParams:j.body}),(0,f.P)({url:A})}catch{}return fetch(A,{...j}).then(t=>{if(t.status>="
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "MD5_AND_BODY",
+      "position": 13838,
+      "sourceLength": 119794,
+      "context": "g:!0,crossDomain:!1,credentials:\"include\",customHeaders:!0,needSignature:!0,langHeaderType:\"full\",jsonNotString:!1,...a};if(j.customHeaders){let e=g.REQUEST_API_LANG_MAP[L]||L;j.headers={Language:\"short\"===j.langHeaderType?e:e.startsWith(\"zh\")?\"Chinese\":\"English\",\"X-Language\":e,...j.headers}}if(\"development\"===(0,v.f)(\"PUBLIC_MODE\")&&(j.credentials=\"include\"),b().webClip)j.headers={platform:\"H5-webclip\",...j.headers};else try{let t=new URL(e).pathname;/^https?:\\/\\/www/i.test(e)&&t.startsWith(\"/api/platform/futures/api/v1\")&&(b().screenSizeType===y.HT.MOBILE||b().screenSizeType===y.HT.PAD)&&(j.headers={platform:\"H5-web\",...j.headers})}catch{}let R=\"\",N=(\"POST\"===j.method||\"PUT\"===j.method)&&j.body;if((N||j.needLogin||j.needLoginJump||j.optionalNeedToken)&&(R=(0,u.Wn)()),N){let e=j.body,t=e instanceof FormData;if(j.headers={...t?{}:{\"Content-Type\":\"application/json\"},...j.headers},\"application/json\"===j.headers?.[\"Content-Type\"]?.toString().toLowerCase()?\"string\"!=typeof j.body&&(j.body=JSON.stringify(j.body)):t||\"string\"==typeof j.body||(j.body=n.f.stringify(j.body)),j.needSignature){F=Date.now(),void 0!==window&&($=window?.store.getState().global.serverClientTimeDiff??0,F+=$);let r=R;if(h=(0,o.default)(r+F).substr(7),t){let t=Object.fromEntries(e);c=n.f.stringify(t)}else c=j.jsonNotString?e:JSON.stringify(e);k=(0,o.default)(F+c+h);let i=[S[23],S[26],S[12],S[23],S[2],S[26],S[18],S[8],S[6],S[13]].join(\"\"),a=[S[23],S[26],S[12],S[23],S[2],S[26],S[13],S[14],S[13],S[2],S[4]].join(\"\"),s=[S[7],S[4],S[0],S[3],S[4],S[17],S[18]].join(\"\");j[s][i]=k,j[s][a]=F}}if(j.needLogin||j.needLoginJump||j.optionalNeedToken)try{let e=R;e&&(j.headers=j.headers||{},j.headers.Authorization=e)}catch{}let B={__localError__:!0},A=j.params?`${e}?${n.f.stringify(j.params)}`:e;try{(0,f.m)({url:A}),(0,f.H)({url:A,reqParams:j.body}),(0,f.P)({url:A})}catch{}return fetch(A,{...j}).then(t=>{if(t.status>=200&&t.status<300)return t;if(401===t.status){let t=j?.headers?.Authorization||\"\",r=(0,l.a)(\"uc_token\"),n=(0,l.a)(\"u_id\"),o=r||n,i=window?.store?.getState()?.auth?.loginMember?.digitalId;t&&t!==o&&clientErrorReport({level:\"error\",error:Error(\"401 Unauthorized\"),tags:{type:\"401\",reqUrl:e,uid:i},extra:{reqUrl:e,uid:i,reqToken:(0,u.yj)(t,{left:8,right:6}),curCookieUcToken:(0,u.yj)(r,{left:8,right:6}),curCookieUID:(0,u.yj)(n,{left:8,right:6})}}),(0,l.Z)(\"u_id\",s.f.domain),(0,l.Z)(\"uc_token\",s.f.domain),j.needLoginJump?(0,u.N4)():j.needLogin&&window.location.reload()}let r=Error(String(t.status)||\"error\");throw r.response=t||B,r.name=String(t.status),r}).then(e=>204===e.status?e.text():j?.responseType!==\"blob\"||e.headers.get(\"Content-Type\")?.includes(\"application/json\")?e.json():{code:0,success:!0,filename:decodeURIComponent(e.headers.get(\"Content-Disposition\")?.split(\"filename=\")[1]||\"file\"),B"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "AUTHORIZATION_SETUP",
+      "position": 13583,
+      "sourceLength": 119794,
+      "context": ",650699);let w=()=>{try{if(window._appStore)return window._appStore.store.getState()}catch(e){return null}};var v=e.i(922044),C=e.i(875664);let L=(0,c.N)();a.default.interpolate=/{([\\s\\S]+?)}/g;let S=\"abcdefghijklmnopqrstuvwxyz-0123456789_\",O=null,P=[6009,6028],F=e=>!!(e?.success||e?.code===0);function $(e,a){let c,h,k,F,$,j={showProgress:!0,showErrorMsg:!0,crossDomain:!1,credentials:\"include\",customHeaders:!0,needSignature:!0,langHeaderType:\"full\",jsonNotString:!1,...a};if(j.customHeaders){let e=g.REQUEST_API_LANG_MAP[L]||L;j.headers={Language:\"short\"===j.langHeaderType?e:e.startsWith(\"zh\")?\"Chinese\":\"English\",\"X-Language\":e,...j.headers}}if(\"development\"===(0,v.f)(\"PUBLIC_MODE\")&&(j.credentials=\"include\"),b().webClip)j.headers={platform:\"H5-webclip\",...j.headers};else try{let t=new URL(e).pathname;/^https?:\\/\\/www/i.test(e)&&t.startsWith(\"/api/platform/futures/api/v1\")&&(b().screenSizeType===y.HT.MOBILE||b().screenSizeType===y.HT.PAD)&&(j.headers={platform:\"H5-web\",...j.headers})}catch{}let R=\"\",N=(\"POST\"===j.method||\"PUT\"===j.method)&&j.body;if((N||j.needLogin||j.needLoginJump||j.optionalNeedToken)&&(R=(0,u.Wn)()),N){let e=j.body,t=e instanceof FormData;if(j.headers={...t?{}:{\"Content-Type\":\"application/json\"},...j.headers},\"application/json\"===j.headers?.[\"Content-Type\"]?.toString().toLowerCase()?\"string\"!=typeof j.body&&(j.body=JSON.stringify(j.body)):t||\"string\"==typeof j.body||(j.body=n.f.stringify(j.body)),j.needSignature){F=Date.now(),void 0!==window&&($=window?.store.getState().global.serverClientTimeDiff??0,F+=$);let r=R;if(h=(0,o.default)(r+F).substr(7),t){let t=Object.fromEntries(e);c=n.f.stringify(t)}else c=j.jsonNotString?e:JSON.stringify(e);k=(0,o.default)(F+c+h);let i=[S[23],S[26],S[12],S[23],S[2],S[26],S[18],S[8],S[6],S[13]].join(\"\"),a=[S[23],S[26],S[12],S[23],S[2],S[26],S[13],S[14],S[13],S[2],S[4]].join(\"\"),s=[S[7],S[4],S[0],S[3],S[4],S[17],S[18]].join(\"\");j[s][i]=k,j[s][a]=F}}if(j.needLogin||j.needLoginJump||j.optionalNeedToken)try{let e=R;e&&(j.headers=j.headers||{},j.headers.Authorization=e)}catch{}let B={__localError__:!0},A=j.params?`${e}?${n.f.stringify(j.params)}`:e;try{(0,f.m)({url:A}),(0,f.H)({url:A,reqParams:j.body}),(0,f.P)({url:A})}catch{}return fetch(A,{...j}).then(t=>{if(t.status>=200&&t.status<300)return t;if(401===t.status){let t=j?.headers?.Authorization||\"\",r=(0,l.a)(\"uc_token\"),n=(0,l.a)(\"u_id\"),o=r||n,i=window?.store?.getState()?.auth?.loginMember?.digitalId;t&&t!==o&&clientErrorReport({level:\"error\",error:Error(\"401 Unauthorized\"),tags:{type:\"401\",reqUrl:e,uid:i},extra:{reqUrl:e,uid:i,reqToken:(0,u.yj)(t,{left:8,right:6}),curCookieUcToken:(0,u.yj)(r,{left:8,right:6}),curCookieUID:(0,u.yj)(n,{left:8,right:6})}}),(0,l.Z)(\"u_id\",s.f.domain),(0,l.Z)(\"uc_token\",s.f.domain),j.needLoginJump?(0,u.N4)():j.needLogin&&window.location.reload()}let r=Error(String(t.status)||\"error\");throw r.response=t||B,r.name=String(t.s"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "AUTHORIZATION_SETUP",
+      "position": 14447,
+      "sourceLength": 119794,
+      "context": "rm/futures/api/v1\")&&(b().screenSizeType===y.HT.MOBILE||b().screenSizeType===y.HT.PAD)&&(j.headers={platform:\"H5-web\",...j.headers})}catch{}let R=\"\",N=(\"POST\"===j.method||\"PUT\"===j.method)&&j.body;if((N||j.needLogin||j.needLoginJump||j.optionalNeedToken)&&(R=(0,u.Wn)()),N){let e=j.body,t=e instanceof FormData;if(j.headers={...t?{}:{\"Content-Type\":\"application/json\"},...j.headers},\"application/json\"===j.headers?.[\"Content-Type\"]?.toString().toLowerCase()?\"string\"!=typeof j.body&&(j.body=JSON.stringify(j.body)):t||\"string\"==typeof j.body||(j.body=n.f.stringify(j.body)),j.needSignature){F=Date.now(),void 0!==window&&($=window?.store.getState().global.serverClientTimeDiff??0,F+=$);let r=R;if(h=(0,o.default)(r+F).substr(7),t){let t=Object.fromEntries(e);c=n.f.stringify(t)}else c=j.jsonNotString?e:JSON.stringify(e);k=(0,o.default)(F+c+h);let i=[S[23],S[26],S[12],S[23],S[2],S[26],S[18],S[8],S[6],S[13]].join(\"\"),a=[S[23],S[26],S[12],S[23],S[2],S[26],S[13],S[14],S[13],S[2],S[4]].join(\"\"),s=[S[7],S[4],S[0],S[3],S[4],S[17],S[18]].join(\"\");j[s][i]=k,j[s][a]=F}}if(j.needLogin||j.needLoginJump||j.optionalNeedToken)try{let e=R;e&&(j.headers=j.headers||{},j.headers.Authorization=e)}catch{}let B={__localError__:!0},A=j.params?`${e}?${n.f.stringify(j.params)}`:e;try{(0,f.m)({url:A}),(0,f.H)({url:A,reqParams:j.body}),(0,f.P)({url:A})}catch{}return fetch(A,{...j}).then(t=>{if(t.status>=200&&t.status<300)return t;if(401===t.status){let t=j?.headers?.Authorization||\"\",r=(0,l.a)(\"uc_token\"),n=(0,l.a)(\"u_id\"),o=r||n,i=window?.store?.getState()?.auth?.loginMember?.digitalId;t&&t!==o&&clientErrorReport({level:\"error\",error:Error(\"401 Unauthorized\"),tags:{type:\"401\",reqUrl:e,uid:i},extra:{reqUrl:e,uid:i,reqToken:(0,u.yj)(t,{left:8,right:6}),curCookieUcToken:(0,u.yj)(r,{left:8,right:6}),curCookieUID:(0,u.yj)(n,{left:8,right:6})}}),(0,l.Z)(\"u_id\",s.f.domain),(0,l.Z)(\"uc_token\",s.f.domain),j.needLoginJump?(0,u.N4)():j.needLogin&&window.location.reload()}let r=Error(String(t.status)||\"error\");throw r.response=t||B,r.name=String(t.status),r}).then(e=>204===e.status?e.text():j?.responseType!==\"blob\"||e.headers.get(\"Content-Type\")?.includes(\"application/json\")?e.json():{code:0,success:!0,filename:decodeURIComponent(e.headers.get(\"Content-Disposition\")?.split(\"filename=\")[1]||\"file\"),Blob:e.blob()}).then(e=>{let{code:t,msg:r,message:n}=e;if(!e||t&&0!==t&&200!==t){let t=Error(r||n||\"error\");throw t.response=e||B,t.isBussinessError=!0,t}return e||B}).catch(async e=>{if(e?.name===\"AbortError\"||j.signal?.aborted)return B;let r=!1,{response:n}=e||{};if(n?.code!==500||n?.message!==\"Maintenanceing\"||window.location.pathname.includes(\"/maintain\")||(location.href=`/futures/maintain?lang=${L}&announcement=${encodeURIComponent(e.response.url||\"/\")}&redirect=${window.location.href}`),n?.code===401&&((0,l.Z)(\"u_id\",s.f.domain),(0,l.Z)(\"uc_token\",s.f.domain),j.needLoginJump?(0,u.N4)():j.needLogin"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "pattern": "AUTHORIZATION_SETUP",
+      "position": 91219,
+      "sourceLength": 119794,
+      "context": "vate/order/list/open_orders${e?`/${e}`:\"\"}?${s.f.stringify(t)}`,{needLogin:!0})})}let ef=e=>!!(e?.success||e?.code===0);async function eg(e){return(0,i.swapRequestRetry)(`${T.j}/private/planorder/list/orders?${s.f.stringify(e)}`,{needLogin:!0})}async function ey(e){return(0,i.default)(`${T.j}/private/order/list/history_orders?${s.f.stringify(e)}`,{needLogin:!0})}async function eh(e,t){let r={client:\"web\",symbol:e};if(!e&&(0,E.U)(\"mockFullListApi\")){let e=(0,w.M)(window.location.pathname);e&&(r.symbol=e)}return(0,y.v)({key:t||(e?\"contract:exchange:symbol_detail:request\":\"\"),fetcher:()=>(0,i.default)(`${T.j}/contract/detailV2?${s.f.stringify(r)}`)}).then(t=>{if(t?.success&&Array.isArray(t?.data)){let r=b(t?.data,e);return{...t,data:r}}})}async function ek(e){return(0,i.default)(`${T.j}/contract/ticker?${s.f.stringify(e)}`,{headers:{timezone:(0,p.a)(m.qB)||\"UTC+8\"}})}async function eb(e,t){let r=(0,d.Oz)(),n=r?.mtoken?{mtoken:r.mtoken}:{},o=t?.isNrRetry===!0,a=!o&&!r?.mtoken;return a&&$(`deals:${e}`,()=>eb(e,{isNrRetry:!0})),(0,i.default)(`${T.j}/contract/deals/${e}?nr=${a}`,{headers:n,optionalNeedToken:!0,showErrorMsg:!o}).finally(e=>{if(!o)try{performance.mark(\"get-trade-end\")}catch{}})}async function eT(e){return(0,i.default)(`${T.j}/contract/funding_rate/${e}`,{showErrorMsg:!1})}async function eE(e,t){let{symbol:r,interval:n,end:o,limit:a}=e;o&&(o=parseInt(o/1e3)),r=String(r=r||1);let c={interval:n,end:o,limit:a};return(0,i.swapRequestRetry)(`${T.j}/contract/kline/${r}/recent?${s.f.stringify(c)}`,t)}async function ew(e,t){let{symbol:r,interval:n,end:o,limit:a}=e;o&&(o=parseInt(o/1e3)),r=String(r=r||1);let c={interval:n,end:o,limit:a};return(0,i.default)(`${T.j}/contract/kline/index_price/${r}/recent?${s.f.stringify(c)}`,t)}async function ev(e,t){let{symbol:r,interval:n,end:o,limit:a}=e;o&&(o=parseInt(o/1e3)),r=String(r=r||1);let c={interval:n,end:o,limit:a};return(0,i.default)(`${T.j}/contract/kline/fair_price/${r}/recent?${s.f.stringify(c)}`,t)}async function eC(){return(0,c.default)(`${S}/platform/asset/sys_balances?sys=SWAP`)}async function eL(){let e=await l();return(0,c.default)(`${e}/swap/account/exist`,{isUC:!0})}async function eS(e){let t=await l();return(0,c.default)(`${t}/swap/account/create`,{method:\"POST\",isUC:!0,body:e})}async function eO({positionId:e,amount:t,type:r},n){return(0,i.default)(`${T.j}/private/position/change_margin`,{method:\"POST\",body:{positionId:e,amount:t,type:r},needLogin:!0,...n?.skipErrorCode?.length&&{skipErrorCode:n.skipErrorCode}})}async function eP(e,t){let{symbol:r,interval:n,start:o,end:a,limit:c}=e;o&&(o=parseInt(o/1e3)),a&&(a=parseInt(a/1e3)),r=String(r=r||1);let u={interval:n,start:o,end:a,limit:c};return(0,i.default)(`${T.j}/contract/kline/index_price/${r}?${s.f.stringify(u)}`,t)}async function eF(e){return(0,i.default)(`${T.j}/contract/funding_rate/history?${s.f.stringify(e)}`,{showProgress:!1})}async f"
+    }
+  ],
+  "scannedFiles": [
+    {
+      "file": "0q9qv1q880qxf.js",
+      "characters": 26120,
+      "status": "OK"
+    },
+    {
+      "file": "1lpsp_0pvseuh.js",
+      "characters": 46696,
+      "status": "OK"
+    },
+    {
+      "file": "2aa926msfxi2a.js",
+      "characters": 31373,
+      "status": "OK"
+    },
+    {
+      "file": "2i8ohq12_x2e0.js",
+      "characters": 165384,
+      "status": "OK"
+    },
+    {
+      "file": "2cvd0assw1giz.js",
+      "characters": 207585,
+      "status": "OK"
+    },
+    {
+      "file": "0bs4wrmdhn2x2.js",
+      "characters": 80742,
+      "status": "OK"
+    },
+    {
+      "file": "0fpn57pe85dpj.js",
+      "characters": 143793,
+      "status": "OK"
+    },
+    {
+      "file": "0k13uqa4wsz_k.js",
+      "characters": 50631,
+      "status": "OK"
+    },
+    {
+      "file": "turbopack-27gopagw982w0.js",
+      "characters": 10371,
+      "status": "OK"
+    },
+    {
+      "file": "05lvxcf83nr23.js",
+      "characters": 13854,
+      "status": "OK"
+    },
+    {
+      "file": "1rnqd_ymqxy5t.js",
+      "characters": 4041,
+      "status": "OK"
+    },
+    {
+      "file": "1_1m79nl6z3r6.js",
+      "characters": 21218,
+      "status": "OK"
+    },
+    {
+      "file": "35ba8t2iy69e4.js",
+      "characters": 23441,
+      "status": "OK"
+    },
+    {
+      "file": "0cfx0_ro5w78b.js",
+      "characters": 22598,
+      "status": "OK"
+    },
+    {
+      "file": "0lp3-wshmrmmf.js",
+      "characters": 17142,
+      "status": "OK"
+    },
+    {
+      "file": "3krjzlrnsis8w.js",
+      "characters": 22223,
+      "status": "OK"
+    },
+    {
+      "file": "1qs1t4le8lyry.js",
+      "characters": 14106,
+      "status": "OK"
+    },
+    {
+      "file": "0n20t175uvh6u.js",
+      "characters": 27362,
+      "status": "OK"
+    },
+    {
+      "file": "1xace5gdskiu_.js",
+      "characters": 30425,
+      "status": "OK"
+    },
+    {
+      "file": "1wh7o007bp9tf.js",
+      "characters": 23221,
+      "status": "OK"
+    },
+    {
+      "file": "1rqcxutlg79-_.js",
+      "characters": 30958,
+      "status": "OK"
+    },
+    {
+      "file": "27ss798ylit5f.js",
+      "characters": 22894,
+      "status": "OK"
+    },
+    {
+      "file": "24d0bcpcdgg2x.js",
+      "characters": 25499,
+      "status": "OK"
+    },
+    {
+      "file": "18rj2ls3ka99l.js",
+      "characters": 41271,
+      "status": "OK"
+    },
+    {
+      "file": "0pxr-qelvdoch.js",
+      "characters": 21734,
+      "status": "OK"
+    },
+    {
+      "file": "1x-3yrtroyray.js",
+      "characters": 41422,
+      "status": "OK"
+    },
+    {
+      "file": "0knaea6ilped_.js",
+      "characters": 32979,
+      "status": "OK"
+    },
+    {
+      "file": "23fwz3za-qu37.js",
+      "characters": 52853,
+      "status": "OK"
+    },
+    {
+      "file": "0yn_k7usl8smr.js",
+      "characters": 28435,
+      "status": "OK"
+    },
+    {
+      "file": "0acrf_6tth-lm.js",
+      "characters": 72639,
+      "status": "OK"
+    },
+    {
+      "file": "1k27ssqw2pu56.js",
+      "characters": 38858,
+      "status": "OK"
+    },
+    {
+      "file": "29us6k2cl_ca6.js",
+      "characters": 242880,
+      "status": "OK"
+    },
+    {
+      "file": "3lfbygz806_mz.js",
+      "characters": 44067,
+      "status": "OK"
+    },
+    {
+      "file": "3j4q-4i8ypy6y.js",
+      "characters": 447382,
+      "status": "OK"
+    },
+    {
+      "file": "1xtnz-1g98lys.js",
+      "characters": 62285,
+      "status": "OK"
+    },
+    {
+      "file": "2blbzfne8jtm1.js",
+      "characters": 119794,
+      "status": "OK"
+    },
+    {
+      "file": "0ufgwlxsd_i08.js",
+      "characters": 30697,
+      "status": "OK"
+    },
+    {
+      "file": "3qbi1_v6qv-ow.js",
+      "characters": 165689,
+      "status": "OK"
+    },
+    {
+      "file": "0l55poihvj9_n.js",
+      "characters": 27706,
+      "status": "OK"
+    },
+    {
+      "file": "2cp82kk_lom3w.js",
+      "characters": 59837,
+      "status": "OK"
+    },
+    {
+      "file": "1pam77wigm485.js",
+      "characters": 26878,
+      "status": "OK"
+    },
+    {
+      "file": "34_ymwfkd_1l7.js",
+      "characters": 341833,
+      "status": "OK"
+    },
+    {
+      "file": "3cec856d0-2g8.js",
+      "characters": 51738,
+      "status": "OK"
+    },
+    {
+      "file": "1milmp4a7oapz.js",
+      "characters": 202052,
+      "status": "OK"
+    },
+    {
+      "file": "17gugnqrdt1rd.js",
+      "characters": 26826,
+      "status": "OK"
+    },
+    {
+      "file": "24ty6jf15h6c6.js",
+      "characters": 807253,
+      "status": "OK"
+    },
+    {
+      "file": "3gp7nl22-6--6.js",
+      "characters": 52770,
+      "status": "OK"
+    },
+    {
+      "file": "2ow942k8g1c6u.js",
+      "characters": 41365,
+      "status": "OK"
+    },
+    {
+      "file": "0j7vztypuaon4.js",
+      "characters": 76493,
+      "status": "OK"
+    },
+    {
+      "file": "1drnsb4nsp11r.js",
+      "characters": 150134,
+      "status": "OK"
+    },
+    {
+      "file": "3tkubkh7fgf1n.js",
+      "characters": 59463,
+      "status": "OK"
+    },
+    {
+      "file": "30-v5hs6i90to.js",
+      "characters": 150085,
+      "status": "OK"
+    },
+    {
+      "file": "0t2uk6xjc-xvi.js",
+      "characters": 33987,
+      "status": "OK"
+    },
+    {
+      "file": "02uc021t0y6n2.js",
+      "characters": 738,
+      "status": "OK"
+    },
+    {
+      "file": "11alq_1k97527.js",
+      "characters": 7250,
+      "status": "OK"
+    },
+    {
+      "file": "1pi3jifwk1s3r.js",
+      "characters": 22209,
+      "status": "OK"
+    },
+    {
+      "file": "2k4-3r-4lzgdj.js",
+      "characters": 19951,
+      "status": "OK"
+    },
+    {
+      "file": "3qa-ghwdxwaa8.js",
+      "characters": 22160,
+      "status": "OK"
+    },
+    {
+      "file": "2h4w0zc7wa780.js",
+      "characters": 28594,
+      "status": "OK"
+    },
+    {
+      "file": "1d-sr36qigka3.js",
+      "characters": 23007,
+      "status": "OK"
+    },
+    {
+      "file": "3d-db-1vmt4fw.js",
+      "characters": 35462,
+      "status": "OK"
+    },
+    {
+      "file": "42hht0byzg6n6.js",
+      "characters": 29219,
+      "status": "OK"
+    },
+    {
+      "file": "0-qaypheokou9.js",
+      "characters": 21765,
+      "status": "OK"
+    },
+    {
+      "file": "1dr7x9mu42_bc.js",
+      "characters": 16053,
+      "status": "OK"
+    },
+    {
+      "file": "3p-s6tz4wb5ei.js",
+      "characters": 44998,
+      "status": "OK"
+    },
+    {
+      "file": "25rkmhzq7fhiw.js",
+      "characters": 29588,
+      "status": "OK"
+    },
+    {
+      "file": "43e0dqf75lvv7.js",
+      "characters": 45471,
+      "status": "OK"
+    },
+    {
+      "file": "351mg36ti1i3i.js",
+      "characters": 68016,
+      "status": "OK"
+    },
+    {
+      "file": "27d5ve9q6i1xj.js",
+      "characters": 27443,
+      "status": "OK"
+    },
+    {
+      "file": "2e5-6rnkaq31n.js",
+      "characters": 24677,
+      "status": "OK"
+    },
+    {
+      "file": "2fa2m621bi1p8.js",
+      "characters": 30444,
+      "status": "OK"
+    },
+    {
+      "file": "0v-exx5216v-c.js",
+      "characters": 20405,
+      "status": "OK"
+    },
+    {
+      "file": "24gmm3ivok18b.js",
+      "characters": 27941,
+      "status": "OK"
+    },
+    {
+      "file": "3w-0llh5gjznt.js",
+      "characters": 30256,
+      "status": "OK"
+    },
+    {
+      "file": "018z8q1k5_a_o.js",
+      "characters": 30172,
+      "status": "OK"
+    },
+    {
+      "file": "3ysk7vhhv059i.js",
+      "characters": 52975,
+      "status": "OK"
+    },
+    {
+      "file": "3gm00p49obg6s.js",
+      "characters": 34441,
+      "status": "OK"
+    },
+    {
+      "file": "106a8f73cz7q6.js",
+      "characters": 53045,
+      "status": "OK"
+    },
+    {
+      "file": "41wwxkcd4i8gs.js",
+      "characters": 35516,
+      "status": "OK"
+    },
+    {
+      "file": "106co68rlxxj4.js",
+      "characters": 1448183,
+      "status": "OK"
+    },
+    {
+      "file": "1tffezx_hqvmz.js",
+      "characters": 42070,
+      "status": "OK"
+    },
+    {
+      "file": "08e43_x57756z.js",
+      "characters": 246863,
+      "status": "OK"
+    },
+    {
+      "file": "1m45yrgoh0-zr.js",
+      "characters": 99967,
+      "status": "OK"
+    },
+    {
+      "file": "2ka-b2712cwlp.js",
+      "characters": 308715,
+      "status": "OK"
+    },
+    {
+      "file": "0n4xlriiw5jm6.js",
+      "characters": 56840,
+      "status": "OK"
+    },
+    {
+      "file": "38eui8pm2lx09.js",
+      "characters": 202100,
+      "status": "OK"
+    },
+    {
+      "file": "2ot91729y3611.js",
+      "characters": 97693,
+      "status": "OK"
+    },
+    {
+      "file": "1m9wdb57mffq7.js",
+      "characters": 6947,
+      "status": "OK"
+    },
+    {
+      "file": "26knx_wdw5ox8.js",
+      "characters": 39472,
+      "status": "OK"
+    },
+    {
+      "file": "2pae1_1rcy-c-.js",
+      "characters": 158617,
+      "status": "OK"
+    },
+    {
+      "file": "1yfy2p5grrbz-.js",
+      "characters": 24814,
+      "status": "OK"
+    },
+    {
+      "file": "0qlx1379h0tiq.js",
+      "characters": 49257,
+      "status": "OK"
+    },
+    {
+      "file": "2hoq0-82ytm_t.js",
+      "characters": 36471,
+      "status": "OK"
+    },
+    {
+      "file": "0y8v5xon2axp0.js",
+      "characters": 397692,
+      "status": "OK"
+    },
+    {
+      "file": "0-6jp8fstb6gi.js",
+      "characters": 38222,
+      "status": "OK"
+    },
+    {
+      "file": "1bpi402-fogjh.js",
+      "characters": 211007,
+      "status": "OK"
+    },
+    {
+      "file": "33rs2etn2_hgg.js",
+      "characters": 62611,
+      "status": "OK"
+    },
+    {
+      "file": "0xio6mjs2ew04.js",
+      "characters": 452784,
+      "status": "OK"
+    },
+    {
+      "file": "1odmq0vlawabi.js",
+      "characters": 37249,
+      "status": "OK"
+    },
+    {
+      "file": "3ry8fumamq6yl.js",
+      "characters": 54585,
+      "status": "OK"
+    },
+    {
+      "file": "2__-hp0-yo6vd.js",
+      "characters": 54809,
+      "status": "OK"
+    },
+    {
+      "file": "0j209m0edvwks.js",
+      "characters": 147603,
+      "status": "OK"
+    },
+    {
+      "file": "3o1tz22497iug.js",
+      "characters": 181508,
+      "status": "OK"
+    },
+    {
+      "file": "3p2myxa9ojenp.js",
+      "characters": 667526,
+      "status": "OK"
+    },
+    {
+      "file": "247at1dafontl.js",
+      "characters": 37252,
+      "status": "OK"
+    },
+    {
+      "file": "0cz1d0mv5g_q7.js",
+      "characters": 112541,
+      "status": "OK"
+    },
+    {
+      "file": "3jh785t8hqama.js",
+      "characters": 2168,
+      "status": "OK"
+    },
+    {
+      "file": "25auh_8nvk43r.js",
+      "characters": 54012,
+      "status": "OK"
+    },
+    {
+      "file": "13q_e55beny0p.js",
+      "characters": 486,
+      "status": "OK"
+    },
+    {
+      "file": "3bmdl9p9klhmr.js",
+      "characters": 1530,
+      "status": "OK"
+    },
+    {
+      "file": "30llwzjetot2c.js",
+      "characters": 25403,
+      "status": "OK"
+    },
+    {
+      "file": "0yei1p9kjlxut.js",
+      "characters": 25307,
+      "status": "OK"
+    },
+    {
+      "file": "2t9dq7ngo6m63.js",
+      "characters": 30262,
+      "status": "OK"
+    },
+    {
+      "file": "0ygr46xo8fm4r.js",
+      "characters": 27610,
+      "status": "OK"
+    },
+    {
+      "file": "0qoh9r7wmwdka.js",
+      "characters": 27821,
+      "status": "OK"
+    },
+    {
+      "file": "2ikill_150ipu.js",
+      "characters": 34099,
+      "status": "OK"
+    },
+    {
+      "file": "253evqafcj1j3.js",
+      "characters": 25145,
+      "status": "OK"
+    },
+    {
+      "file": "2lvh1gc9erd0y.js",
+      "characters": 37092,
+      "status": "OK"
+    },
+    {
+      "file": "3jhbp9bokept1.js",
+      "characters": 919045,
+      "status": "OK"
+    },
+    {
+      "file": "2aptkq8d2wllo.js",
+      "characters": 74720,
+      "status": "OK"
+    },
+    {
+      "file": "2tk7fh20vh605.js",
+      "characters": 197012,
+      "status": "OK"
+    },
+    {
+      "file": "3r6t_7xeqkrb6.js",
+      "characters": 199742,
+      "status": "OK"
+    },
+    {
+      "file": "0hhq4zim8y-le.js",
+      "characters": 2937,
+      "status": "OK"
+    },
+    {
+      "file": "0p32ays8n7die.js",
+      "characters": 2894,
+      "status": "OK"
+    },
+    {
+      "file": "1ng4sod8rk2rp.js",
+      "characters": 29283,
+      "status": "OK"
+    },
+    {
+      "file": "2n7jcxszj7r5e.js",
+      "characters": 1030,
+      "status": "OK"
+    },
+    {
+      "file": "27hbq52qalfe5.js",
+      "characters": 4662,
+      "status": "OK"
+    },
+    {
+      "file": "09rsmq_a4a_2o.js",
+      "characters": 1508,
+      "status": "OK"
+    },
+    {
+      "file": "37y1szshvlt1q.js",
+      "characters": 47511,
+      "status": "OK"
+    },
+    {
+      "file": "0d95uywt669bh.js",
+      "characters": 4558,
+      "status": "OK"
+    },
+    {
+      "file": "3du_te23ur7mk.js",
+      "characters": 3875,
+      "status": "OK"
+    },
+    {
+      "file": "1of868kckm6zw.js",
+      "characters": 4103,
+      "status": "OK"
+    },
+    {
+      "file": "3a5xhz728re46.js",
+      "characters": 4953,
+      "status": "OK"
+    },
+    {
+      "file": "1_8b-g7itan8p.js",
+      "characters": 5816,
+      "status": "OK"
+    },
+    {
+      "file": "0viiqej-7o5pe.js",
+      "characters": 1433,
+      "status": "OK"
+    },
+    {
+      "file": "43cw6eucwwi7o.js",
+      "characters": 2551,
+      "status": "OK"
+    },
+    {
+      "file": "1o1_i8vzk_frf.js",
+      "characters": 34714,
+      "status": "OK"
+    },
+    {
+      "file": "206qnsv00r4gk.js",
+      "characters": 16701,
+      "status": "OK"
+    },
+    {
+      "file": "30vt3o26_b3i-.js",
+      "characters": 9455,
+      "status": "OK"
+    },
+    {
+      "file": "3_cnu5e9wn1t8.js",
+      "characters": 75965,
+      "status": "OK"
+    },
+    {
+      "file": "20qfcseojhm4g.js",
+      "characters": 2951,
+      "status": "OK"
+    },
+    {
+      "file": "3isru-pp56z70.js",
+      "characters": 3259,
+      "status": "OK"
+    },
+    {
+      "file": "0_h10ut4gface.js",
+      "characters": 68363,
+      "status": "OK"
+    },
+    {
+      "file": "2gtyj3xeyucb8.js",
+      "characters": 4307,
+      "status": "OK"
+    },
+    {
+      "file": "146uphmlyi8x6.js",
+      "characters": 7039,
+      "status": "OK"
+    },
+    {
+      "file": "0_-jwa1uerqr1.js",
+      "characters": 6989,
+      "status": "OK"
+    },
+    {
+      "file": "3p-vp-p_i626h.js",
+      "characters": 6571,
+      "status": "OK"
+    },
+    {
+      "file": "1py0t1e9ie3o3.js",
+      "characters": 104064,
+      "status": "OK"
+    },
+    {
+      "file": "3sh2jw0_y8mw0.js",
+      "characters": 10523,
+      "status": "OK"
+    },
+    {
+      "file": "3wjqsu0yvnzj3.js",
+      "characters": 71275,
+      "status": "OK"
+    },
+    {
+      "file": "1l39avcthe5af.js",
+      "characters": 15174,
+      "status": "OK"
+    },
+    {
+      "file": "1e4wh1iunzbla.js",
+      "characters": 552,
+      "status": "OK"
+    }
+  ],
+  "errors": [],
+  "securityNote": "Static public JavaScript inspection only. No account credentials, cookies, signatures or trade requests were collected."
+}
