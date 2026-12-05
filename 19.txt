@@ -1,0 +1,304 @@
+{
+  "title": "MEXC Runtime Signature Tracer V3",
+  "startedAt": "2026-12-05T12:28:06.479Z",
+  "generatedAt": "2026-12-05T12:28:30.448Z",
+  "page": "https://www.mexc.com/futures/SUI_USDT",
+  "active": false,
+  "totalEvents": 12,
+  "droppedEvents": 0,
+  "events": [
+    {
+      "seq": 1,
+      "time": "2026-12-05T12:28:06.774Z",
+      "type": "PRIVATE_FETCH",
+      "method": "GET",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/profile/compliance/order_query_export_limit",
+      "headerNames": [
+        "language",
+        "x-language",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at R (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:84296)\n    at Object.fetchComplianceQueryConfig (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:782022)\n    at Object.saveIsFirstReqUserInfoFinish (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:781862)\n    at Object.fetchCurrent (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:780554)",
+      "status": 200,
+      "durationMs": 677.9,
+      "ok": true
+    },
+    {
+      "seq": 2,
+      "time": "2026-12-05T12:28:11.444Z",
+      "type": "PRIVATE_FETCH",
+      "method": "GET",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/profile/compliance/order_query_export_limit",
+      "headerNames": [
+        "language",
+        "x-language",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at R (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:84296)\n    at Object.fetchComplianceQueryConfig (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:782022)\n    at Object.saveIsFirstReqUserInfoFinish (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:781862)\n    at Object.fetchCurrent (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:780554)",
+      "status": 200,
+      "durationMs": 1437.9,
+      "ok": true
+    },
+    {
+      "seq": 3,
+      "time": "2026-12-05T12:28:12.405Z",
+      "type": "PRIVATE_FETCH",
+      "method": "POST",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-sign",
+        "x-mxc-nonce",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at tY (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:105095)\n    at f (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:17875)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:18984\n    at push.h.wait [as current] (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:19825)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/17gugnqrdt1rd.js:2:5453\n    at b (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12726)\n    at w (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12939)\n    at x (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12849)\n    at l (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js:2:4054)",
+      "status": 200,
+      "durationMs": 599.8,
+      "ok": true
+    },
+    {
+      "seq": 4,
+      "time": "2026-12-05T12:28:13.719Z",
+      "type": "PRIVATE_FETCH",
+      "method": "GET",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/user_pref/user_config",
+      "headerNames": [
+        "language",
+        "x-language",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at tG (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:103604)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:36177\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/27ss798ylit5f.js:2:1386\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:36400\n    at iE (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:93734)\n    at uw (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118842)\n    at uk (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118504)\n    at uw (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118887)\n    at uk (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118504)\n    at uw (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118822)\n    at uk (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118504)\n    at uw (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118887)\n    at uk (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118504)\n    at uw (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118887)\n    at uk (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118504)\n    at uw (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:118887)",
+      "status": 200,
+      "durationMs": 537.2,
+      "ok": true
+    },
+    {
+      "seq": 5,
+      "time": "2026-12-05T12:28:14.815Z",
+      "type": "PRIVATE_FETCH",
+      "method": "POST",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-sign",
+        "x-mxc-nonce",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at tY (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:105095)\n    at f (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:17875)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:18984\n    at push.h.wait [as current] (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:19825)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/17gugnqrdt1rd.js:2:5453\n    at b (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12726)\n    at w (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12939)\n    at x (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12849)\n    at l (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js:2:4054)",
+      "status": 200,
+      "durationMs": 566.7,
+      "ok": true
+    },
+    {
+      "seq": 6,
+      "time": "2026-12-05T12:28:17.331Z",
+      "type": "PRIVATE_FETCH",
+      "method": "POST",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-sign",
+        "x-mxc-nonce",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at tY (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:105095)\n    at f (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:17875)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:18984\n    at push.h.wait [as current] (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:19825)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/17gugnqrdt1rd.js:2:5453\n    at b (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12726)\n    at w (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12939)\n    at x (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12849)\n    at l (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js:2:4054)",
+      "status": 200,
+      "durationMs": 685.6,
+      "ok": true
+    },
+    {
+      "seq": 7,
+      "time": "2026-12-05T12:28:17.399Z",
+      "type": "PRIVATE_FETCH",
+      "method": "POST",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/change_leverage",
+      "headerNames": [
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-sign",
+        "x-mxc-nonce",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at B (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:84554)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3p2myxa9ojenp.js:2:254148\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/27ss798ylit5f.js:2:1386\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3p2myxa9ojenp.js:2:254475\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/27ss798ylit5f.js:2:1386\n    at onClick (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3p2myxa9ojenp.js:2:254819)\n    at en (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3cec856d0-2g8.js:2:10008)\n    at s8 (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:154593)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:160441\n    at nV (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:20946)\n    at ct (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:155826)\n    at fq (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:194054)\n    at fQ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2cvd0assw1giz.js:2:193876)\n    at HTMLDivElement.l (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js:2:4054)",
+      "status": 200,
+      "durationMs": 745,
+      "ok": true
+    },
+    {
+      "seq": 8,
+      "time": "2026-12-05T12:28:18.194Z",
+      "type": "PRIVATE_FETCH",
+      "method": "GET",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/leverage",
+      "query": {
+        "symbol": "SUI_USDT"
+      },
+      "headerNames": [
+        "language",
+        "x-language",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": false,
+        "xMxcNonce": false
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at fetcher (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:98690)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:119279\n    at tc (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:98657)\n    at eF (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3p2myxa9ojenp.js:2:294269)\n    at changeLeverage (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3p2myxa9ojenp.js:2:301009)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/3p2myxa9ojenp.js:2:254240",
+      "status": 200,
+      "durationMs": 613.4,
+      "ok": true
+    },
+    {
+      "seq": 9,
+      "time": "2026-12-05T12:28:18.465Z",
+      "type": "PRIVATE_FETCH",
+      "method": "POST",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-sign",
+        "x-mxc-nonce",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at tY (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:105095)\n    at f (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:17875)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:18984\n    at push.h.wait [as current] (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:19825)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/17gugnqrdt1rd.js:2:5453\n    at b (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12726)\n    at w (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12939)\n    at x (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12849)\n    at l (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js:2:4054)",
+      "status": 200,
+      "durationMs": 511.9,
+      "ok": true
+    },
+    {
+      "seq": 10,
+      "time": "2026-12-05T12:28:19.837Z",
+      "type": "PRIVATE_FETCH",
+      "method": "POST",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-sign",
+        "x-mxc-nonce",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at tY (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:105095)\n    at f (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:17875)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:18984\n    at push.h.wait [as current] (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:19825)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/17gugnqrdt1rd.js:2:5453\n    at b (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12726)\n    at w (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12939)\n    at x (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12849)\n    at l (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js:2:4054)",
+      "status": 200,
+      "durationMs": 507.9,
+      "ok": true
+    },
+    {
+      "seq": 11,
+      "time": "2026-12-05T12:28:24.760Z",
+      "type": "PRIVATE_FETCH",
+      "method": "POST",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-sign",
+        "x-mxc-nonce",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at tY (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:105095)\n    at f (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:17875)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:18984\n    at push.h.wait [as current] (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:19825)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/17gugnqrdt1rd.js:2:5453\n    at b (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12726)\n    at w (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12939)\n    at x (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12849)\n    at l (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js:2:4054)",
+      "status": 200,
+      "durationMs": 850,
+      "ok": true
+    },
+    {
+      "seq": 12,
+      "time": "2026-12-05T12:28:27.460Z",
+      "type": "PRIVATE_FETCH",
+      "method": "POST",
+      "host": "www.mexc.com",
+      "path": "/api/platform/futures/api/v1/private/position/order/calc_liquidate_price/v2",
+      "headerNames": [
+        "content-type",
+        "language",
+        "x-language",
+        "x-mxc-sign",
+        "x-mxc-nonce",
+        "authorization"
+      ],
+      "securityHeaders": {
+        "authorization": true,
+        "xMxcSign": true,
+        "xMxcNonce": true
+      },
+      "stack": "    at fetchWrapper (<anonymous>:267:16)\n    at $ (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:14414)\n    at tY (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/2blbzfne8jtm1.js:2:105095)\n    at f (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:17875)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:18984\n    at push.h.wait [as current] (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24ty6jf15h6c6.js:2:19825)\n    at https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/17gugnqrdt1rd.js:2:5453\n    at b (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12726)\n    at w (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12939)\n    at x (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/24d0bcpcdgg2x.js:2:12849)\n    at l (https://static.mocortech.com/production/mxc-web-v4-futures/226/_next/static/chunks/0q9qv1q880qxf.js:2:4054)",
+      "status": 200,
+      "durationMs": 535.5,
+      "ok": true
+    }
+  ],
+  "patchErrors": [],
+  "securityNote": "Header values, credentials, key material and request bodies were not recorded."
+}
