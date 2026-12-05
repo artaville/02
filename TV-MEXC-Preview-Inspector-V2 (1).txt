@@ -1,0 +1,88 @@
+TV MEXC PREVIEW INSPECTOR V2
+Generated: 2026-12-05T14:07:37.482Z
+
+SUMMARY
+{
+  "totalRequests": 3,
+  "accountsList": 1,
+  "brokerConfig": 1,
+  "instruments": 1,
+  "previewOrder": 0,
+  "capabilityFlags": 10
+}
+
+CAPABILITY FLAGS
+[
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportPlaceOrderPreview",
+    "value": false,
+    "location": "$.d[0].config.supportPlaceOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportModifyOrderPreview",
+    "value": false,
+    "location": "$.d[0].config.supportModifyOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportPlaceOrderPreview",
+    "value": false,
+    "location": "$.d[1].config.supportPlaceOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportModifyOrderPreview",
+    "value": false,
+    "location": "$.d[1].config.supportModifyOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportPlaceOrderPreview",
+    "value": false,
+    "location": "$.d[2].config.supportPlaceOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportModifyOrderPreview",
+    "value": false,
+    "location": "$.d[2].config.supportModifyOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportPlaceOrderPreview",
+    "value": false,
+    "location": "$.d[3].config.supportPlaceOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportModifyOrderPreview",
+    "value": false,
+    "location": "$.d[3].config.supportModifyOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportPlaceOrderPreview",
+    "value": false,
+    "location": "$.d[4].config.supportPlaceOrderPreview"
+  },
+  {
+    "endpoint": "/tradingview/accounts",
+    "field": "supportModifyOrderPreview",
+    "value": false,
+    "location": "$.d[4].config.supportModifyOrderPreview"
+  }
+]
+
+REQUESTS
+2026-12-05T14:06:29.469Z | BROKER_CONFIG | GET /tradingview/config | HTTP 200 | 1074.5 ms | keys=["s","d"] | flags=[]
+2026-12-05T14:06:30.448Z | ACCOUNTS_LIST | GET /tradingview/accounts | HTTP 200 | 967.4 ms | keys=["s","d"] | flags=[{"field":"supportPlaceOrderPreview","location":"$.d[0].config.supportPlaceOrderPreview","value":false},{"field":"supportModifyOrderPreview","location":"$.d[0].config.supportModifyOrderPreview","value":false},{"field":"supportPlaceOrderPreview","location":"$.d[1].config.supportPlaceOrderPreview","value":false},{"field":"supportModifyOrderPreview","location":"$.d[1].config.supportModifyOrderPreview","value":false},{"field":"supportPlaceOrderPreview","location":"$.d[2].config.supportPlaceOrderPreview","value":false},{"field":"supportModifyOrderPreview","location":"$.d[2].config.supportModifyOrderPreview","value":false},{"field":"supportPlaceOrderPreview","location":"$.d[3].config.supportPlaceOrderPreview","value":false},{"field":"supportModifyOrderPreview","location":"$.d[3].config.supportModifyOrderPreview","value":false},{"field":"supportPlaceOrderPreview","location":"$.d[4].config.supportPlaceOrderPreview","value":false},{"field":"supportModifyOrderPreview","location":"$.d[4].config.supportModifyOrderPreview","value":false}]
+2026-12-05T14:06:32.958Z | INSTRUMENTS | GET /tradingview/accounts/{ACCOUNT}/instruments | HTTP 200 | 905.8 ms | keys=["s","d"] | flags=[]
+
+SECURITY
+- Passive observation only.
+- No order was placed or modified.
+- No cookies, tokens, authorization headers or request bodies were read.
+- Response bodies were parsed locally but not saved.
+- Account identifiers and query strings were removed.
