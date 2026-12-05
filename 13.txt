@@ -1,0 +1,1479 @@
+{
+  "reportTitle": "MEXC Native Futures API Capture",
+  "toolVersion": "1.0",
+  "generatedAt": "2026-12-05T11:44:32.372Z",
+  "captureStartedAt": "2026-12-05T11:44:10.506Z",
+  "captureActive": true,
+  "page": "https://www.mexc.com/futures/SNDKSTOCK_USDT",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "totals": {
+    "capturedEvents": 50,
+    "droppedOldEvents": 0,
+    "uniqueResourcesObserved": 41
+  },
+  "security": {
+    "rawAuthorizationValuesStored": false,
+    "rawCookieValuesStored": false,
+    "rawApiSecretsStored": false,
+    "sensitiveBodyFieldsRedacted": true,
+    "note": "Sensitive values are intentionally redacted. Review report before sharing."
+  },
+  "endpointSummary": [
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/detailV2?client=web&symbol=SNDKSTOCK_USDT",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1144.3
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/detailV2?client=web",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 3738.1
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/support_currencies",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1073.1
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/ticker?symbol=SNDKSTOCK_USDT",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1185.3
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/private/account/risk_limit",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 2168
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/private/account/contract/fee_rate",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 2513.6
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/private/position/leverage?symbol=SNDKSTOCK_USDT",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1678.4
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/SNDKSTOCK_USDT/recent?end=1796470560&interval=Min1&limit=601",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 678
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/depth_step/SNDKSTOCK_USDT?step=0.01&nr=true",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 2990.4
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "calls": 3,
+      "statuses": {
+        "200": 3
+      },
+      "averageDurationMs": 595.93
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/hidden/symbols",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1634.6
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/symbolsV2",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1485.3
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/meme/coins",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1634.4
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/operation/placements/app_home_cover/assets?type=3",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1606.9
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/ticker",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 3503.7
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/country/black/contractIds",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1696.7
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/translations/list?lang=en-US",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1552.5
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/tradfi/api/v1/public/config",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1546.2
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/tradfi/api/v1/public/detail",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1548.2
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/tradfi/api/v1/public/ticker",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1546.1
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/market_changes/list",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1391.6
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/app/v21/platform/profit_share/CONTRACT/global_config/THRESHOLD",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1347.2
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/concept_plates/list/v2?lang=en-US",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1324.3
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/activity/contract/activity/country/amount",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1327.9
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/tag/list?lang=en-US",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1329.6
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/multiAssets/listAllDebtCurrencyConfig",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1330
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/multiAssets/listAllPledgeCurrencyConfig",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1344.2
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/translations/list/v2?lang=en-US",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1344.5
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/detail_ext/list?lang=en-US",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1734.9
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://otc.mexc.com/api/asset/fiat_switch/v3?platform=pc",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 2027.3
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/common/ping",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1724.8
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/profit_sharing/all",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1725.8
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/user_pref/get",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1729.8
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/profile/restrict/india/get",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1739
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/code/contract/en-US.json",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1806
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/operation/trend/contract/symbols/contract_favorite/trigger_thresholds",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 569.1
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/ucenter/api/login/validation",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1048.1
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/ucenter/api/login/validation",
+      "calls": 1,
+      "statuses": {
+        "200": 1
+      },
+      "averageDurationMs": 1009.3
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "averageDurationMs": 674.4
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/futures/exploration/explorationNoCache.json",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "averageDurationMs": 602.65
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/futures/exploration/exploration.json",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "averageDurationMs": 252.4
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/credit-score/api/v1/credit/user/simple/info",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "averageDurationMs": 522.45
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/credit-score/api/v1/credit/user/simple/info",
+      "calls": 2,
+      "statuses": {
+        "200": 2
+      },
+      "averageDurationMs": 504.05
+    }
+  ],
+  "events": [
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/detailV2?client=web&symbol=SNDKSTOCK_USDT",
+      "status": 200,
+      "durationMs": 1144.3,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 1,
+      "capturedAt": "2026-12-05T11:44:10.509Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/detailV2?client=web",
+      "status": 200,
+      "durationMs": 3738.1,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 2,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/support_currencies",
+      "status": 200,
+      "durationMs": 1073.1,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 3,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/ticker?symbol=SNDKSTOCK_USDT",
+      "status": 200,
+      "durationMs": 1185.3,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 4,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/private/account/risk_limit",
+      "status": 200,
+      "durationMs": 2168,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 5,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/private/account/contract/fee_rate",
+      "status": 200,
+      "durationMs": 2513.6,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 6,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/private/position/leverage?symbol=SNDKSTOCK_USDT",
+      "status": 200,
+      "durationMs": 1678.4,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 7,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/SNDKSTOCK_USDT/recent?end=1796470560&interval=Min1&limit=601",
+      "status": 200,
+      "durationMs": 678,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 649.8,
+      "initiatorType": "fetch",
+      "sequence": 8,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/depth_step/SNDKSTOCK_USDT?step=0.01&nr=true",
+      "status": 200,
+      "durationMs": 2990.4,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 9,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "status": 200,
+      "durationMs": 503.9,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 497.5,
+      "initiatorType": "fetch",
+      "sequence": 10,
+      "capturedAt": "2026-12-05T11:44:10.510Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/hidden/symbols",
+      "status": 200,
+      "durationMs": 1634.6,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1609.3,
+      "initiatorType": "fetch",
+      "sequence": 11,
+      "capturedAt": "2026-12-05T11:44:10.511Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/symbolsV2",
+      "status": 200,
+      "durationMs": 1485.3,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 377,
+      "initiatorType": "fetch",
+      "sequence": 12,
+      "capturedAt": "2026-12-05T11:44:10.511Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/meme/coins",
+      "status": 200,
+      "durationMs": 1634.4,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1606.3,
+      "initiatorType": "fetch",
+      "sequence": 13,
+      "capturedAt": "2026-12-05T11:44:10.511Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/operation/placements/app_home_cover/assets?type=3",
+      "status": 200,
+      "durationMs": 1606.9,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1593.7,
+      "initiatorType": "fetch",
+      "sequence": 14,
+      "capturedAt": "2026-12-05T11:44:10.511Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/ticker",
+      "status": 200,
+      "durationMs": 3503.7,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 15,
+      "capturedAt": "2026-12-05T11:44:10.511Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://futures.mexc.com/api/v1/contract/country/black/contractIds",
+      "status": 200,
+      "durationMs": 1696.7,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 16,
+      "capturedAt": "2026-12-05T11:44:10.511Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/translations/list?lang=en-US",
+      "status": 200,
+      "durationMs": 1552.5,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1492.7,
+      "initiatorType": "fetch",
+      "sequence": 17,
+      "capturedAt": "2026-12-05T11:44:10.511Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/tradfi/api/v1/public/config",
+      "status": 200,
+      "durationMs": 1546.2,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1492,
+      "initiatorType": "fetch",
+      "sequence": 18,
+      "capturedAt": "2026-12-05T11:44:10.511Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/tradfi/api/v1/public/detail",
+      "status": 200,
+      "durationMs": 1548.2,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1492.1,
+      "initiatorType": "fetch",
+      "sequence": 19,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/tradfi/api/v1/public/ticker",
+      "status": 200,
+      "durationMs": 1546.1,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1490.7,
+      "initiatorType": "fetch",
+      "sequence": 20,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/market_changes/list",
+      "status": 200,
+      "durationMs": 1391.6,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1374.1,
+      "initiatorType": "fetch",
+      "sequence": 21,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/app/v21/platform/profit_share/CONTRACT/global_config/THRESHOLD",
+      "status": 200,
+      "durationMs": 1347.2,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1216.2,
+      "initiatorType": "fetch",
+      "sequence": 22,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/concept_plates/list/v2?lang=en-US",
+      "status": 200,
+      "durationMs": 1324.3,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1215.2,
+      "initiatorType": "fetch",
+      "sequence": 23,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/activity/contract/activity/country/amount",
+      "status": 200,
+      "durationMs": 1327.9,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1215.2,
+      "initiatorType": "fetch",
+      "sequence": 24,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/tag/list?lang=en-US",
+      "status": 200,
+      "durationMs": 1329.6,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1215.4,
+      "initiatorType": "fetch",
+      "sequence": 25,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/multiAssets/listAllDebtCurrencyConfig",
+      "status": 200,
+      "durationMs": 1330,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1215,
+      "initiatorType": "fetch",
+      "sequence": 26,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/multiAssets/listAllPledgeCurrencyConfig",
+      "status": 200,
+      "durationMs": 1344.2,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1221.6,
+      "initiatorType": "fetch",
+      "sequence": 27,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/translations/list/v2?lang=en-US",
+      "status": 200,
+      "durationMs": 1344.5,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1221.6,
+      "initiatorType": "fetch",
+      "sequence": 28,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/detail_ext/list?lang=en-US",
+      "status": 200,
+      "durationMs": 1734.9,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1228.6,
+      "initiatorType": "fetch",
+      "sequence": 29,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://otc.mexc.com/api/asset/fiat_switch/v3?platform=pc",
+      "status": 200,
+      "durationMs": 2027.3,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": null,
+      "initiatorType": "fetch",
+      "sequence": 30,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/common/ping",
+      "status": 200,
+      "durationMs": 1724.8,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1642.4,
+      "initiatorType": "fetch",
+      "sequence": 31,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/profit_sharing/all",
+      "status": 200,
+      "durationMs": 1725.8,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1645.7,
+      "initiatorType": "fetch",
+      "sequence": 32,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/user_pref/get",
+      "status": 200,
+      "durationMs": 1729.8,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1665.8,
+      "initiatorType": "fetch",
+      "sequence": 33,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/private/profile/restrict/india/get",
+      "status": 200,
+      "durationMs": 1739,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1667,
+      "initiatorType": "fetch",
+      "sequence": 34,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/code/contract/en-US.json",
+      "status": 200,
+      "durationMs": 1806,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1719.2,
+      "initiatorType": "fetch",
+      "sequence": 35,
+      "capturedAt": "2026-12-05T11:44:10.512Z"
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/operation/trend/contract/symbols/contract_favorite/trigger_thresholds",
+      "status": 200,
+      "durationMs": 569.1,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 552.4,
+      "initiatorType": "fetch",
+      "sequence": 36,
+      "capturedAt": "2026-12-05T11:44:11.156Z"
+    },
+    {
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://www.mexc.com/ucenter/api/login/validation",
+      "requestHeaders": {
+        "headerNames": [
+          "language",
+          "timezone-login",
+          "ucenter-token"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "access-control-allow-credentials",
+        "access-control-allow-headers",
+        "access-control-allow-methods",
+        "access-control-allow-origin",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-encoding",
+        "content-length",
+        "content-type",
+        "date",
+        "expires",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "vary",
+        "x-cache"
+      ],
+      "responsePreview": {
+        "success": true,
+        "code": 0,
+        "data": {
+          "id": "0d288983beb041b39acda1cffde79764",
+          "account": "n3***5@gmail.com",
+          "token": "[REDACTED; length=67]",
+          "authLevel": 3
+        }
+      },
+      "durationMs": 1048.1,
+      "error": null,
+      "sequence": 37,
+      "capturedAt": "2026-12-05T11:44:13.798Z",
+      "statusText": ""
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/ucenter/api/login/validation",
+      "status": 200,
+      "durationMs": 1009.3,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 1003.1,
+      "initiatorType": "fetch",
+      "sequence": 38,
+      "capturedAt": "2026-12-05T11:44:14.937Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestHeaders": {
+        "headerNames": [
+          "language",
+          "x-language"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "access-control-allow-credentials",
+        "access-control-allow-headers",
+        "access-control-allow-methods",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-encoding",
+        "content-length",
+        "content-type",
+        "date",
+        "expires",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "vary",
+        "x-cache"
+      ],
+      "responsePreview": {
+        "success": true,
+        "code": 0,
+        "data": 1796471056440
+      },
+      "durationMs": 576.6,
+      "error": null,
+      "sequence": 39,
+      "capturedAt": "2026-12-05T11:44:16.994Z",
+      "statusText": ""
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/futures/exploration/explorationNoCache.json",
+      "requestHeaders": {
+        "headerNames": [
+          "language",
+          "x-language"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "accept-ranges",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-length",
+        "content-security-policy",
+        "content-type",
+        "date",
+        "etag",
+        "expires",
+        "last-modified",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "strict-transport-security",
+        "x-cache",
+        "x-content-type-options"
+      ],
+      "responsePreview": {
+        "success": "success"
+      },
+      "durationMs": 510.1,
+      "error": null,
+      "sequence": 40,
+      "capturedAt": "2026-12-05T11:44:17.619Z",
+      "statusText": ""
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "status": 200,
+      "durationMs": 543.6,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 537.6,
+      "initiatorType": "fetch",
+      "sequence": 41,
+      "capturedAt": "2026-12-05T11:44:17.620Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/futures/exploration/exploration.json",
+      "requestHeaders": {
+        "headerNames": [
+          "language",
+          "x-language"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "accept-ranges",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-encoding",
+        "content-length",
+        "content-security-policy",
+        "content-type",
+        "date",
+        "etag",
+        "expires",
+        "last-modified",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "strict-transport-security",
+        "vary",
+        "x-cache",
+        "x-content-type-options"
+      ],
+      "responsePreview": {
+        "success": "success"
+      },
+      "durationMs": 243.8,
+      "error": null,
+      "sequence": 42,
+      "capturedAt": "2026-12-05T11:44:18.179Z",
+      "statusText": ""
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/credit-score/api/v1/credit/user/simple/info",
+      "requestHeaders": {
+        "headerNames": [
+          "language"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "access-control-allow-credentials",
+        "access-control-allow-headers",
+        "access-control-allow-methods",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-encoding",
+        "content-length",
+        "content-type",
+        "date",
+        "expires",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "vary",
+        "x-cache"
+      ],
+      "responsePreview": {
+        "data": {
+          "memberId": "[REDACTED; length=32]",
+          "totalScore": 0,
+          "scoreVersion": "1.0",
+          "hasScore": false,
+          "isRisk": false,
+          "enabled": false,
+          "functionEnabled": true,
+          "functionEnabledReal": true,
+          "userBenefitListResponses": []
+        },
+        "code": 0,
+        "msg": "success",
+        "timestamp": 1796471058536
+      },
+      "durationMs": 511.5,
+      "error": null,
+      "sequence": 43,
+      "capturedAt": "2026-12-05T11:44:19.131Z",
+      "statusText": ""
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/credit-score/api/v1/credit/user/simple/info",
+      "status": 200,
+      "durationMs": 480.1,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 471.9,
+      "initiatorType": "fetch",
+      "sequence": 44,
+      "capturedAt": "2026-12-05T11:44:19.695Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestHeaders": {
+        "headerNames": [
+          "language",
+          "x-language"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "access-control-allow-credentials",
+        "access-control-allow-headers",
+        "access-control-allow-methods",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-encoding",
+        "content-length",
+        "content-type",
+        "date",
+        "expires",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "vary",
+        "x-cache"
+      ],
+      "responsePreview": {
+        "success": true,
+        "code": 0,
+        "data": 1796471068146
+      },
+      "durationMs": 772.2,
+      "error": null,
+      "sequence": 45,
+      "capturedAt": "2026-12-05T11:44:28.481Z",
+      "statusText": ""
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/futures/exploration/explorationNoCache.json",
+      "requestHeaders": {
+        "headerNames": [
+          "language",
+          "x-language"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "accept-ranges",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-length",
+        "content-security-policy",
+        "content-type",
+        "date",
+        "etag",
+        "expires",
+        "last-modified",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "strict-transport-security",
+        "x-cache",
+        "x-content-type-options"
+      ],
+      "responsePreview": {
+        "success": "success"
+      },
+      "durationMs": 695.2,
+      "error": null,
+      "sequence": 46,
+      "capturedAt": "2026-12-05T11:44:29.341Z",
+      "statusText": ""
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "status": 200,
+      "durationMs": 740.3,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 734.6,
+      "initiatorType": "fetch",
+      "sequence": 47,
+      "capturedAt": "2026-12-05T11:44:29.342Z"
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/credit-score/api/v1/credit/user/simple/info",
+      "requestHeaders": {
+        "headerNames": [
+          "language"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "access-control-allow-credentials",
+        "access-control-allow-headers",
+        "access-control-allow-methods",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-encoding",
+        "content-length",
+        "content-type",
+        "date",
+        "expires",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "vary",
+        "x-cache"
+      ],
+      "responsePreview": {
+        "data": {
+          "memberId": "[REDACTED; length=32]",
+          "totalScore": 0,
+          "scoreVersion": "1.0",
+          "hasScore": false,
+          "isRisk": false,
+          "enabled": false,
+          "functionEnabled": true,
+          "functionEnabledReal": true,
+          "userBenefitListResponses": []
+        },
+        "code": 0,
+        "msg": "success",
+        "timestamp": 1796471069156
+      },
+      "durationMs": 533.4,
+      "error": null,
+      "sequence": 48,
+      "capturedAt": "2026-12-05T11:44:29.732Z",
+      "statusText": ""
+    },
+    {
+      "source": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/futures/exploration/exploration.json",
+      "requestHeaders": {
+        "headerNames": [
+          "language",
+          "x-language"
+        ],
+        "authorizationPresent": false,
+        "authorizationScheme": null,
+        "cookieHeaderPresent": false,
+        "signatureHeaderPresent": false
+      },
+      "credentialsMode": "include",
+      "requestBody": null,
+      "status": 200,
+      "responseHeaders": [
+        "accept-ranges",
+        "access-control-expose-headers",
+        "akamai-grn",
+        "cache-control",
+        "content-encoding",
+        "content-length",
+        "content-security-policy",
+        "content-type",
+        "date",
+        "etag",
+        "expires",
+        "last-modified",
+        "nel",
+        "pragma",
+        "report-to",
+        "server-timing",
+        "strict-transport-security",
+        "vary",
+        "x-cache",
+        "x-content-type-options"
+      ],
+      "responsePreview": {
+        "success": "success"
+      },
+      "durationMs": 261,
+      "error": null,
+      "sequence": 49,
+      "capturedAt": "2026-12-05T11:44:30.078Z",
+      "statusText": ""
+    },
+    {
+      "source": "PerformanceResourceTiming",
+      "method": "TIMING ONLY",
+      "url": "https://www.mexc.com/api/credit-score/api/v1/credit/user/simple/info",
+      "status": 200,
+      "durationMs": 528,
+      "dnsMs": null,
+      "tcpMs": null,
+      "tlsMs": null,
+      "ttfbMs": 512.2,
+      "initiatorType": "fetch",
+      "sequence": 50,
+      "capturedAt": "2026-12-05T11:44:30.316Z"
+    }
+  ]
+}
