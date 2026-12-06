@@ -1,0 +1,2822 @@
+{
+  "report": "MEXC_FUTURES_WEBSOCKET_DISCOVERY",
+  "version": "5.0.0",
+  "startedAt": "2026-12-06T04:14:52.205Z",
+  "generatedAt": "2026-12-06T04:15:52.222Z",
+  "symbol": "ZEC_USDT",
+  "page": {
+    "url": "https://www.mexc.com/futures/ZEC_USDT?type=linear_swap#market-trades",
+    "title": "823.16 [ZECUSDT] Futures, USDT-Margined Perpetual Contract | MEXC",
+    "host": "www.mexc.com",
+    "symbolFromPage": "ZEC_USDT"
+  },
+  "testConfig": {
+    "credentials": "omit",
+    "captureWindowMs": 60000,
+    "historyOffsets": [
+      {
+        "label": "4h10m",
+        "seconds": 15000
+      },
+      {
+        "label": "4h15m",
+        "seconds": 15300
+      },
+      {
+        "label": "4h20m",
+        "seconds": 15600
+      },
+      {
+        "label": "4h30m",
+        "seconds": 16200
+      },
+      {
+        "label": "4h40m",
+        "seconds": 16800
+      },
+      {
+        "label": "4h50m",
+        "seconds": 17400
+      },
+      {
+        "label": "4h55m",
+        "seconds": 17700
+      },
+      {
+        "label": "5h",
+        "seconds": 18000
+      }
+    ],
+    "scriptLimit": 65
+  },
+  "pingTest": {
+    "httpStatus": 200,
+    "durationMs": 738,
+    "dateHeader": "Sun, 06 Dec 2026 04:14:52 GMT",
+    "preciseServerTimeMs": 1796530491901,
+    "preciseServerTimeUTC": "2026-12-06T04:14:51.901Z",
+    "localMidpointMs": 1796530492575,
+    "preciseOffsetMs": -674,
+    "bodyPreview": null,
+    "error": null
+  },
+  "historyBoundary": [
+    {
+      "label": "4h10m",
+      "targetEnd": 1796515491,
+      "targetEndUTC": "2026-12-06T00:04:51.000Z",
+      "recent": {
+        "httpStatus": 200,
+        "durationMs": 443,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      },
+      "archive": {
+        "httpStatus": 200,
+        "durationMs": 478,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      }
+    },
+    {
+      "label": "4h15m",
+      "targetEnd": 1796515191,
+      "targetEndUTC": "2026-12-05T23:59:51.000Z",
+      "recent": {
+        "httpStatus": 200,
+        "durationMs": 471,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      },
+      "archive": {
+        "httpStatus": 200,
+        "durationMs": 475,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      }
+    },
+    {
+      "label": "4h20m",
+      "targetEnd": 1796514891,
+      "targetEndUTC": "2026-12-05T23:54:51.000Z",
+      "recent": {
+        "httpStatus": 200,
+        "durationMs": 639,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      },
+      "archive": {
+        "httpStatus": 200,
+        "durationMs": 482,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      }
+    },
+    {
+      "label": "4h30m",
+      "targetEnd": 1796514291,
+      "targetEndUTC": "2026-12-05T23:44:51.000Z",
+      "recent": {
+        "httpStatus": 200,
+        "durationMs": 456,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      },
+      "archive": {
+        "httpStatus": 200,
+        "durationMs": 565,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      }
+    },
+    {
+      "label": "4h40m",
+      "targetEnd": 1796513691,
+      "targetEndUTC": "2026-12-05T23:34:51.000Z",
+      "recent": {
+        "httpStatus": 200,
+        "durationMs": 460,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      },
+      "archive": {
+        "httpStatus": 200,
+        "durationMs": 477,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      }
+    },
+    {
+      "label": "4h50m",
+      "targetEnd": 1796513091,
+      "targetEndUTC": "2026-12-05T23:24:51.000Z",
+      "recent": {
+        "httpStatus": 200,
+        "durationMs": 470,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      },
+      "archive": {
+        "httpStatus": 200,
+        "durationMs": 463,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      }
+    },
+    {
+      "label": "4h55m",
+      "targetEnd": 1796512791,
+      "targetEndUTC": "2026-12-05T23:19:51.000Z",
+      "recent": {
+        "httpStatus": 200,
+        "durationMs": 565,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      },
+      "archive": {
+        "httpStatus": 200,
+        "durationMs": 466,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      }
+    },
+    {
+      "label": "5h",
+      "targetEnd": 1796512491,
+      "targetEndUTC": "2026-12-05T23:14:51.000Z",
+      "recent": {
+        "httpStatus": 200,
+        "durationMs": 452,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      },
+      "archive": {
+        "httpStatus": 200,
+        "durationMs": 481,
+        "apiCode": 0,
+        "apiSuccess": true,
+        "apiMessage": "",
+        "candleCount": 0,
+        "fields": [
+          "time",
+          "open",
+          "close",
+          "high",
+          "low",
+          "vol",
+          "amount",
+          "realOpen",
+          "realClose",
+          "realHigh",
+          "realLow"
+        ],
+        "firstTime": null,
+        "firstUTC": null,
+        "lastTime": null,
+        "lastUTC": null,
+        "error": null,
+        "bodyPreview": null
+      }
+    }
+  ],
+  "scriptScan": {
+    "candidateScriptCount": 0,
+    "scannedScriptCount": 0,
+    "totalCharactersScanned": 0,
+    "filesWithWebSocketMarkers": 0,
+    "discoveredChannels": [],
+    "discoveredWebSocketUrls": [],
+    "files": [],
+    "errors": []
+  },
+  "websocketConnections": [
+    {
+      "id": 1,
+      "url": "wss://futures.mexc.com/edge",
+      "firstObservedAt": "2026-12-06T04:14:52.249Z",
+      "readyState": 1,
+      "protocol": "",
+      "extensions": ""
+    },
+    {
+      "id": 2,
+      "url": "wss://wbs.mexc.com/ws",
+      "firstObservedAt": "2026-12-06T04:14:52.266Z",
+      "readyState": 1,
+      "protocol": "",
+      "extensions": ""
+    },
+    {
+      "id": 3,
+      "url": "wss://wbs.mexc.com/ws",
+      "firstObservedAt": "2026-12-06T04:14:55.973Z",
+      "readyState": 1,
+      "protocol": "",
+      "extensions": ""
+    }
+  ],
+  "wsCounters": {
+    "incomingText": 36,
+    "outgoingText": 42,
+    "incomingBinary": 1389,
+    "outgoingBinary": 0,
+    "binaryBytes": 1306155
+  },
+  "wsEvents": [
+    {
+      "at": "2026-12-06T04:15:41.675Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 294,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.676Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 244,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.691Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 241,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.691Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 59,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.778Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 133,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.836Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 286,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.837Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 279,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.837Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 281,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.837Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 271,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:41.838Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:42.057Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 910,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:42.291Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 5632,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:42.326Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 911,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:42.341Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 56,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:42.356Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 2905,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:42.365Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 4519,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:42.388Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:42.511Z",
+      "direction": "outgoing",
+      "type": "text",
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws",
+      "message": "{\"method\":\"PING\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:42.711Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 930,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:42.826Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 932,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:42.909Z",
+      "direction": "incoming",
+      "type": "text",
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws",
+      "message": "{\"id\":0,\"code\":0,\"msg\":\"PONG\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:42.947Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 133,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:42.971Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 58,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.127Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 930,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.222Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 2643,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:43.227Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3019,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:43.308Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 6355,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:43.342Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 925,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.490Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 132,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.493Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 59,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.670Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 56,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.672Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 922,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.673Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 54,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.751Z",
+      "direction": "outgoing",
+      "type": "text",
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge",
+      "message": "{\"method\":\"unsub.kline\",\"param\":{\"symbol\":\"ZEC_USDT\",\"interval\":\"Min5\"}}"
+    },
+    {
+      "at": "2026-12-06T04:15:43.770Z",
+      "direction": "outgoing",
+      "type": "text",
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge",
+      "message": "{\"method\":\"sub.kline\",\"param\":{\"symbol\":\"ZEC_USDT\",\"interval\":\"Second1\"}}"
+    },
+    {
+      "at": "2026-12-06T04:15:43.880Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 924,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.906Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 273,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.989Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 290,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.990Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 243,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.991Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 266,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.991Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 288,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.991Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 151,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.991Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 265,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.992Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 267,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:43.992Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.013Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 288,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.013Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 290,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.014Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 279,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.030Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 287,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.030Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 273,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.031Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 293,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.046Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 264,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.046Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 278,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.058Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 337,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.070Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 230,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.083Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 924,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.096Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.096Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.096Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 155,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.096Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 275,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.097Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 255,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.097Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 293,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.108Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 244,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.109Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 241,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.109Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 286,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.173Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 280,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.193Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 280,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.261Z",
+      "direction": "incoming",
+      "type": "text",
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge",
+      "message": "{\"channel\":\"rs.sub.kline\",\"data\":\"success\",\"ts\":1796530543135}"
+    },
+    {
+      "at": "2026-12-06T04:15:44.262Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 272,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.343Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 5007,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:44.371Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 915,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.392Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 5016,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:44.400Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3878,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:44.666Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 121,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.826Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 911,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.902Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 56,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:44.963Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.057Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 58,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.226Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 915,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.229Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 129,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.234Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3317,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:45.310Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 6072,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:45.317Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3535,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:45.333Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 913,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.513Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 59,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.653Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 56,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.655Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 910,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.673Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 131,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.676Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:45.975Z",
+      "direction": "outgoing",
+      "type": "text",
+      "socketId": 3,
+      "url": "wss://wbs.mexc.com/ws",
+      "message": "{\"method\":\"PING\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:46.030Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 57,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.181Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 911,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.206Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 129,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.256Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 2941,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:46.262Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 4400,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:46.306Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 273,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.343Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 289,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.344Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 243,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.344Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 913,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.346Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 266,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.346Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 289,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.770Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 151,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.771Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 266,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.771Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 267,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.771Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.775Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 288,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.776Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 290,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.776Z",
+      "direction": "incoming",
+      "type": "text",
+      "socketId": 3,
+      "url": "wss://wbs.mexc.com/ws",
+      "message": "{\"id\":0,\"code\":0,\"msg\":\"PONG\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:46.776Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 279,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.777Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 287,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.777Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 273,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.778Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 4970,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:46.794Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 293,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.794Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 264,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.794Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 276,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.805Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 338,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.824Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 230,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.825Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.825Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.825Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 155,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.826Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 275,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.826Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 255,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.827Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 293,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.827Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 244,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.827Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 241,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.828Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 286,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.828Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 280,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.828Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 280,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.829Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 914,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.831Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 272,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.831Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 56,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.847Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 911,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:46.848Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:47.037Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 919,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:47.170Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 4557,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:47.519Z",
+      "direction": "outgoing",
+      "type": "text",
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws",
+      "message": "{\"method\":\"PING\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:47.686Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:47.689Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 4898,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:47.694Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3620,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:47.698Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 917,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:47.699Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:47.705Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 121,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:47.803Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 924,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.020Z",
+      "direction": "incoming",
+      "type": "text",
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws",
+      "message": "{\"id\":0,\"code\":0,\"msg\":\"PONG\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:48.036Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 919,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.256Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3414,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:48.272Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 4134,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:48.287Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3737,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:48.320Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 56,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.357Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 923,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.688Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 273,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.725Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 289,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.725Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 243,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.726Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 121,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.731Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 266,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.755Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 289,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.755Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 151,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.755Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 266,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.756Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 267,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.756Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.775Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 288,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.776Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 290,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.791Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.793Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 279,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.806Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 287,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.822Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 273,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.823Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 293,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.823Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 264,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.841Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 276,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.842Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 338,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.842Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 923,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.855Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 230,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.874Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.875Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.888Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 153,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.888Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 275,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.888Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 255,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.892Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 294,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.905Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 244,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.905Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 241,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.937Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 286,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.937Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 280,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.938Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 282,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:48.971Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 272,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:49.087Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 920,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:49.203Z",
+      "direction": "outgoing",
+      "type": "text",
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge",
+      "message": "{\"method\":\"ping\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:49.226Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3505,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:49.235Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3928,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:49.802Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3602,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:49.808Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 921,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:49.820Z",
+      "direction": "incoming",
+      "type": "text",
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge",
+      "message": "{\"channel\":\"pong\",\"data\":1796530548582,\"ts\":1796530548582}"
+    },
+    {
+      "at": "2026-12-06T04:15:49.820Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 121,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.037Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 56,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.071Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 925,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.072Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.153Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 58,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.334Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3359,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:50.342Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3523,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:50.351Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 4006,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:50.541Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 56,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.570Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 55,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.588Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 925,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.686Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 128,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.822Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 919,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:50.953Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 57,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.094Z",
+      "direction": "outgoing",
+      "type": "text",
+      "socketId": 3,
+      "url": "wss://wbs.mexc.com/ws",
+      "message": "{\"method\":\"PING\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:51.095Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 919,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.114Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 273,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.152Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 127,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.154Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 289,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.155Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 243,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.178Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 266,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.179Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 291,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.190Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 151,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.190Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 266,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.190Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 267,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.191Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 241,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.203Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 288,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.203Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 289,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.229Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3398,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:51.236Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 2653,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:51.240Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 58,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.373Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 279,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.373Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 287,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.373Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 273,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.373Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 293,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.373Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 264,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.374Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 277,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.388Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 338,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.388Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 231,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.389Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 242,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.389Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 246,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.389Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 153,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.390Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 275,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.390Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 255,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.390Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 294,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.406Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 3575,
+      "socketId": 2,
+      "url": "wss://wbs.mexc.com/ws"
+    },
+    {
+      "at": "2026-12-06T04:15:51.414Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 244,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.414Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 241,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.414Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 286,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.414Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 280,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.415Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 281,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.428Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 272,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.503Z",
+      "direction": "incoming",
+      "type": "text",
+      "socketId": 3,
+      "url": "wss://wbs.mexc.com/ws",
+      "message": "{\"id\":0,\"code\":0,\"msg\":\"PONG\"}"
+    },
+    {
+      "at": "2026-12-06T04:15:51.588Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 911,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.685Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 128,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.818Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 920,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:51.870Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 59,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:52.069Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 919,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    },
+    {
+      "at": "2026-12-06T04:15:52.105Z",
+      "direction": "incoming",
+      "type": "binary",
+      "binaryType": "ArrayBuffer",
+      "bytes": 131,
+      "socketId": 1,
+      "url": "wss://futures.mexc.com/edge"
+    }
+  ],
+  "errors": [],
+  "status": "completed",
+  "durationMs": 60017
+}
