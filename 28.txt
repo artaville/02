@@ -1,0 +1,5690 @@
+{
+  "report": "MEXC_NATIVE_FUTURES_CHART_AUDIT",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-06T03:48:18.346Z",
+  "startedAt": "2026-12-06T03:45:47.713Z",
+  "running": true,
+  "page": {
+    "url": "https://www.mexc.com/futures/ZEC_USDT?type=linear_swap#market-trades",
+    "title": "825.47 [ZECUSDT] Futures, USDT-Margined Perpetual Contract | MEXC",
+    "host": "www.mexc.com",
+    "chartHints": []
+  },
+  "instructions": {
+    "intendedChart": "MEXC Original chart, not the TradingView chart",
+    "test": "Select 1S, wait for history, then scroll/pan left to request older candles",
+    "privacy": "No cookies, authorization headers, tokens or local/session storage collected",
+    "binary": "Binary WebSocket payloads are not retained"
+  },
+  "counters": {
+    "fetch": 33,
+    "xhr": 0,
+    "ws": 0,
+    "wsMessages": 0,
+    "resource": 14
+  },
+  "markers": [
+    {
+      "at": "2026-12-06T03:45:47.716Z",
+      "label": "AUDIT STARTED",
+      "page": "https://www.mexc.com/futures/ZEC_USDT?type=linear_swap#market-trades",
+      "chartHints": []
+    },
+    {
+      "at": "2026-12-06T03:46:07.466Z",
+      "label": "USER_MARK: selected 1S or performed chart navigation",
+      "page": "https://www.mexc.com/futures/ZEC_USDT?type=linear_swap#market-trades",
+      "chartHints": []
+    },
+    {
+      "at": "2026-12-06T03:46:36.765Z",
+      "label": "USER_MARK: selected 1S or performed chart navigation",
+      "page": "https://www.mexc.com/futures/ZEC_USDT?type=linear_swap#market-trades",
+      "chartHints": []
+    },
+    {
+      "at": "2026-12-06T03:47:56.693Z",
+      "label": "USER_MARK: selected 1S or performed chart navigation",
+      "page": "https://www.mexc.com/futures/ZEC_USDT?type=linear_swap#market-trades",
+      "chartHints": []
+    }
+  ],
+  "requests": [
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528750087,
+      "status": 200,
+      "id": 1,
+      "capturedAt": "2026-12-06T03:45:50.087Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:45:50.542Z",
+      "durationMs": 455,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/tickers?openPriceMode=2",
+      "requestBody": null,
+      "startedMs": 1796528752074,
+      "status": 200,
+      "id": 2,
+      "capturedAt": "2026-12-06T03:45:52.074Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:45:52.731Z",
+      "durationMs": 657,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "data",
+          "code",
+          "msg",
+          "timestamp"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 1610,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 1610,
+            "firstRows": [
+              {
+                "id": "47419e34693b4399b17d9499724e7876",
+                "r8": "-0.0132",
+                "tzr": "-0.0153",
+                "c": "0.0000004312",
+                "h": "0.0000004868",
+                "l": "0.0000003925",
+                "a": "58959.2933336567",
+                "ua": "58959.2933336567",
+                "q": "131451111491",
+                "o": "0.000000437"
+              },
+              {
+                "id": "ccc9bb1e78154f64a37d3f1c69864e0e",
+                "r8": "0.0075",
+                "tzr": "0.0075",
+                "c": "0.08624",
+                "h": "0.09688",
+                "l": "0.08101",
+                "a": "7583.53374",
+                "ua": "7583.53374",
+                "q": "85228.17",
+                "o": "0.08559"
+              },
+              {
+                "id": "e263cec0c36f44e68cd1b51786820030",
+                "r8": "0.0782",
+                "tzr": "0.0776",
+                "c": "0.03996",
+                "h": "0.04043",
+                "l": "0.03577",
+                "a": "1131437.02813",
+                "ua": "1131437.02813",
+                "q": "29287158.21",
+                "o": "0.03706"
+              },
+              {
+                "id": "206e3798a41c4f4d90eb16a327feb1a0",
+                "r8": "0.0697",
+                "tzr": "0.0693",
+                "c": "2.345",
+                "h": "2.423",
+                "l": "2.126",
+                "a": "61244.634",
+                "ua": "61244.634",
+                "q": "26855.47",
+                "o": "2.192"
+              },
+              {
+                "id": "d15101ecf89d44a8bf605cc12e6c5d9d",
+                "r8": "0.0818",
+                "tzr": "0.0831",
+                "c": "0.1798",
+                "h": "0.1817",
+                "l": "0.1647",
+                "a": "53654.5811",
+                "ua": "53654.5811",
+                "q": "306872.46",
+                "o": "0.1662"
+              },
+              {
+                "id": "23b0c908a2414b319f261fb9a3b5a1cb",
+                "r8": "0",
+                "tzr": "0",
+                "c": "0.0005022",
+                "h": "0.0005301",
+                "l": "0.0005022",
+                "a": "13.5008778",
+                "ua": "13.5008778",
+                "q": "26125.47",
+                "o": "0.0005022"
+              },
+              {
+                "id": "1cf68274d9174970a5ead6b31aff89f3",
+                "r8": "0.0014",
+                "tzr": "0.0028",
+                "c": "4.236",
+                "h": "4.24",
+                "l": "4.196",
+                "a": "142860.957",
+                "ua": "142860.957",
+                "q": "33859.17",
+                "o": "4.23"
+              },
+              {
+                "id": "de9862a7887c401cb96aa436618a1489",
+                "r8": "-0.0113",
+                "tzr": "-0.0132",
+                "c": "0.004258",
+                "h": "0.004439",
+                "l": "0.004174",
+                "a": "2.467424",
+                "ua": "3450.88",
+                "q": "570.95",
+                "o": "0.004307"
+              }
+            ],
+            "lastRows": [
+              {
+                "id": "f85e04de9c804696840ae5426c6b89ac",
+                "r8": "0.0241",
+                "tzr": "0.0238",
+                "c": "0.006962",
+                "h": "0.007548",
+                "l": "0.006696",
+                "a": "55492.680333",
+                "ua": "55544.28852",
+                "q": "7874282.02",
+                "o": "0.006798"
+              },
+              {
+                "id": "f65cac59fe2749fba7960740063fb316",
+                "r8": "0.0711",
+                "tzr": "0.075",
+                "c": "0.0262",
+                "h": "0.02691",
+                "l": "0.02344",
+                "a": "54810.12184",
+                "ua": "54810.12184",
+                "q": "2145107.64",
+                "o": "0.02446"
+              },
+              {
+                "id": "fdf0266f43374dadbcb1fb8f14e9b47e",
+                "r8": "0.0347",
+                "tzr": "0.0342",
+                "c": "0.01904",
+                "h": "0.02131",
+                "l": "0.01807",
+                "a": "63107.22429",
+                "ua": "63107.22429",
+                "q": "3266498.11",
+                "o": "0.0184"
+              },
+              {
+                "id": "01645563f5334e679bea3dc153216c82",
+                "r8": "0.0011",
+                "tzr": "0.0011",
+                "c": "1320.88",
+                "h": "1323.49",
+                "l": "1317.78",
+                "a": "157090.58",
+                "ua": "157090.58",
+                "q": "118.991",
+                "o": "1319.37"
+              },
+              {
+                "id": "1af51f5eb55a41dabbdc11c12dd04f19",
+                "r8": "0.0487",
+                "tzr": "0.0441",
+                "c": "0.0473",
+                "h": "0.0478",
+                "l": "0.0417",
+                "a": "55067.8917",
+                "ua": "55119.65551",
+                "q": "1208964.23",
+                "o": "0.0451"
+              },
+              {
+                "id": "a8d2c5e41bef4e8f8761a994159c7035",
+                "r8": "-0.0011",
+                "tzr": "-0.0011",
+                "c": "0.045491",
+                "h": "0.045661",
+                "l": "0.04547",
+                "a": "665852.642554",
+                "ua": "665852.642554",
+                "q": "14618481.16",
+                "o": "0.045543"
+              },
+              {
+                "id": "375023252c154363bd08219b2def5b86",
+                "r8": "0.0493",
+                "tzr": "0.0495",
+                "c": "918.57",
+                "h": "972.5",
+                "l": "858.92",
+                "a": "237597.29",
+                "ua": "237597.29",
+                "q": "262.8273",
+                "o": "875.33"
+              },
+              {
+                "id": "0f8348045be74099907b45fc4048132f",
+                "r8": "0.151",
+                "tzr": "0.1438",
+                "c": "0.001463",
+                "h": "0.001473",
+                "l": "0.001232",
+                "a": "55525.853141",
+                "ua": "55503.64279",
+                "q": "40731057.72",
+                "o": "0.001271"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://futures.mexc.com/api/v1/contract/systemSetting",
+      "requestBody": null,
+      "startedMs": 1796528752150,
+      "status": 200,
+      "id": 3,
+      "capturedAt": "2026-12-06T03:45:52.150Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:45:53.302Z",
+      "durationMs": 1152,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/activity/contract/activities/relations",
+      "requestBody": null,
+      "startedMs": 1796528752151,
+      "status": 200,
+      "id": 4,
+      "capturedAt": "2026-12-06T03:45:52.151Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:45:53.011Z",
+      "durationMs": 860,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "message",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data.list",
+            "kind": "array-of-objects",
+            "rowCount": 7,
+            "firstRows": [
+              {
+                "relationId": 448840453,
+                "activityId": 456,
+                "category": "OTHER",
+                "categoryNew": "COPY_FIRST_POSITION_COMPENSATION_COUPON",
+                "type": "COPY_FIRST_POSITION_COMPENSATION",
+                "awardAmount": "100",
+                "currency": "FOLLOW_USDT",
+                "beginTime": 1789348401000,
+                "configExtra": "{\"expireDays\":15,\"homeAndAssetSeq\":0,\"compensationLimit\":\"100\",\"inviteeWay\":0,\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,AZ,JE,BD,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SG,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,KZ,TC,OTHER,TF,CU,CW,CX,CY,LB,TJ,LC,TK,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,MP,EH,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\",\"isShowInHomeAndAsset\":0,\"switchAward\":0,\"expireThreshold\":\"\",\"awardDays\":0,\"copyOpenPositionValue\":1000,\"currency\":\"USDT\",\"needKyc\":1,\"inviteeSwitch\":0,\"inviteeCountry\":\"\",\"addRatio\":0,\"launchWay\":0}",
+                "isNewHand": 0,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 1,
+                "createTime": 1783068629000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 14,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "ADVANCED",
+                "newRegister": 0,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0",
+                "minPositionValue": "0",
+                "maxPositionValue": "0"
+              },
+              {
+                "relationId": 448653104,
+                "activityId": 246,
+                "category": "OTHER",
+                "categoryNew": "COPY_FOLLOWER_TRADE",
+                "type": "FOLLOWER_TOTAL_TRADE",
+                "target": "60000",
+                "awardAmount": "4.47",
+                "minAwardAmount": "1",
+                "maxAwardAmount": "10",
+                "currency": "FOLLOW_USDT",
+                "beginTime": 1789295965000,
+                "schedule": "0",
+                "configExtra": "{\"isRandom\":true,\"start1\":1,\"end1\":5,\"start2\":6,\"end2\":10,\"rateValue1\":80,\"minAwardAmount\":1,\"maxAwardAmount\":10,\"launchWay\":0,\"launchCountry\":\"AD,AT,BE,BG,HR,CZ,DK,EE,FI,FR,DE,GR,HU,IS,IE,IT,LV,LI,LT,LU,MT,MC,ME,NL,NO,PL,PT,RO,SM,SK,SI,ES,SE,CH,VA,MK,RS,BA,AL,AU,CA,NZ\"}",
+                "isNewHand": 0,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 1,
+                "createTime": 1744872072000,
+                "relCreateTime": 1789295965000,
+                "relUpdateTime": 1789295965000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "ADVANCED",
+                "newRegister": 0,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0
+              },
+              {
+                "relationId": 448840449,
+                "activityId": 233,
+                "category": "OTHER",
+                "categoryNew": "COPY_TRADER_FIRST",
+                "type": "JOIN_COPY_TRADER",
+                "awardAmount": "3",
+                "currency": "USDT",
+                "beginTime": 1789295965000,
+                "schedule": "0",
+                "configExtra": "{\"isRandom\":false,\"launchWay\":0,\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,AZ,JE,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SG,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,KZ,TC,OTHER,TF,CU,CW,CX,CY,LB,TJ,LC,TK,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,MP,EH,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\"}",
+                "isNewHand": 0,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 1,
+                "createTime": 1744870787000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "ADVANCED",
+                "newRegister": 0,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0",
+                "minPositionValue": "0"
+              },
+              {
+                "relationId": 448653106,
+                "activityId": 167,
+                "category": "OTHER",
+                "categoryNew": "INVITE",
+                "type": "INVITE_TRADE",
+                "target": "10000",
+                "awardAmount": "5",
+                "currency": "USDT",
+                "beginTime": 1789295965000,
+                "schedule": "0",
+                "configExtra": "{\"addRatio\":0,\"awardDays\":0,\"currency\":\"USDT\",\"depositTarget\":100,\"expireDays\":15,\"homeAndAssetSeq\":0,\"inviteeCountry\":\"\",\"inviteeSwitch\":0,\"inviteeWay\":0,\"isShowInHomeAndAsset\":0,\"launchCountry\":\"AD,AT,BE,BG,CZ,DK,EE,FI,FR,DE,GR,HU,IS,IE,IT,LV,LI,LT,LU,MT,MC,ME,NL,NO,PL,PT,RO,SM,SK,SI,ES,SE,CH,VA,MK,RS,BA,AL,AU,HR,NZ\",\"launchWay\":0,\"needKyc\":1,\"switchAward\":0,\"vCoinIds\":\"ALL\",\"vCoinNames\":\"\"}",
+                "isNewHand": 1,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 1,
+                "createTime": 1740746367000,
+                "relCreateTime": 1789295965000,
+                "relUpdateTime": 1789295965000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 2,
+                "moduleType": "ADVANCED",
+                "newRegister": 1,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0"
+              },
+              {
+                "relationId": 448840450,
+                "activityId": 292,
+                "category": "OTHER",
+                "categoryNew": "KYC",
+                "type": "KYC",
+                "awardAmount": "100",
+                "currency": "USDT",
+                "beginTime": 1789348401000,
+                "schedule": "{\"isApproveEmail\":1,\"isApproveMobile\":1,\"isKycDone\":1}",
+                "configExtra": "{\"kycLevel\":3,\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,JE,BD,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SG,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,KZ,TC,OTHER,TF,CU,CW,CX,CY,LB,TJ,LC,TK,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,MP,EH,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\",\"checkEmail\":0,\"launchWay\":0,\"positionDropConfig\":{\"awardAmount\":2,\"contractId\":10,\"contractIds\":[10,1804,1356],\"currency\":\"USDT\",\"expireDays\":0,\"isReverse\":false,\"leverage\":50,\"positionExpireSwitch\":false,\"positionOpenTypeConfig\":\"ISOLATED\",\"positionTypeConfig\":\"RANDOM\",\"realPositionValue\":\"99.83\",\"realSymbol\":\"SNDKSTOCK_USDT\"},\"checkMobile\":0}",
+                "isNewHand": 1,
+                "status": "FINISHED",
+                "activityStatus": "ON",
+                "seq": 4,
+                "createTime": 1749091572000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1790530639000,
+                "finishTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": 1790530639000,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 0,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "NEW_HAND",
+                "newRegister": 1,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 1,
+                "contractId": 10,
+                "contractName": "BTC_USDT",
+                "positionValue": "100"
+              },
+              {
+                "relationId": 448840445,
+                "activityId": 108,
+                "category": "OTHER",
+                "categoryNew": "USER_REGISTER",
+                "type": "USER_REGISTER",
+                "awardAmount": "20",
+                "currency": "MXPOINT",
+                "beginTime": 1789348401000,
+                "configExtra": "{\"homeAndAssetSeq\":3,\"webBannerSeq\":3,\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,AZ,JE,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SG,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,TC,KZ,OTHER,TF,CU,CW,CX,CY,TJ,LB,TK,LC,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,EH,MP,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\",\"isShowInHomeAndAsset\":1,\"launchWay\":0,\"appBannerSeq\":3}",
+                "isNewHand": 1,
+                "status": "FINISHED",
+                "activityStatus": "ON",
+                "seq": 6,
+                "createTime": 1734670042000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1790505038000,
+                "finishTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": 1790505038000,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 2,
+                "moduleType": "NEW_HAND",
+                "newRegister": 1,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0",
+                "minPositionValue": "0"
+              },
+              {
+                "relationId": 448840452,
+                "activityId": 445,
+                "category": "SINGLE_USE",
+                "categoryNew": "SINGLE_USE",
+                "type": "PREDICTION_FUTURES",
+                "awardAmount": "5",
+                "currency": "USDT",
+                "beginTime": 1789348401000,
+                "configExtra": "{\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,AZ,JE,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,KZ,TC,OTHER,TF,CU,CW,CX,CY,LB,TJ,LC,TK,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,MP,EH,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\",\"launchWay\":0}",
+                "isNewHand": 0,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 20,
+                "createTime": 1766805454000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "NEW_HAND",
+                "newRegister": 0,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0",
+                "minPositionValue": "0",
+                "maxPositionValue": "0"
+              }
+            ],
+            "lastRows": [
+              {
+                "relationId": 448840453,
+                "activityId": 456,
+                "category": "OTHER",
+                "categoryNew": "COPY_FIRST_POSITION_COMPENSATION_COUPON",
+                "type": "COPY_FIRST_POSITION_COMPENSATION",
+                "awardAmount": "100",
+                "currency": "FOLLOW_USDT",
+                "beginTime": 1789348401000,
+                "configExtra": "{\"expireDays\":15,\"homeAndAssetSeq\":0,\"compensationLimit\":\"100\",\"inviteeWay\":0,\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,AZ,JE,BD,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SG,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,KZ,TC,OTHER,TF,CU,CW,CX,CY,LB,TJ,LC,TK,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,MP,EH,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\",\"isShowInHomeAndAsset\":0,\"switchAward\":0,\"expireThreshold\":\"\",\"awardDays\":0,\"copyOpenPositionValue\":1000,\"currency\":\"USDT\",\"needKyc\":1,\"inviteeSwitch\":0,\"inviteeCountry\":\"\",\"addRatio\":0,\"launchWay\":0}",
+                "isNewHand": 0,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 1,
+                "createTime": 1783068629000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 14,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "ADVANCED",
+                "newRegister": 0,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0",
+                "minPositionValue": "0",
+                "maxPositionValue": "0"
+              },
+              {
+                "relationId": 448653104,
+                "activityId": 246,
+                "category": "OTHER",
+                "categoryNew": "COPY_FOLLOWER_TRADE",
+                "type": "FOLLOWER_TOTAL_TRADE",
+                "target": "60000",
+                "awardAmount": "4.47",
+                "minAwardAmount": "1",
+                "maxAwardAmount": "10",
+                "currency": "FOLLOW_USDT",
+                "beginTime": 1789295965000,
+                "schedule": "0",
+                "configExtra": "{\"isRandom\":true,\"start1\":1,\"end1\":5,\"start2\":6,\"end2\":10,\"rateValue1\":80,\"minAwardAmount\":1,\"maxAwardAmount\":10,\"launchWay\":0,\"launchCountry\":\"AD,AT,BE,BG,HR,CZ,DK,EE,FI,FR,DE,GR,HU,IS,IE,IT,LV,LI,LT,LU,MT,MC,ME,NL,NO,PL,PT,RO,SM,SK,SI,ES,SE,CH,VA,MK,RS,BA,AL,AU,CA,NZ\"}",
+                "isNewHand": 0,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 1,
+                "createTime": 1744872072000,
+                "relCreateTime": 1789295965000,
+                "relUpdateTime": 1789295965000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "ADVANCED",
+                "newRegister": 0,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0
+              },
+              {
+                "relationId": 448840449,
+                "activityId": 233,
+                "category": "OTHER",
+                "categoryNew": "COPY_TRADER_FIRST",
+                "type": "JOIN_COPY_TRADER",
+                "awardAmount": "3",
+                "currency": "USDT",
+                "beginTime": 1789295965000,
+                "schedule": "0",
+                "configExtra": "{\"isRandom\":false,\"launchWay\":0,\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,AZ,JE,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SG,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,KZ,TC,OTHER,TF,CU,CW,CX,CY,LB,TJ,LC,TK,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,MP,EH,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\"}",
+                "isNewHand": 0,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 1,
+                "createTime": 1744870787000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "ADVANCED",
+                "newRegister": 0,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0",
+                "minPositionValue": "0"
+              },
+              {
+                "relationId": 448653106,
+                "activityId": 167,
+                "category": "OTHER",
+                "categoryNew": "INVITE",
+                "type": "INVITE_TRADE",
+                "target": "10000",
+                "awardAmount": "5",
+                "currency": "USDT",
+                "beginTime": 1789295965000,
+                "schedule": "0",
+                "configExtra": "{\"addRatio\":0,\"awardDays\":0,\"currency\":\"USDT\",\"depositTarget\":100,\"expireDays\":15,\"homeAndAssetSeq\":0,\"inviteeCountry\":\"\",\"inviteeSwitch\":0,\"inviteeWay\":0,\"isShowInHomeAndAsset\":0,\"launchCountry\":\"AD,AT,BE,BG,CZ,DK,EE,FI,FR,DE,GR,HU,IS,IE,IT,LV,LI,LT,LU,MT,MC,ME,NL,NO,PL,PT,RO,SM,SK,SI,ES,SE,CH,VA,MK,RS,BA,AL,AU,HR,NZ\",\"launchWay\":0,\"needKyc\":1,\"switchAward\":0,\"vCoinIds\":\"ALL\",\"vCoinNames\":\"\"}",
+                "isNewHand": 1,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 1,
+                "createTime": 1740746367000,
+                "relCreateTime": 1789295965000,
+                "relUpdateTime": 1789295965000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 2,
+                "moduleType": "ADVANCED",
+                "newRegister": 1,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0"
+              },
+              {
+                "relationId": 448840450,
+                "activityId": 292,
+                "category": "OTHER",
+                "categoryNew": "KYC",
+                "type": "KYC",
+                "awardAmount": "100",
+                "currency": "USDT",
+                "beginTime": 1789348401000,
+                "schedule": "{\"isApproveEmail\":1,\"isApproveMobile\":1,\"isKycDone\":1}",
+                "configExtra": "{\"kycLevel\":3,\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,JE,BD,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SG,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,KZ,TC,OTHER,TF,CU,CW,CX,CY,LB,TJ,LC,TK,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,MP,EH,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\",\"checkEmail\":0,\"launchWay\":0,\"positionDropConfig\":{\"awardAmount\":2,\"contractId\":10,\"contractIds\":[10,1804,1356],\"currency\":\"USDT\",\"expireDays\":0,\"isReverse\":false,\"leverage\":50,\"positionExpireSwitch\":false,\"positionOpenTypeConfig\":\"ISOLATED\",\"positionTypeConfig\":\"RANDOM\",\"realPositionValue\":\"99.83\",\"realSymbol\":\"SNDKSTOCK_USDT\"},\"checkMobile\":0}",
+                "isNewHand": 1,
+                "status": "FINISHED",
+                "activityStatus": "ON",
+                "seq": 4,
+                "createTime": 1749091572000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1790530639000,
+                "finishTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": 1790530639000,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 0,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "NEW_HAND",
+                "newRegister": 1,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 1,
+                "contractId": 10,
+                "contractName": "BTC_USDT",
+                "positionValue": "100"
+              },
+              {
+                "relationId": 448840445,
+                "activityId": 108,
+                "category": "OTHER",
+                "categoryNew": "USER_REGISTER",
+                "type": "USER_REGISTER",
+                "awardAmount": "20",
+                "currency": "MXPOINT",
+                "beginTime": 1789348401000,
+                "configExtra": "{\"homeAndAssetSeq\":3,\"webBannerSeq\":3,\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,AZ,JE,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SG,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,TC,KZ,OTHER,TF,CU,CW,CX,CY,TJ,LB,TK,LC,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,EH,MP,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\",\"isShowInHomeAndAsset\":1,\"launchWay\":0,\"appBannerSeq\":3}",
+                "isNewHand": 1,
+                "status": "FINISHED",
+                "activityStatus": "ON",
+                "seq": 6,
+                "createTime": 1734670042000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1790505038000,
+                "finishTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": 1790505038000,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 2,
+                "moduleType": "NEW_HAND",
+                "newRegister": 1,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0",
+                "minPositionValue": "0"
+              },
+              {
+                "relationId": 448840452,
+                "activityId": 445,
+                "category": "SINGLE_USE",
+                "categoryNew": "SINGLE_USE",
+                "type": "PREDICTION_FUTURES",
+                "awardAmount": "5",
+                "currency": "USDT",
+                "beginTime": 1789348401000,
+                "configExtra": "{\"launchCountry\":\"PS,HM,PW,HT,YE,QA,YT,IL,AE,IM,AF,AG,AI,IQ,IR,AM,AO,AQ,AS,RE,AW,AX,AZ,JE,JO,BH,BL,BM,BO,SA,BQ,SB,BS,BT,BV,SH,SJ,BY,KG,KI,CC,KM,KN,CG,SX,KP,SY,SZ,CK,CN,KW,KY,KZ,TC,OTHER,TF,CU,CW,CX,CY,LB,TJ,LC,TK,TL,TM,TO,TV,DJ,LY,MA,MD,UM,MF,MH,US,ML,MN,EG,MP,EH,MS,MV,VC,VE,VI,NC,NF,VU,NP,FJ,FK,FM,NU,FO,WF,WS,GD,GE,OM,GG,GI,GL,GP,GS,GU,XK,PF,PG,PM,PN\",\"launchWay\":0}",
+                "isNewHand": 0,
+                "status": "INIT",
+                "activityStatus": "ON",
+                "seq": 20,
+                "createTime": 1766805454000,
+                "relCreateTime": 1789348401000,
+                "relUpdateTime": 1789348401000,
+                "offPrompt": 0,
+                "receiveTime": null,
+                "overlapGroupId": 0,
+                "overlapGroupName": "",
+                "expireDays": 15,
+                "expireTime": 0,
+                "needKyc": 1,
+                "moduleType": "NEW_HAND",
+                "newRegister": 0,
+                "currencySecond": "",
+                "currencySecondAwardAmount": "0",
+                "currencyThird": "",
+                "currencyThirdAwardAmount": "0",
+                "awardType": 0,
+                "contractId": 0,
+                "contractName": "",
+                "positionValue": "0",
+                "minPositionValue": "0",
+                "maxPositionValue": "0"
+              }
+            ]
+          },
+          {
+            "path": "response.data.categoryConfigListV2",
+            "kind": "array-of-objects",
+            "rowCount": 38,
+            "firstRows": [
+              {
+                "categoryType": "DEPOSIT",
+                "moduleType": "NEW_HAND",
+                "sort": 1
+              },
+              {
+                "categoryType": "DEPOSIT_TRADE_LIMIT",
+                "moduleType": "NEW_HAND",
+                "sort": 2
+              },
+              {
+                "categoryType": "USER_REGISTER",
+                "moduleType": "NEW_HAND",
+                "sort": 3
+              },
+              {
+                "categoryType": "KYC",
+                "moduleType": "NEW_HAND",
+                "sort": 4
+              },
+              {
+                "categoryType": "APP_DOWNLOAD",
+                "moduleType": "NEW_HAND",
+                "sort": 5
+              },
+              {
+                "categoryType": "FUTURES_COPY_TRADE",
+                "moduleType": "NEW_HAND",
+                "sort": 6
+              },
+              {
+                "categoryType": "RECHARGE_TRADE",
+                "moduleType": "NEW_HAND",
+                "sort": 7
+              },
+              {
+                "categoryType": "HIGH_LEVERAGE",
+                "moduleType": "NEW_HAND",
+                "sort": 8
+              }
+            ],
+            "lastRows": [
+              {
+                "categoryType": "COPY_TRADER_TRADE",
+                "moduleType": "ADVANCED",
+                "sort": 12
+              },
+              {
+                "categoryType": "OTHER",
+                "moduleType": "ADVANCED",
+                "sort": 13
+              },
+              {
+                "categoryType": "USER_REGISTER",
+                "moduleType": "ADVANCED",
+                "sort": 14
+              },
+              {
+                "categoryType": "APP_DOWNLOAD",
+                "moduleType": "ADVANCED",
+                "sort": 15
+              },
+              {
+                "categoryType": "FIRST_POSITION_COMPENSATION_COUPON",
+                "moduleType": "ADVANCED",
+                "sort": 16
+              },
+              {
+                "categoryType": "DAILY_TASK",
+                "moduleType": "ADVANCED",
+                "sort": 17
+              },
+              {
+                "categoryType": "COPY_FIRST_POSITION_COMPENSATION_COUPON",
+                "moduleType": "ADVANCED",
+                "sort": 18
+              },
+              {
+                "categoryType": "STOCK_TRADE",
+                "moduleType": "ADVANCED",
+                "sort": 19
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528761385,
+      "status": 200,
+      "id": 5,
+      "capturedAt": "2026-12-06T03:46:01.385Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:01.890Z",
+      "durationMs": 505,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent?end=1796528762&interval=Second1&limit=1000",
+      "requestBody": null,
+      "startedMs": 1796528762703,
+      "status": 200,
+      "id": 6,
+      "capturedAt": "2026-12-06T03:46:02.703Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:03.513Z",
+      "durationMs": 810,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "candle-object-or-columnar-data",
+            "fields": [
+              "time",
+              "open",
+              "high",
+              "low",
+              "close",
+              "vol",
+              "amount"
+            ],
+            "data": {
+              "time": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  1796527762,
+                  1796527763,
+                  1796527764,
+                  1796527765,
+                  1796527766,
+                  1796527767,
+                  1796527768,
+                  1796527769
+                ],
+                "last": [
+                  1796528754,
+                  1796528755,
+                  1796528756,
+                  1796528757,
+                  1796528758,
+                  1796528759,
+                  1796528760,
+                  1796528761
+                ]
+              },
+              "open": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  827.19,
+                  827.62,
+                  827.5,
+                  827.5,
+                  827.38,
+                  827.38,
+                  828.21,
+                  828.2
+                ],
+                "last": [
+                  828.51,
+                  828.44,
+                  828.44,
+                  828.47,
+                  828.4,
+                  828.26,
+                  828,
+                  828
+                ]
+              },
+              "close": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  827.62,
+                  827.5,
+                  827.5,
+                  827.38,
+                  827.38,
+                  828.21,
+                  828.2,
+                  827.79
+                ],
+                "last": [
+                  828.44,
+                  828.44,
+                  828.47,
+                  828.4,
+                  828.26,
+                  828,
+                  828,
+                  827.88
+                ]
+              },
+              "high": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  827.62,
+                  827.62,
+                  827.5,
+                  827.5,
+                  827.38,
+                  828.39,
+                  828.37,
+                  828.2
+                ],
+                "last": [
+                  828.51,
+                  828.44,
+                  828.47,
+                  828.47,
+                  828.4,
+                  828.26,
+                  828,
+                  828
+                ]
+              },
+              "low": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  827.19,
+                  827.5,
+                  827.5,
+                  827.38,
+                  827.38,
+                  827.38,
+                  828.2,
+                  827.77
+                ],
+                "last": [
+                  828.44,
+                  828.44,
+                  828.44,
+                  828.4,
+                  828.26,
+                  828,
+                  828,
+                  827.88
+                ]
+              },
+              "vol": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  47,
+                  267,
+                  0,
+                  105,
+                  0,
+                  1735,
+                  615,
+                  670
+                ],
+                "last": [
+                  510,
+                  0,
+                  405,
+                  1683,
+                  49,
+                  2300,
+                  0,
+                  47
+                ]
+              },
+              "amount": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  388.9814,
+                  2209.425,
+                  0,
+                  868.749,
+                  0,
+                  14368.9377,
+                  5093.5452,
+                  5547.3769
+                ],
+                "last": [
+                  4225.1476,
+                  0,
+                  3355.3035,
+                  13941.972,
+                  405.8474,
+                  19046.0476,
+                  0,
+                  389.1036
+                ]
+              },
+              "realOpen": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  827.62,
+                  827.5,
+                  827.5,
+                  827.38,
+                  827.38,
+                  827.93,
+                  828.37,
+                  828.03
+                ],
+                "last": [
+                  828.51,
+                  828.44,
+                  828.47,
+                  828.4,
+                  828.26,
+                  828.09,
+                  828,
+                  827.88
+                ]
+              },
+              "realClose": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  827.62,
+                  827.5,
+                  827.5,
+                  827.38,
+                  827.38,
+                  828.21,
+                  828.2,
+                  827.79
+                ],
+                "last": [
+                  828.44,
+                  828.44,
+                  828.47,
+                  828.4,
+                  828.26,
+                  828,
+                  828,
+                  827.88
+                ]
+              },
+              "realHigh": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  827.62,
+                  827.5,
+                  827.5,
+                  827.38,
+                  827.38,
+                  828.39,
+                  828.37,
+                  828.03
+                ],
+                "last": [
+                  828.51,
+                  828.44,
+                  828.47,
+                  828.4,
+                  828.26,
+                  828.09,
+                  828,
+                  827.88
+                ]
+              },
+              "realLow": {
+                "type": "array",
+                "length": 1000,
+                "first": [
+                  827.62,
+                  827.5,
+                  827.5,
+                  827.38,
+                  827.38,
+                  827.93,
+                  828.2,
+                  827.77
+                ],
+                "last": [
+                  828.44,
+                  828.44,
+                  828.47,
+                  828.4,
+                  828.26,
+                  828,
+                  828,
+                  827.88
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528772679,
+      "status": 200,
+      "id": 7,
+      "capturedAt": "2026-12-06T03:46:12.679Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:13.224Z",
+      "durationMs": 545,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/operation/trend/contract/symbols/contract_favorite/trigger_thresholds",
+      "requestBody": null,
+      "startedMs": 1796528773809,
+      "status": 200,
+      "id": 8,
+      "capturedAt": "2026-12-06T03:46:13.809Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:14.398Z",
+      "durationMs": 589,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "data",
+          "code",
+          "msg",
+          "timestamp"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 3,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 3,
+            "firstRows": [
+              {
+                "configKey": "CONTRACT_TOP_GRADE_0",
+                "configValue": "1.5"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_1",
+                "configValue": "5.0"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_2",
+                "configValue": "8.0"
+              }
+            ],
+            "lastRows": [
+              {
+                "configKey": "CONTRACT_TOP_GRADE_0",
+                "configValue": "1.5"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_1",
+                "configValue": "5.0"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_2",
+                "configValue": "8.0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/tickers?openPriceMode=2",
+      "requestBody": null,
+      "startedMs": 1796528777905,
+      "status": 200,
+      "id": 9,
+      "capturedAt": "2026-12-06T03:46:17.905Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:18.567Z",
+      "durationMs": 662,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "data",
+          "code",
+          "msg",
+          "timestamp"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 1610,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 1610,
+            "firstRows": [
+              {
+                "id": "47419e34693b4399b17d9499724e7876",
+                "r8": "-0.0125",
+                "tzr": "-0.0146",
+                "c": "0.0000004315",
+                "h": "0.0000004868",
+                "l": "0.0000003925",
+                "a": "58977.4257610972",
+                "ua": "58977.4257610972",
+                "q": "131493117614",
+                "o": "0.000000437"
+              },
+              {
+                "id": "ccc9bb1e78154f64a37d3f1c69864e0e",
+                "r8": "0.0075",
+                "tzr": "0.0075",
+                "c": "0.08624",
+                "h": "0.09688",
+                "l": "0.08101",
+                "a": "7583.53374",
+                "ua": "7583.53374",
+                "q": "85228.17",
+                "o": "0.08559"
+              },
+              {
+                "id": "e263cec0c36f44e68cd1b51786820030",
+                "r8": "0.0787",
+                "tzr": "0.0782",
+                "c": "0.03998",
+                "h": "0.04043",
+                "l": "0.03577",
+                "a": "1131467.08548",
+                "ua": "1131467.08548",
+                "q": "29287910.02",
+                "o": "0.03706"
+              },
+              {
+                "id": "206e3798a41c4f4d90eb16a327feb1a0",
+                "r8": "0.0693",
+                "tzr": "0.0688",
+                "c": "2.344",
+                "h": "2.423",
+                "l": "2.126",
+                "a": "61259.776",
+                "ua": "61259.776",
+                "q": "26861.93",
+                "o": "2.192"
+              },
+              {
+                "id": "d15101ecf89d44a8bf605cc12e6c5d9d",
+                "r8": "0.0812",
+                "tzr": "0.0825",
+                "c": "0.1797",
+                "h": "0.1817",
+                "l": "0.1647",
+                "a": "53667.7764",
+                "ua": "53667.7764",
+                "q": "306945.89",
+                "o": "0.1662"
+              },
+              {
+                "id": "23b0c908a2414b319f261fb9a3b5a1cb",
+                "r8": "0",
+                "tzr": "0",
+                "c": "0.0005022",
+                "h": "0.0005301",
+                "l": "0.0005022",
+                "a": "13.5008778",
+                "ua": "13.5008778",
+                "q": "26125.47",
+                "o": "0.0005022"
+              },
+              {
+                "id": "1cf68274d9174970a5ead6b31aff89f3",
+                "r8": "0.0011",
+                "tzr": "0.0026",
+                "c": "4.235",
+                "h": "4.24",
+                "l": "4.196",
+                "a": "142870.315",
+                "ua": "142870.315",
+                "q": "33861.38",
+                "o": "4.23"
+              },
+              {
+                "id": "de9862a7887c401cb96aa436618a1489",
+                "r8": "-0.0127",
+                "tzr": "-0.0146",
+                "c": "0.004252",
+                "h": "0.004439",
+                "l": "0.004174",
+                "a": "2.469379",
+                "ua": "3457.1",
+                "q": "571.41",
+                "o": "0.004307"
+              }
+            ],
+            "lastRows": [
+              {
+                "id": "f85e04de9c804696840ae5426c6b89ac",
+                "r8": "0.0233",
+                "tzr": "0.023",
+                "c": "0.006957",
+                "h": "0.007548",
+                "l": "0.006696",
+                "a": "55498.386533",
+                "ua": "55550.55501",
+                "q": "7875102.23",
+                "o": "0.006798"
+              },
+              {
+                "id": "f65cac59fe2749fba7960740063fb316",
+                "r8": "0.0711",
+                "tzr": "0.075",
+                "c": "0.0262",
+                "h": "0.02691",
+                "l": "0.02344",
+                "a": "54810.12184",
+                "ua": "54810.12184",
+                "q": "2145107.64",
+                "o": "0.02446"
+              },
+              {
+                "id": "fdf0266f43374dadbcb1fb8f14e9b47e",
+                "r8": "0.0358",
+                "tzr": "0.0353",
+                "c": "0.01906",
+                "h": "0.02131",
+                "l": "0.01807",
+                "a": "63097.99424",
+                "ua": "63097.99424",
+                "q": "3266091.58",
+                "o": "0.0184"
+              },
+              {
+                "id": "01645563f5334e679bea3dc153216c82",
+                "r8": "0.0013",
+                "tzr": "0.0014",
+                "c": "1321.17",
+                "h": "1323.49",
+                "l": "1317.78",
+                "a": "157140.77",
+                "ua": "157140.77",
+                "q": "119.029",
+                "o": "1319.37"
+              },
+              {
+                "id": "1af51f5eb55a41dabbdc11c12dd04f19",
+                "r8": "0.0532",
+                "tzr": "0.0485",
+                "c": "0.0475",
+                "h": "0.0478",
+                "l": "0.0417",
+                "a": "55073.6491",
+                "ua": "55124.86759",
+                "q": "1209085.44",
+                "o": "0.0451"
+              },
+              {
+                "id": "a8d2c5e41bef4e8f8761a994159c7035",
+                "r8": "-0.0011",
+                "tzr": "-0.0012",
+                "c": "0.04549",
+                "h": "0.045661",
+                "l": "0.04547",
+                "a": "666108.484682",
+                "ua": "666108.484682",
+                "q": "14624105.3",
+                "o": "0.045543"
+              },
+              {
+                "id": "375023252c154363bd08219b2def5b86",
+                "r8": "0.0492",
+                "tzr": "0.0493",
+                "c": "918.44",
+                "h": "972.5",
+                "l": "858.92",
+                "a": "237616.94",
+                "ua": "237616.94",
+                "q": "262.8487",
+                "o": "875.33"
+              },
+              {
+                "id": "0f8348045be74099907b45fc4048132f",
+                "r8": "0.1471",
+                "tzr": "0.1399",
+                "c": "0.001458",
+                "h": "0.001473",
+                "l": "0.001232",
+                "a": "55532.645058",
+                "ua": "55510.98732",
+                "q": "40734965.65",
+                "o": "0.001271"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528784263,
+      "status": 200,
+      "id": 10,
+      "capturedAt": "2026-12-06T03:46:24.263Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:24.845Z",
+      "durationMs": 582,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent?end=1796527761&interval=Second1&limit=999",
+      "requestBody": null,
+      "startedMs": 1796528784468,
+      "status": 200,
+      "id": 11,
+      "capturedAt": "2026-12-06T03:46:24.468Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:25.300Z",
+      "durationMs": 832,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "candle-object-or-columnar-data",
+            "fields": [
+              "time",
+              "open",
+              "high",
+              "low",
+              "close",
+              "vol",
+              "amount"
+            ],
+            "data": {
+              "time": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  1796526763,
+                  1796526764,
+                  1796526765,
+                  1796526766,
+                  1796526767,
+                  1796526768,
+                  1796526769,
+                  1796526770
+                ],
+                "last": [
+                  1796527754,
+                  1796527755,
+                  1796527756,
+                  1796527757,
+                  1796527758,
+                  1796527759,
+                  1796527760,
+                  1796527761
+                ]
+              },
+              "open": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.83,
+                  819.83,
+                  819.83,
+                  819.45,
+                  819.23,
+                  817.6,
+                  817.6,
+                  817.75
+                ],
+                "last": [
+                  827.67,
+                  827.58,
+                  827.75,
+                  827.75,
+                  827.75,
+                  827.44,
+                  827.47,
+                  827.47
+                ]
+              },
+              "close": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.83,
+                  819.83,
+                  819.45,
+                  819.23,
+                  817.6,
+                  817.6,
+                  817.75,
+                  817.78
+                ],
+                "last": [
+                  827.58,
+                  827.75,
+                  827.75,
+                  827.75,
+                  827.44,
+                  827.47,
+                  827.47,
+                  827.19
+                ]
+              },
+              "high": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.83,
+                  819.83,
+                  819.83,
+                  819.45,
+                  819.23,
+                  817.6,
+                  817.75,
+                  817.78
+                ],
+                "last": [
+                  827.67,
+                  827.75,
+                  827.75,
+                  827.75,
+                  827.75,
+                  827.47,
+                  827.47,
+                  827.47
+                ]
+              },
+              "low": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.83,
+                  819.83,
+                  819.45,
+                  819.22,
+                  817.6,
+                  817.6,
+                  817.58,
+                  817.7
+                ],
+                "last": [
+                  827.58,
+                  827.58,
+                  827.75,
+                  827.75,
+                  827.44,
+                  827.44,
+                  827.47,
+                  827.19
+                ]
+              },
+              "vol": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  0,
+                  47,
+                  7117,
+                  436,
+                  0,
+                  181,
+                  5893
+                ],
+                "last": [
+                  903,
+                  5378,
+                  0,
+                  0,
+                  18,
+                  338,
+                  0,
+                  348
+                ]
+              },
+              "amount": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  0,
+                  385.1415,
+                  58309.5185,
+                  3568.9194,
+                  0,
+                  1479.8494,
+                  48191.7205
+                ],
+                "last": [
+                  7473.3255,
+                  44512.2694,
+                  0,
+                  0,
+                  148.9392,
+                  2796.7838,
+                  0,
+                  2878.8018
+                ]
+              },
+              "realOpen": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.83,
+                  819.83,
+                  819.45,
+                  819.37,
+                  819.02,
+                  817.6,
+                  817.62,
+                  817.77
+                ],
+                "last": [
+                  827.67,
+                  827.62,
+                  827.75,
+                  827.75,
+                  827.44,
+                  827.44,
+                  827.47,
+                  827.25
+                ]
+              },
+              "realClose": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.83,
+                  819.83,
+                  819.45,
+                  819.23,
+                  817.6,
+                  817.6,
+                  817.75,
+                  817.78
+                ],
+                "last": [
+                  827.58,
+                  827.75,
+                  827.75,
+                  827.75,
+                  827.44,
+                  827.47,
+                  827.47,
+                  827.19
+                ]
+              },
+              "realHigh": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.83,
+                  819.83,
+                  819.45,
+                  819.37,
+                  819.02,
+                  817.6,
+                  817.75,
+                  817.78
+                ],
+                "last": [
+                  827.67,
+                  827.75,
+                  827.75,
+                  827.75,
+                  827.44,
+                  827.47,
+                  827.47,
+                  827.25
+                ]
+              },
+              "realLow": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.83,
+                  819.83,
+                  819.45,
+                  819.22,
+                  817.6,
+                  817.6,
+                  817.58,
+                  817.7
+                ],
+                "last": [
+                  827.58,
+                  827.62,
+                  827.75,
+                  827.75,
+                  827.44,
+                  827.44,
+                  827.47,
+                  827.19
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/detailV3?client=web&params=izfr%2Cliqfr%2Cfn%2Cfrt%2Ctfrest%2Ctfreet%2Ctls%2Ccml&scene=1",
+      "requestBody": null,
+      "startedMs": 1796528794792,
+      "status": 200,
+      "id": 12,
+      "capturedAt": "2026-12-06T03:46:34.792Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:35.711Z",
+      "durationMs": 919,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 2599,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 2599,
+            "firstRows": [
+              {
+                "symbol": "BTC_USDT",
+                "maxL": 500,
+                "tfr": 0.0001,
+                "mfr": 0,
+                "id": 10,
+                "izfr": false,
+                "cml": 500,
+                "liqfr": 0.0004,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "BTC_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  20,
+                  8
+                ],
+                "tmll": false,
+                "rml": 500
+              },
+              {
+                "symbol": "ETH_USDT",
+                "maxL": 500,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 11,
+                "izfr": false,
+                "cml": 500,
+                "liqfr": 0.0001,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "ETH_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  8
+                ],
+                "tmll": false,
+                "rml": 500
+              },
+              {
+                "symbol": "XAU_USDT",
+                "maxL": 500,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 1935,
+                "izfr": false,
+                "cml": 1000,
+                "liqfr": 0.0001,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "GOLD(XAU)_USDT永续Gold",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  8
+                ],
+                "tml": 1000,
+                "tmlr": "EXTRA_SCHEDULE",
+                "tmll": false,
+                "rml": 500,
+                "elst": 1796390400000,
+                "elet": 1796391300000,
+                "elav": 100,
+                "elrv": 1000,
+                "eltb": "AFTER_END"
+              },
+              {
+                "symbol": "STRK_USDT",
+                "maxL": 100,
+                "tfr": 0,
+                "mfr": 0,
+                "id": 541,
+                "izfr": true,
+                "cml": 100,
+                "liqfr": 0,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "STRK_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 100
+              },
+              {
+                "symbol": "SOL_USDT",
+                "maxL": 300,
+                "tfr": 0,
+                "mfr": 0,
+                "id": 51,
+                "izfr": true,
+                "cml": 300,
+                "liqfr": 0.0001,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "SOL_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  7,
+                  8
+                ],
+                "tmll": false,
+                "rml": 300
+              },
+              {
+                "symbol": "ALGO_USDT",
+                "maxL": 200,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 30,
+                "izfr": false,
+                "cml": 200,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "ALGO_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 200
+              },
+              {
+                "symbol": "KIOXIA_USDT",
+                "maxL": 20,
+                "tfr": 0.0004,
+                "mfr": 0.0001,
+                "id": 1974,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "KIOXIA_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  2,
+                  7,
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              },
+              {
+                "symbol": "PEPE_USDT",
+                "maxL": 300,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 384,
+                "izfr": false,
+                "cml": 300,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "PEPE_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  7,
+                  8
+                ],
+                "tmll": false,
+                "rml": 300
+              }
+            ],
+            "lastRows": [
+              {
+                "symbol": "COFSTOCK_USDT",
+                "maxL": 20,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 2045,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "COFSTOCK_USDT永续Capital One Financial Corporation",
+                "frt": "BASE",
+                "tls": [
+                  2,
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              },
+              {
+                "symbol": "DDOGSTOCK_USDT",
+                "maxL": 20,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 2046,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "DDOG_USDT永续Datadog, Inc.",
+                "frt": "BASE",
+                "tls": [
+                  2,
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              },
+              {
+                "symbol": "VICRSTOCK_USDT",
+                "maxL": 20,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 2402,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "VICR_USDT永续Vicor",
+                "frt": "BASE",
+                "tls": [
+                  2,
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              },
+              {
+                "symbol": "ORDI_USDC",
+                "maxL": 125,
+                "tfr": 0,
+                "mfr": 0,
+                "id": 1127,
+                "izfr": true,
+                "cml": 125,
+                "liqfr": 0,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "ORDI_USDC永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 125
+              },
+              {
+                "symbol": "BCH_USDC",
+                "maxL": 125,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 1129,
+                "izfr": false,
+                "cml": 125,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "BCH_USDC永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 125
+              },
+              {
+                "symbol": "TRX_USD1",
+                "maxL": 50,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 1883,
+                "izfr": false,
+                "cml": 50,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "TRX_USD1永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 50
+              },
+              {
+                "symbol": "DBR_USDT",
+                "maxL": 100,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 728,
+                "izfr": false,
+                "cml": 100,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "DBR_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 100
+              },
+              {
+                "symbol": "BTX_USDT",
+                "maxL": 20,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 1663,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "BTX_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528795840,
+      "status": 200,
+      "id": 13,
+      "capturedAt": "2026-12-06T03:46:35.840Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:36.361Z",
+      "durationMs": 521,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent?end=1796526762&interval=Second1&limit=999",
+      "requestBody": null,
+      "startedMs": 1796528804148,
+      "status": 200,
+      "id": 14,
+      "capturedAt": "2026-12-06T03:46:44.148Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:44.733Z",
+      "durationMs": 585,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "candle-object-or-columnar-data",
+            "fields": [
+              "time",
+              "open",
+              "high",
+              "low",
+              "close",
+              "vol",
+              "amount"
+            ],
+            "data": {
+              "time": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  1796525764,
+                  1796525765,
+                  1796525766,
+                  1796525767,
+                  1796525768,
+                  1796525769,
+                  1796525770,
+                  1796525771
+                ],
+                "last": [
+                  1796526755,
+                  1796526756,
+                  1796526757,
+                  1796526758,
+                  1796526759,
+                  1796526760,
+                  1796526761,
+                  1796526762
+                ]
+              },
+              "open": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  812.6,
+                  812.6,
+                  812.6,
+                  812.63,
+                  812.63,
+                  812.63,
+                  812.31,
+                  812.31
+                ],
+                "last": [
+                  820.64,
+                  820.64,
+                  820.77,
+                  820.89,
+                  820.89,
+                  820.79,
+                  820.65,
+                  820.65
+                ]
+              },
+              "close": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  812.6,
+                  812.6,
+                  812.63,
+                  812.63,
+                  812.63,
+                  812.31,
+                  812.31,
+                  812.55
+                ],
+                "last": [
+                  820.64,
+                  820.77,
+                  820.89,
+                  820.89,
+                  820.79,
+                  820.65,
+                  820.65,
+                  819.83
+                ]
+              },
+              "high": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  812.6,
+                  812.6,
+                  812.63,
+                  812.63,
+                  812.63,
+                  812.63,
+                  812.31,
+                  812.55
+                ],
+                "last": [
+                  820.64,
+                  820.77,
+                  820.89,
+                  820.89,
+                  820.89,
+                  820.79,
+                  820.65,
+                  820.65
+                ]
+              },
+              "low": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  812.6,
+                  812.6,
+                  812.6,
+                  812.63,
+                  812.63,
+                  812.31,
+                  812.31,
+                  812.31
+                ],
+                "last": [
+                  820.64,
+                  820.64,
+                  820.77,
+                  820.89,
+                  820.79,
+                  820.65,
+                  820.65,
+                  819.81
+                ]
+              },
+              "vol": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  0,
+                  50,
+                  0,
+                  0,
+                  1034,
+                  0,
+                  214
+                ],
+                "last": [
+                  0,
+                  1289,
+                  50,
+                  0,
+                  322,
+                  2,
+                  0,
+                  1953
+                ]
+              },
+              "amount": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  0,
+                  406.315,
+                  0,
+                  0,
+                  8399.2854,
+                  0,
+                  1738.857
+                ],
+                "last": [
+                  0,
+                  10579.7253,
+                  410.445,
+                  0,
+                  2642.9828,
+                  16.413,
+                  0,
+                  16011.684
+                ]
+              },
+              "realOpen": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  812.6,
+                  812.6,
+                  812.63,
+                  812.63,
+                  812.63,
+                  812.31,
+                  812.31,
+                  812.55
+                ],
+                "last": [
+                  820.64,
+                  820.77,
+                  820.89,
+                  820.89,
+                  820.85,
+                  820.65,
+                  820.65,
+                  820.43
+                ]
+              },
+              "realClose": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  812.6,
+                  812.6,
+                  812.63,
+                  812.63,
+                  812.63,
+                  812.31,
+                  812.31,
+                  812.55
+                ],
+                "last": [
+                  820.64,
+                  820.77,
+                  820.89,
+                  820.89,
+                  820.79,
+                  820.65,
+                  820.65,
+                  819.83
+                ]
+              },
+              "realHigh": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  812.6,
+                  812.6,
+                  812.63,
+                  812.63,
+                  812.63,
+                  812.31,
+                  812.31,
+                  812.55
+                ],
+                "last": [
+                  820.64,
+                  820.77,
+                  820.89,
+                  820.89,
+                  820.85,
+                  820.65,
+                  820.65,
+                  820.43
+                ]
+              },
+              "realLow": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  812.6,
+                  812.6,
+                  812.63,
+                  812.63,
+                  812.63,
+                  812.31,
+                  812.31,
+                  812.55
+                ],
+                "last": [
+                  820.64,
+                  820.77,
+                  820.89,
+                  820.89,
+                  820.79,
+                  820.65,
+                  820.65,
+                  819.81
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528807364,
+      "status": 200,
+      "id": 15,
+      "capturedAt": "2026-12-06T03:46:47.364Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:47.951Z",
+      "durationMs": 587,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/tickers?openPriceMode=2",
+      "requestBody": null,
+      "startedMs": 1796528808599,
+      "status": 200,
+      "id": 16,
+      "capturedAt": "2026-12-06T03:46:48.599Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:49.206Z",
+      "durationMs": 607,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "data",
+          "code",
+          "msg",
+          "timestamp"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 1610,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 1610,
+            "firstRows": [
+              {
+                "id": "47419e34693b4399b17d9499724e7876",
+                "r8": "-0.0151",
+                "tzr": "-0.0171",
+                "c": "0.0000004304",
+                "h": "0.0000004868",
+                "l": "0.0000003925",
+                "a": "58975.0969097269",
+                "ua": "58975.0969097269",
+                "q": "131490144356",
+                "o": "0.000000437"
+              },
+              {
+                "id": "ccc9bb1e78154f64a37d3f1c69864e0e",
+                "r8": "0.0075",
+                "tzr": "0.0075",
+                "c": "0.08624",
+                "h": "0.09688",
+                "l": "0.08101",
+                "a": "7583.53374",
+                "ua": "7583.53374",
+                "q": "85228.17",
+                "o": "0.08559"
+              },
+              {
+                "id": "e263cec0c36f44e68cd1b51786820030",
+                "r8": "0.0774",
+                "tzr": "0.0768",
+                "c": "0.03993",
+                "h": "0.04043",
+                "l": "0.03577",
+                "a": "1133358.03759",
+                "ua": "1133358.03759",
+                "q": "29334905.59",
+                "o": "0.03706"
+              },
+              {
+                "id": "206e3798a41c4f4d90eb16a327feb1a0",
+                "r8": "0.0707",
+                "tzr": "0.0702",
+                "c": "2.347",
+                "h": "2.423",
+                "l": "2.126",
+                "a": "61236.771",
+                "ua": "61236.771",
+                "q": "26852.67",
+                "o": "2.192"
+              },
+              {
+                "id": "d15101ecf89d44a8bf605cc12e6c5d9d",
+                "r8": "0.08",
+                "tzr": "0.0813",
+                "c": "0.1795",
+                "h": "0.1817",
+                "l": "0.1647",
+                "a": "53713.3911",
+                "ua": "53713.3911",
+                "q": "307199.85",
+                "o": "0.1662"
+              },
+              {
+                "id": "23b0c908a2414b319f261fb9a3b5a1cb",
+                "r8": "0",
+                "tzr": "0",
+                "c": "0.0005022",
+                "h": "0.0005301",
+                "l": "0.0005022",
+                "a": "13.5008778",
+                "ua": "13.5008778",
+                "q": "26125.47",
+                "o": "0.0005022"
+              },
+              {
+                "id": "1cf68274d9174970a5ead6b31aff89f3",
+                "r8": "-0.0054",
+                "tzr": "-0.004",
+                "c": "4.207",
+                "h": "4.24",
+                "l": "4.196",
+                "a": "142819.082",
+                "ua": "142819.082",
+                "q": "33849.25",
+                "o": "4.23"
+              },
+              {
+                "id": "de9862a7887c401cb96aa436618a1489",
+                "r8": "-0.0139",
+                "tzr": "-0.0157",
+                "c": "0.004247",
+                "h": "0.004439",
+                "l": "0.004174",
+                "a": "2.464494",
+                "ua": "3450.29",
+                "q": "570.29",
+                "o": "0.004307"
+              }
+            ],
+            "lastRows": [
+              {
+                "id": "f85e04de9c804696840ae5426c6b89ac",
+                "r8": "0.0219",
+                "tzr": "0.0216",
+                "c": "0.006947",
+                "h": "0.007548",
+                "l": "0.006696",
+                "a": "55444.921975",
+                "ua": "55496.48575",
+                "q": "7867513.44",
+                "o": "0.006798"
+              },
+              {
+                "id": "f65cac59fe2749fba7960740063fb316",
+                "r8": "0.0731",
+                "tzr": "0.0771",
+                "c": "0.02625",
+                "h": "0.02691",
+                "l": "0.02344",
+                "a": "54796.1323",
+                "ua": "54796.1323",
+                "q": "2144494.06",
+                "o": "0.02446"
+              },
+              {
+                "id": "fdf0266f43374dadbcb1fb8f14e9b47e",
+                "r8": "0.0347",
+                "tzr": "0.0342",
+                "c": "0.01904",
+                "h": "0.02131",
+                "l": "0.01807",
+                "a": "63105.78674",
+                "ua": "63105.78674",
+                "q": "3266500.85",
+                "o": "0.0184"
+              },
+              {
+                "id": "01645563f5334e679bea3dc153216c82",
+                "r8": "0.0015",
+                "tzr": "0.0015",
+                "c": "1321.36",
+                "h": "1323.49",
+                "l": "1317.78",
+                "a": "157103.8",
+                "ua": "157103.8",
+                "q": "119.001",
+                "o": "1319.37"
+              },
+              {
+                "id": "1af51f5eb55a41dabbdc11c12dd04f19",
+                "r8": "0.0487",
+                "tzr": "0.0441",
+                "c": "0.0473",
+                "h": "0.0478",
+                "l": "0.0417",
+                "a": "55065.7245",
+                "ua": "55116.93562",
+                "q": "1208885.12",
+                "o": "0.0451"
+              },
+              {
+                "id": "a8d2c5e41bef4e8f8761a994159c7035",
+                "r8": "-0.0012",
+                "tzr": "-0.0012",
+                "c": "0.045488",
+                "h": "0.045661",
+                "l": "0.04547",
+                "a": "665899.38287",
+                "ua": "665899.38287",
+                "q": "14619546.56",
+                "o": "0.045543"
+              },
+              {
+                "id": "375023252c154363bd08219b2def5b86",
+                "r8": "0.0486",
+                "tzr": "0.0487",
+                "c": "917.89",
+                "h": "972.5",
+                "l": "858.92",
+                "a": "237687.56",
+                "ua": "237687.56",
+                "q": "262.9256",
+                "o": "875.33"
+              },
+              {
+                "id": "0f8348045be74099907b45fc4048132f",
+                "r8": "0.151",
+                "tzr": "0.1438",
+                "c": "0.001463",
+                "h": "0.001473",
+                "l": "0.001232",
+                "a": "55559.295417",
+                "ua": "55537.62729",
+                "q": "40753181.89",
+                "o": "0.001271"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528818944,
+      "status": 200,
+      "id": 17,
+      "capturedAt": "2026-12-06T03:46:58.944Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:46:59.496Z",
+      "durationMs": 552,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent?end=1796525763&interval=Second1&limit=999",
+      "requestBody": null,
+      "startedMs": 1796528821192,
+      "status": 200,
+      "id": 18,
+      "capturedAt": "2026-12-06T03:47:01.192Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:01.800Z",
+      "durationMs": 608,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "candle-object-or-columnar-data",
+            "fields": [
+              "time",
+              "open",
+              "high",
+              "low",
+              "close",
+              "vol",
+              "amount"
+            ],
+            "data": {
+              "time": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  1796524765,
+                  1796524766,
+                  1796524767,
+                  1796524768,
+                  1796524769,
+                  1796524770,
+                  1796524771,
+                  1796524772
+                ],
+                "last": [
+                  1796525756,
+                  1796525757,
+                  1796525758,
+                  1796525759,
+                  1796525760,
+                  1796525761,
+                  1796525762,
+                  1796525763
+                ]
+              },
+              "open": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  820.31,
+                  820.31,
+                  819.45
+                ],
+                "last": [
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.75,
+                  812.91,
+                  812.97,
+                  812.6
+                ]
+              },
+              "close": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  820.31,
+                  820.31,
+                  819.45,
+                  819.45
+                ],
+                "last": [
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.75,
+                  812.91,
+                  812.97,
+                  812.6,
+                  812.6
+                ]
+              },
+              "high": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  820.31,
+                  820.31,
+                  820.31,
+                  819.45
+                ],
+                "last": [
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.75,
+                  812.91,
+                  812.97,
+                  812.97,
+                  812.6
+                ]
+              },
+              "low": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  820.31,
+                  819.45,
+                  819.45
+                ],
+                "last": [
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.75,
+                  812.91,
+                  812.6,
+                  812.6
+                ]
+              },
+              "vol": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  47,
+                  0,
+                  200,
+                  0
+                ],
+                "last": [
+                  0,
+                  0,
+                  0,
+                  369,
+                  632,
+                  2272,
+                  30,
+                  0
+                ]
+              },
+              "amount": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  385.5457,
+                  0,
+                  1639.3141,
+                  0
+                ],
+                "last": [
+                  0,
+                  0,
+                  0,
+                  2999.0475,
+                  5137.5912,
+                  18470.457,
+                  243.78,
+                  0
+                ]
+              },
+              "realOpen": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  820.31,
+                  820.31,
+                  819.88,
+                  819.45
+                ],
+                "last": [
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.75,
+                  812.91,
+                  812.97,
+                  812.6,
+                  812.6
+                ]
+              },
+              "realClose": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  820.31,
+                  820.31,
+                  819.45,
+                  819.45
+                ],
+                "last": [
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.75,
+                  812.91,
+                  812.97,
+                  812.6,
+                  812.6
+                ]
+              },
+              "realHigh": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  820.31,
+                  820.31,
+                  819.88,
+                  819.45
+                ],
+                "last": [
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.75,
+                  812.91,
+                  812.97,
+                  812.6,
+                  812.6
+                ]
+              },
+              "realLow": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  820.31,
+                  820.31,
+                  819.45,
+                  819.45
+                ],
+                "last": [
+                  812.71,
+                  812.71,
+                  812.71,
+                  812.75,
+                  812.91,
+                  812.96,
+                  812.6,
+                  812.6
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528830286,
+      "status": 200,
+      "id": 19,
+      "capturedAt": "2026-12-06T03:47:10.286Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:10.854Z",
+      "durationMs": 568,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/operation/trend/contract/symbols/contract_favorite/trigger_thresholds",
+      "requestBody": null,
+      "startedMs": 1796528834441,
+      "status": 200,
+      "id": 20,
+      "capturedAt": "2026-12-06T03:47:14.441Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:14.965Z",
+      "durationMs": 524,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "data",
+          "code",
+          "msg",
+          "timestamp"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 3,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 3,
+            "firstRows": [
+              {
+                "configKey": "CONTRACT_TOP_GRADE_0",
+                "configValue": "1.5"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_1",
+                "configValue": "5.0"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_2",
+                "configValue": "8.0"
+              }
+            ],
+            "lastRows": [
+              {
+                "configKey": "CONTRACT_TOP_GRADE_0",
+                "configValue": "1.5"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_1",
+                "configValue": "5.0"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_2",
+                "configValue": "8.0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent?end=1796524764&interval=Second1&limit=999",
+      "requestBody": null,
+      "startedMs": 1796528835285,
+      "status": 200,
+      "id": 21,
+      "capturedAt": "2026-12-06T03:47:15.285Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:15.920Z",
+      "durationMs": 635,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "candle-object-or-columnar-data",
+            "fields": [
+              "time",
+              "open",
+              "high",
+              "low",
+              "close",
+              "vol",
+              "amount"
+            ],
+            "data": {
+              "time": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  1796523766,
+                  1796523767,
+                  1796523768,
+                  1796523769,
+                  1796523770,
+                  1796523771,
+                  1796523772,
+                  1796523773
+                ],
+                "last": [
+                  1796524757,
+                  1796524758,
+                  1796524759,
+                  1796524760,
+                  1796524761,
+                  1796524762,
+                  1796524763,
+                  1796524764
+                ]
+              },
+              "open": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  815.14,
+                  815.14,
+                  815.27,
+                  815.25,
+                  815.25,
+                  815.48,
+                  815.78,
+                  816.13
+                ],
+                "last": [
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93
+                ]
+              },
+              "close": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  815.14,
+                  815.27,
+                  815.25,
+                  815.25,
+                  815.48,
+                  815.78,
+                  816.13,
+                  815.99
+                ],
+                "last": [
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93
+                ]
+              },
+              "high": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  815.14,
+                  815.27,
+                  815.36,
+                  815.25,
+                  815.48,
+                  815.78,
+                  816.13,
+                  816.13
+                ],
+                "last": [
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93
+                ]
+              },
+              "low": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  815.14,
+                  815.14,
+                  815.25,
+                  815.25,
+                  815.25,
+                  815.48,
+                  815.78,
+                  815.99
+                ],
+                "last": [
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93
+                ]
+              },
+              "vol": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  262,
+                  211,
+                  0,
+                  245,
+                  268,
+                  2381,
+                  261
+                ],
+                "last": [
+                  0,
+                  0,
+                  0,
+                  525,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "amount": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  2136.0074,
+                  1720.1808,
+                  0,
+                  1997.8776,
+                  2186.1964,
+                  19428.2933,
+                  2129.7367
+                ],
+                "last": [
+                  0,
+                  0,
+                  0,
+                  4304.6325,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "realOpen": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  815.14,
+                  815.27,
+                  815.36,
+                  815.25,
+                  815.46,
+                  815.58,
+                  815.79,
+                  816.13
+                ],
+                "last": [
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93
+                ]
+              },
+              "realClose": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  815.14,
+                  815.27,
+                  815.25,
+                  815.25,
+                  815.48,
+                  815.78,
+                  816.13,
+                  815.99
+                ],
+                "last": [
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93
+                ]
+              },
+              "realHigh": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  815.14,
+                  815.27,
+                  815.36,
+                  815.25,
+                  815.48,
+                  815.78,
+                  816.13,
+                  816.13
+                ],
+                "last": [
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93
+                ]
+              },
+              "realLow": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  815.14,
+                  815.27,
+                  815.25,
+                  815.25,
+                  815.46,
+                  815.58,
+                  815.79,
+                  815.99
+                ],
+                "last": [
+                  819.78,
+                  819.78,
+                  819.78,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93,
+                  819.93
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/tickers?openPriceMode=2",
+      "requestBody": null,
+      "startedMs": 1796528839224,
+      "status": 200,
+      "id": 22,
+      "capturedAt": "2026-12-06T03:47:19.224Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:19.933Z",
+      "durationMs": 709,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "data",
+          "code",
+          "msg",
+          "timestamp"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 1610,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 1610,
+            "firstRows": [
+              {
+                "id": "47419e34693b4399b17d9499724e7876",
+                "r8": "-0.0151",
+                "tzr": "-0.0171",
+                "c": "0.0000004304",
+                "h": "0.0000004868",
+                "l": "0.0000003925",
+                "a": "58945.3317258151",
+                "ua": "58945.3317258151",
+                "q": "131425123582",
+                "o": "0.000000437"
+              },
+              {
+                "id": "ccc9bb1e78154f64a37d3f1c69864e0e",
+                "r8": "0.0075",
+                "tzr": "0.0075",
+                "c": "0.08624",
+                "h": "0.09688",
+                "l": "0.08101",
+                "a": "7583.53374",
+                "ua": "7583.53374",
+                "q": "85228.17",
+                "o": "0.08559"
+              },
+              {
+                "id": "e263cec0c36f44e68cd1b51786820030",
+                "r8": "0.0774",
+                "tzr": "0.0768",
+                "c": "0.03993",
+                "h": "0.04043",
+                "l": "0.03577",
+                "a": "1133107.50366",
+                "ua": "1133107.50366",
+                "q": "29328478.99",
+                "o": "0.03706"
+              },
+              {
+                "id": "206e3798a41c4f4d90eb16a327feb1a0",
+                "r8": "0.0688",
+                "tzr": "0.0683",
+                "c": "2.343",
+                "h": "2.423",
+                "l": "2.126",
+                "a": "61202.417",
+                "ua": "61202.417",
+                "q": "26838.91",
+                "o": "2.192"
+              },
+              {
+                "id": "d15101ecf89d44a8bf605cc12e6c5d9d",
+                "r8": "0.08",
+                "tzr": "0.0813",
+                "c": "0.1795",
+                "h": "0.1817",
+                "l": "0.1647",
+                "a": "53701.5008",
+                "ua": "53701.5008",
+                "q": "307133.55",
+                "o": "0.1662"
+              },
+              {
+                "id": "23b0c908a2414b319f261fb9a3b5a1cb",
+                "r8": "0",
+                "tzr": "0",
+                "c": "0.0005022",
+                "h": "0.0005301",
+                "l": "0.0005022",
+                "a": "13.5008778",
+                "ua": "13.5008778",
+                "q": "26125.47",
+                "o": "0.0005022"
+              },
+              {
+                "id": "1cf68274d9174970a5ead6b31aff89f3",
+                "r8": "-0.0056",
+                "tzr": "-0.0042",
+                "c": "4.206",
+                "h": "4.24",
+                "l": "4.196",
+                "a": "142770.397",
+                "ua": "142770.397",
+                "q": "33837.68",
+                "o": "4.23"
+              },
+              {
+                "id": "de9862a7887c401cb96aa436618a1489",
+                "r8": "-0.0116",
+                "tzr": "-0.0134",
+                "c": "0.004257",
+                "h": "0.004439",
+                "l": "0.004174",
+                "a": "2.464284",
+                "ua": "3447.97",
+                "q": "570.25",
+                "o": "0.004307"
+              }
+            ],
+            "lastRows": [
+              {
+                "id": "f85e04de9c804696840ae5426c6b89ac",
+                "r8": "0.0219",
+                "tzr": "0.0216",
+                "c": "0.006947",
+                "h": "0.007548",
+                "l": "0.006696",
+                "a": "55360.398542",
+                "ua": "55412.43731",
+                "q": "7855496.46",
+                "o": "0.006798"
+              },
+              {
+                "id": "f65cac59fe2749fba7960740063fb316",
+                "r8": "0.0731",
+                "tzr": "0.0771",
+                "c": "0.02625",
+                "h": "0.02691",
+                "l": "0.02344",
+                "a": "54739.32777",
+                "ua": "54739.32777",
+                "q": "2142236.69",
+                "o": "0.02446"
+              },
+              {
+                "id": "fdf0266f43374dadbcb1fb8f14e9b47e",
+                "r8": "0.0369",
+                "tzr": "0.0363",
+                "c": "0.01908",
+                "h": "0.02131",
+                "l": "0.01807",
+                "a": "63092.01663",
+                "ua": "63092.01663",
+                "q": "3265849.36",
+                "o": "0.0184"
+              },
+              {
+                "id": "01645563f5334e679bea3dc153216c82",
+                "r8": "0.0016",
+                "tzr": "0.0017",
+                "c": "1321.61",
+                "h": "1323.49",
+                "l": "1317.78",
+                "a": "157093.26",
+                "ua": "157093.26",
+                "q": "118.993",
+                "o": "1319.37"
+              },
+              {
+                "id": "1af51f5eb55a41dabbdc11c12dd04f19",
+                "r8": "0.0487",
+                "tzr": "0.0441",
+                "c": "0.0473",
+                "h": "0.0478",
+                "l": "0.0417",
+                "a": "55056.2892",
+                "ua": "55108.04211",
+                "q": "1208669.91",
+                "o": "0.0451"
+              },
+              {
+                "id": "a8d2c5e41bef4e8f8761a994159c7035",
+                "r8": "-0.0011",
+                "tzr": "-0.0012",
+                "c": "0.045489",
+                "h": "0.045661",
+                "l": "0.04547",
+                "a": "665674.696794",
+                "ua": "665674.696794",
+                "q": "14614639.33",
+                "o": "0.045543"
+              },
+              {
+                "id": "375023252c154363bd08219b2def5b86",
+                "r8": "0.0484",
+                "tzr": "0.0486",
+                "c": "917.78",
+                "h": "972.5",
+                "l": "858.92",
+                "a": "237532.27",
+                "ua": "237532.27",
+                "q": "262.7563",
+                "o": "875.33"
+              },
+              {
+                "id": "0f8348045be74099907b45fc4048132f",
+                "r8": "0.1589",
+                "tzr": "0.1516",
+                "c": "0.001473",
+                "h": "0.001473",
+                "l": "0.001232",
+                "a": "55578.382919",
+                "ua": "55556.15156",
+                "q": "40765351.82",
+                "o": "0.001271"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528841822,
+      "status": 200,
+      "id": 23,
+      "capturedAt": "2026-12-06T03:47:21.822Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:22.431Z",
+      "durationMs": 609,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528853485,
+      "status": 200,
+      "id": 24,
+      "capturedAt": "2026-12-06T03:47:33.485Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:34.016Z",
+      "durationMs": 531,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/detailV3?client=web&params=izfr%2Cliqfr%2Cfn%2Cfrt%2Ctfrest%2Ctfreet%2Ctls%2Ccml&scene=1",
+      "requestBody": null,
+      "startedMs": 1796528858700,
+      "status": 200,
+      "id": 25,
+      "capturedAt": "2026-12-06T03:47:38.700Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:39.896Z",
+      "durationMs": 1196,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 2599,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 2599,
+            "firstRows": [
+              {
+                "symbol": "BTC_USDT",
+                "maxL": 500,
+                "tfr": 0.0001,
+                "mfr": 0,
+                "id": 10,
+                "izfr": false,
+                "cml": 500,
+                "liqfr": 0.0004,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "BTC_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  20,
+                  8
+                ],
+                "tmll": false,
+                "rml": 500
+              },
+              {
+                "symbol": "ETH_USDT",
+                "maxL": 500,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 11,
+                "izfr": false,
+                "cml": 500,
+                "liqfr": 0.0001,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "ETH_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  8
+                ],
+                "tmll": false,
+                "rml": 500
+              },
+              {
+                "symbol": "XAU_USDT",
+                "maxL": 500,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 1935,
+                "izfr": false,
+                "cml": 1000,
+                "liqfr": 0.0001,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "GOLD(XAU)_USDT永续Gold",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  8
+                ],
+                "tml": 1000,
+                "tmlr": "EXTRA_SCHEDULE",
+                "tmll": false,
+                "rml": 500,
+                "elst": 1796390400000,
+                "elet": 1796391300000,
+                "elav": 100,
+                "elrv": 1000,
+                "eltb": "AFTER_END"
+              },
+              {
+                "symbol": "STRK_USDT",
+                "maxL": 100,
+                "tfr": 0,
+                "mfr": 0,
+                "id": 541,
+                "izfr": true,
+                "cml": 100,
+                "liqfr": 0,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "STRK_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 100
+              },
+              {
+                "symbol": "SOL_USDT",
+                "maxL": 300,
+                "tfr": 0,
+                "mfr": 0,
+                "id": 51,
+                "izfr": true,
+                "cml": 300,
+                "liqfr": 0.0001,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "SOL_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  7,
+                  8
+                ],
+                "tmll": false,
+                "rml": 300
+              },
+              {
+                "symbol": "ALGO_USDT",
+                "maxL": 200,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 30,
+                "izfr": false,
+                "cml": 200,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "ALGO_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 200
+              },
+              {
+                "symbol": "KIOXIA_USDT",
+                "maxL": 20,
+                "tfr": 0.0004,
+                "mfr": 0.0001,
+                "id": 1974,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "KIOXIA_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  2,
+                  7,
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              },
+              {
+                "symbol": "PEPE_USDT",
+                "maxL": 300,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 384,
+                "izfr": false,
+                "cml": 300,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "PEPE_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  5,
+                  7,
+                  8
+                ],
+                "tmll": false,
+                "rml": 300
+              }
+            ],
+            "lastRows": [
+              {
+                "symbol": "COFSTOCK_USDT",
+                "maxL": 20,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 2045,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "COFSTOCK_USDT永续Capital One Financial Corporation",
+                "frt": "BASE",
+                "tls": [
+                  2,
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              },
+              {
+                "symbol": "DDOGSTOCK_USDT",
+                "maxL": 20,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 2046,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "DDOG_USDT永续Datadog, Inc.",
+                "frt": "BASE",
+                "tls": [
+                  2,
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              },
+              {
+                "symbol": "VICRSTOCK_USDT",
+                "maxL": 20,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 2402,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "VICR_USDT永续Vicor",
+                "frt": "BASE",
+                "tls": [
+                  2,
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              },
+              {
+                "symbol": "ORDI_USDC",
+                "maxL": 125,
+                "tfr": 0,
+                "mfr": 0,
+                "id": 1127,
+                "izfr": true,
+                "cml": 125,
+                "liqfr": 0,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "ORDI_USDC永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 125
+              },
+              {
+                "symbol": "BCH_USDC",
+                "maxL": 125,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 1129,
+                "izfr": false,
+                "cml": 125,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "BCH_USDC永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 125
+              },
+              {
+                "symbol": "TRX_USD1",
+                "maxL": 50,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 1883,
+                "izfr": false,
+                "cml": 50,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "TRX_USD1永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 50
+              },
+              {
+                "symbol": "DBR_USDT",
+                "maxL": 100,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 728,
+                "izfr": false,
+                "cml": 100,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "DBR_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 100
+              },
+              {
+                "symbol": "BTX_USDT",
+                "maxL": 20,
+                "tfr": 0.0002,
+                "mfr": 0,
+                "id": 1663,
+                "izfr": false,
+                "cml": 20,
+                "liqfr": 0.0002,
+                "frm": "NORMAL",
+                "levfrs": [],
+                "tiefrs": [],
+                "fn": "BTX_USDT永续",
+                "frt": "BASE",
+                "tls": [
+                  8
+                ],
+                "tmll": false,
+                "rml": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent?end=1796523765&interval=Second1&limit=999",
+      "requestBody": null,
+      "startedMs": 1796528860308,
+      "status": 200,
+      "id": 26,
+      "capturedAt": "2026-12-06T03:47:40.308Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:40.873Z",
+      "durationMs": 565,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "candle-object-or-columnar-data",
+            "fields": [
+              "time",
+              "open",
+              "high",
+              "low",
+              "close",
+              "vol",
+              "amount"
+            ],
+            "data": {
+              "time": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  1796522767,
+                  1796522768,
+                  1796522769,
+                  1796522770,
+                  1796522771,
+                  1796522772,
+                  1796522773,
+                  1796522774
+                ],
+                "last": [
+                  1796523758,
+                  1796523759,
+                  1796523760,
+                  1796523761,
+                  1796523762,
+                  1796523763,
+                  1796523764,
+                  1796523765
+                ]
+              },
+              "open": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  823.27,
+                  823.27,
+                  824.09,
+                  824.28,
+                  824.18,
+                  824.18,
+                  824.72,
+                  824.95
+                ],
+                "last": [
+                  814.69,
+                  814.79,
+                  814.79,
+                  814.85,
+                  814.85,
+                  815.02,
+                  815.02,
+                  815.15
+                ]
+              },
+              "close": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  823.27,
+                  824.09,
+                  824.28,
+                  824.18,
+                  824.18,
+                  824.72,
+                  824.95,
+                  825.16
+                ],
+                "last": [
+                  814.79,
+                  814.79,
+                  814.85,
+                  814.85,
+                  815.02,
+                  815.02,
+                  815.15,
+                  815.14
+                ]
+              },
+              "high": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  823.27,
+                  824.09,
+                  824.55,
+                  824.28,
+                  824.18,
+                  824.86,
+                  825.07,
+                  825.16
+                ],
+                "last": [
+                  814.79,
+                  814.79,
+                  814.85,
+                  814.85,
+                  815.02,
+                  815.02,
+                  815.15,
+                  815.15
+                ]
+              },
+              "low": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  823.27,
+                  823.27,
+                  824.09,
+                  824.18,
+                  824.18,
+                  824.18,
+                  824.72,
+                  824.95
+                ],
+                "last": [
+                  814.59,
+                  814.79,
+                  814.79,
+                  814.85,
+                  814.85,
+                  815.02,
+                  815.02,
+                  815.14
+                ]
+              },
+              "vol": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  364,
+                  393,
+                  7905,
+                  255,
+                  0,
+                  270,
+                  525,
+                  75
+                ],
+                "last": [
+                  378,
+                  0,
+                  1,
+                  0,
+                  127,
+                  0,
+                  47,
+                  57
+                ]
+              },
+              "amount": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  2996.7028,
+                  3238.2095,
+                  65173.1212,
+                  2101.659,
+                  0,
+                  2226.945,
+                  4331.1598,
+                  618.87
+                ],
+                "last": [
+                  3079.7962,
+                  0,
+                  8.1485,
+                  0,
+                  1035.0754,
+                  0,
+                  383.1205,
+                  464.6298
+                ]
+              },
+              "realOpen": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  823.27,
+                  823.75,
+                  824.18,
+                  824.18,
+                  824.18,
+                  824.61,
+                  825.04,
+                  825.16
+                ],
+                "last": [
+                  814.59,
+                  814.79,
+                  814.85,
+                  814.85,
+                  815.02,
+                  815.02,
+                  815.15,
+                  815.14
+                ]
+              },
+              "realClose": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  823.27,
+                  824.09,
+                  824.28,
+                  824.18,
+                  824.18,
+                  824.72,
+                  824.95,
+                  825.16
+                ],
+                "last": [
+                  814.79,
+                  814.79,
+                  814.85,
+                  814.85,
+                  815.02,
+                  815.02,
+                  815.15,
+                  815.14
+                ]
+              },
+              "realHigh": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  823.27,
+                  824.09,
+                  824.55,
+                  824.18,
+                  824.18,
+                  824.86,
+                  825.07,
+                  825.16
+                ],
+                "last": [
+                  814.79,
+                  814.79,
+                  814.85,
+                  814.85,
+                  815.02,
+                  815.02,
+                  815.15,
+                  815.14
+                ]
+              },
+              "realLow": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  823.27,
+                  823.75,
+                  824.18,
+                  824.18,
+                  824.18,
+                  824.61,
+                  824.95,
+                  825.16
+                ],
+                "last": [
+                  814.59,
+                  814.79,
+                  814.85,
+                  814.85,
+                  815.02,
+                  815.02,
+                  815.15,
+                  815.14
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528865193,
+      "status": 200,
+      "id": 27,
+      "capturedAt": "2026-12-06T03:47:45.193Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:45.860Z",
+      "durationMs": 667,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/tickers?openPriceMode=2",
+      "requestBody": null,
+      "startedMs": 1796528870014,
+      "status": 200,
+      "id": 28,
+      "capturedAt": "2026-12-06T03:47:50.014Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:50.783Z",
+      "durationMs": 769,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "data",
+          "code",
+          "msg",
+          "timestamp"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 1610,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 1610,
+            "firstRows": [
+              {
+                "id": "47419e34693b4399b17d9499724e7876",
+                "r8": "-0.0137",
+                "tzr": "-0.0157",
+                "c": "0.000000431",
+                "h": "0.0000004868",
+                "l": "0.0000003925",
+                "a": "58970.8855925256",
+                "ua": "58970.8855925256",
+                "q": "131484437213",
+                "o": "0.000000437"
+              },
+              {
+                "id": "ccc9bb1e78154f64a37d3f1c69864e0e",
+                "r8": "0.0075",
+                "tzr": "0.0075",
+                "c": "0.08624",
+                "h": "0.09688",
+                "l": "0.08101",
+                "a": "7583.53374",
+                "ua": "7583.53374",
+                "q": "85228.17",
+                "o": "0.08559"
+              },
+              {
+                "id": "e263cec0c36f44e68cd1b51786820030",
+                "r8": "0.076",
+                "tzr": "0.0755",
+                "c": "0.03988",
+                "h": "0.04043",
+                "l": "0.03577",
+                "a": "1133314.0288",
+                "ua": "1133314.0288",
+                "q": "29333656.01",
+                "o": "0.03706"
+              },
+              {
+                "id": "206e3798a41c4f4d90eb16a327feb1a0",
+                "r8": "0.0688",
+                "tzr": "0.0683",
+                "c": "2.343",
+                "h": "2.423",
+                "l": "2.126",
+                "a": "61202.417",
+                "ua": "61202.417",
+                "q": "26838.91",
+                "o": "2.192"
+              },
+              {
+                "id": "d15101ecf89d44a8bf605cc12e6c5d9d",
+                "r8": "0.0812",
+                "tzr": "0.0825",
+                "c": "0.1797",
+                "h": "0.1817",
+                "l": "0.1647",
+                "a": "53744.0263",
+                "ua": "53744.0263",
+                "q": "307370.27",
+                "o": "0.1662"
+              },
+              {
+                "id": "23b0c908a2414b319f261fb9a3b5a1cb",
+                "r8": "0",
+                "tzr": "0",
+                "c": "0.0005022",
+                "h": "0.0005301",
+                "l": "0.0005022",
+                "a": "13.5008778",
+                "ua": "13.5008778",
+                "q": "26125.47",
+                "o": "0.0005022"
+              },
+              {
+                "id": "1cf68274d9174970a5ead6b31aff89f3",
+                "r8": "-0.0033",
+                "tzr": "-0.0018",
+                "c": "4.216",
+                "h": "4.24",
+                "l": "4.196",
+                "a": "142787.664",
+                "ua": "142787.664",
+                "q": "33841.78",
+                "o": "4.23"
+              },
+              {
+                "id": "de9862a7887c401cb96aa436618a1489",
+                "r8": "-0.0116",
+                "tzr": "-0.0134",
+                "c": "0.004257",
+                "h": "0.004439",
+                "l": "0.004174",
+                "a": "2.464284",
+                "ua": "3447.97",
+                "q": "570.25",
+                "o": "0.004307"
+              }
+            ],
+            "lastRows": [
+              {
+                "id": "f85e04de9c804696840ae5426c6b89ac",
+                "r8": "0.021",
+                "tzr": "0.0207",
+                "c": "0.006941",
+                "h": "0.007548",
+                "l": "0.006696",
+                "a": "55400.526506",
+                "ua": "55452.04899",
+                "q": "7861278.14",
+                "o": "0.006798"
+              },
+              {
+                "id": "f65cac59fe2749fba7960740063fb316",
+                "r8": "0.0686",
+                "tzr": "0.0726",
+                "c": "0.02614",
+                "h": "0.02691",
+                "l": "0.02344",
+                "a": "54777.46517",
+                "ua": "54777.46517",
+                "q": "2143694.03",
+                "o": "0.02446"
+              },
+              {
+                "id": "fdf0266f43374dadbcb1fb8f14e9b47e",
+                "r8": "0.0336",
+                "tzr": "0.0331",
+                "c": "0.01902",
+                "h": "0.02131",
+                "l": "0.01807",
+                "a": "63104.71571",
+                "ua": "63104.71571",
+                "q": "3266517.03",
+                "o": "0.0184"
+              },
+              {
+                "id": "01645563f5334e679bea3dc153216c82",
+                "r8": "0.0017",
+                "tzr": "0.0017",
+                "c": "1321.63",
+                "h": "1323.49",
+                "l": "1317.78",
+                "a": "157128.93",
+                "ua": "157128.93",
+                "q": "119.02",
+                "o": "1319.37"
+              },
+              {
+                "id": "1af51f5eb55a41dabbdc11c12dd04f19",
+                "r8": "0.0487",
+                "tzr": "0.0441",
+                "c": "0.0473",
+                "h": "0.0478",
+                "l": "0.0417",
+                "a": "55070.0677",
+                "ua": "55121.83356",
+                "q": "1208962.18",
+                "o": "0.0451"
+              },
+              {
+                "id": "a8d2c5e41bef4e8f8761a994159c7035",
+                "r8": "-0.0011",
+                "tzr": "-0.0011",
+                "c": "0.045491",
+                "h": "0.045661",
+                "l": "0.04547",
+                "a": "665857.848445",
+                "ua": "665857.848445",
+                "q": "14618665.49",
+                "o": "0.045543"
+              },
+              {
+                "id": "375023252c154363bd08219b2def5b86",
+                "r8": "0.0481",
+                "tzr": "0.0483",
+                "c": "917.52",
+                "h": "972.5",
+                "l": "858.92",
+                "a": "237658.15",
+                "ua": "237658.15",
+                "q": "262.8935",
+                "o": "875.33"
+              },
+              {
+                "id": "0f8348045be74099907b45fc4048132f",
+                "r8": "0.1581",
+                "tzr": "0.1508",
+                "c": "0.001472",
+                "h": "0.001473",
+                "l": "0.001232",
+                "a": "55602.388707",
+                "ua": "55580.14775",
+                "q": "40781660.1",
+                "o": "0.001271"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent?end=1796522766&interval=Second1&limit=999",
+      "requestBody": null,
+      "startedMs": 1796528872341,
+      "status": 200,
+      "id": 29,
+      "capturedAt": "2026-12-06T03:47:52.341Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:53.003Z",
+      "durationMs": 662,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "candle-object-or-columnar-data",
+            "fields": [
+              "time",
+              "open",
+              "high",
+              "low",
+              "close",
+              "vol",
+              "amount"
+            ],
+            "data": {
+              "time": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  1796521768,
+                  1796521769,
+                  1796521770,
+                  1796521771,
+                  1796521772,
+                  1796521773,
+                  1796521774,
+                  1796521775
+                ],
+                "last": [
+                  1796522759,
+                  1796522760,
+                  1796522761,
+                  1796522762,
+                  1796522763,
+                  1796522764,
+                  1796522765,
+                  1796522766
+                ]
+              },
+              "open": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  825.9,
+                  825.89,
+                  825.89,
+                  825.68,
+                  825.68,
+                  825.89,
+                  825.89,
+                  825.89
+                ],
+                "last": [
+                  822.6,
+                  822.6,
+                  822.4,
+                  822.4,
+                  822.89,
+                  823.35,
+                  823.36,
+                  823.32
+                ]
+              },
+              "close": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  825.89,
+                  825.89,
+                  825.68,
+                  825.68,
+                  825.89,
+                  825.89,
+                  825.89,
+                  826.01
+                ],
+                "last": [
+                  822.6,
+                  822.4,
+                  822.4,
+                  822.89,
+                  823.35,
+                  823.36,
+                  823.32,
+                  823.27
+                ]
+              },
+              "high": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  825.9,
+                  825.89,
+                  825.89,
+                  825.68,
+                  825.95,
+                  825.89,
+                  825.89,
+                  826.01
+                ],
+                "last": [
+                  822.6,
+                  822.6,
+                  822.4,
+                  822.89,
+                  823.35,
+                  823.36,
+                  823.75,
+                  823.32
+                ]
+              },
+              "low": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  825.89,
+                  825.89,
+                  825.68,
+                  825.68,
+                  825.68,
+                  825.89,
+                  825.89,
+                  825.89
+                ],
+                "last": [
+                  822.6,
+                  822.4,
+                  822.4,
+                  822.4,
+                  822.89,
+                  823.35,
+                  823.32,
+                  823.11
+                ]
+              },
+              "vol": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  2082,
+                  0,
+                  11,
+                  227,
+                  734,
+                  0,
+                  0,
+                  96
+                ],
+                "last": [
+                  0,
+                  381,
+                  0,
+                  461,
+                  1216,
+                  334,
+                  906,
+                  2521
+                ]
+              },
+              "amount": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  17195.0298,
+                  0,
+                  90.8248,
+                  1874.2936,
+                  6062.2918,
+                  0,
+                  0,
+                  792.9696
+                ],
+                "last": [
+                  0,
+                  3133.344,
+                  0,
+                  3793.1503,
+                  10011.9219,
+                  2750.0224,
+                  7461.2799,
+                  20750.6753
+                ]
+              },
+              "realOpen": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  825.89,
+                  825.89,
+                  825.68,
+                  825.68,
+                  825.95,
+                  825.89,
+                  825.89,
+                  826.01
+                ],
+                "last": [
+                  822.6,
+                  822.4,
+                  822.4,
+                  822.8,
+                  823.32,
+                  823.36,
+                  823.75,
+                  823.12
+                ]
+              },
+              "realClose": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  825.89,
+                  825.89,
+                  825.68,
+                  825.68,
+                  825.89,
+                  825.89,
+                  825.89,
+                  826.01
+                ],
+                "last": [
+                  822.6,
+                  822.4,
+                  822.4,
+                  822.89,
+                  823.35,
+                  823.36,
+                  823.32,
+                  823.27
+                ]
+              },
+              "realHigh": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  825.89,
+                  825.89,
+                  825.68,
+                  825.68,
+                  825.95,
+                  825.89,
+                  825.89,
+                  826.01
+                ],
+                "last": [
+                  822.6,
+                  822.4,
+                  822.4,
+                  822.89,
+                  823.35,
+                  823.36,
+                  823.75,
+                  823.27
+                ]
+              },
+              "realLow": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  825.89,
+                  825.89,
+                  825.68,
+                  825.68,
+                  825.89,
+                  825.89,
+                  825.89,
+                  826.01
+                ],
+                "last": [
+                  822.6,
+                  822.4,
+                  822.4,
+                  822.8,
+                  823.32,
+                  823.36,
+                  823.32,
+                  823.11
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528876673,
+      "status": 200,
+      "id": 30,
+      "capturedAt": "2026-12-06T03:47:56.673Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:47:57.183Z",
+      "durationMs": 510,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "requestBody": null,
+      "startedMs": 1796528888037,
+      "status": 200,
+      "id": 31,
+      "capturedAt": "2026-12-06T03:48:08.037Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:48:08.553Z",
+      "durationMs": 516,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": []
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent?end=1796521767&interval=Second1&limit=999",
+      "requestBody": null,
+      "startedMs": 1796528888236,
+      "status": 200,
+      "id": 32,
+      "capturedAt": "2026-12-06T03:48:08.236Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:48:08.848Z",
+      "durationMs": 612,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "success",
+          "code",
+          "data"
+        ],
+        "topLevelArrays": {},
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "candle-object-or-columnar-data",
+            "fields": [
+              "time",
+              "open",
+              "high",
+              "low",
+              "close",
+              "vol",
+              "amount"
+            ],
+            "data": {
+              "time": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  1796520769,
+                  1796520770,
+                  1796520771,
+                  1796520772,
+                  1796520773,
+                  1796520774,
+                  1796520775,
+                  1796520776
+                ],
+                "last": [
+                  1796521760,
+                  1796521761,
+                  1796521762,
+                  1796521763,
+                  1796521764,
+                  1796521765,
+                  1796521766,
+                  1796521767
+                ]
+              },
+              "open": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  834.5,
+                  834.5,
+                  834.26,
+                  834.47,
+                  834.62,
+                  834.72,
+                  834.57,
+                  834.36
+                ],
+                "last": [
+                  825.5,
+                  825.9,
+                  825.85,
+                  825.85,
+                  825.68,
+                  825.47,
+                  825.47,
+                  825.9
+                ]
+              },
+              "close": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  834.5,
+                  834.26,
+                  834.47,
+                  834.62,
+                  834.72,
+                  834.57,
+                  834.36,
+                  834.36
+                ],
+                "last": [
+                  825.9,
+                  825.85,
+                  825.85,
+                  825.68,
+                  825.47,
+                  825.47,
+                  825.9,
+                  825.9
+                ]
+              },
+              "high": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  834.5,
+                  834.5,
+                  834.47,
+                  834.62,
+                  834.72,
+                  834.72,
+                  834.57,
+                  834.36
+                ],
+                "last": [
+                  825.9,
+                  825.9,
+                  825.85,
+                  825.85,
+                  825.68,
+                  825.47,
+                  825.9,
+                  825.9
+                ]
+              },
+              "low": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  834.5,
+                  834.21,
+                  834.26,
+                  834.47,
+                  834.57,
+                  834.57,
+                  834.36,
+                  834.36
+                ],
+                "last": [
+                  825.5,
+                  825.85,
+                  825.85,
+                  825.68,
+                  825.47,
+                  825.47,
+                  825.47,
+                  825.9
+                ]
+              },
+              "vol": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  5433,
+                  83,
+                  1,
+                  213,
+                  11,
+                  35,
+                  0
+                ],
+                "last": [
+                  47,
+                  1157,
+                  0,
+                  550,
+                  47,
+                  0,
+                  47,
+                  0
+                ]
+              },
+              "amount": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  0,
+                  45324.4112,
+                  692.6101,
+                  8.3462,
+                  1777.7006,
+                  91.8027,
+                  292.026,
+                  0
+                ],
+                "last": [
+                  388.173,
+                  9555.0845,
+                  0,
+                  4541.2565,
+                  387.9709,
+                  0,
+                  388.173,
+                  0
+                ]
+              },
+              "realOpen": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  834.5,
+                  834.25,
+                  834.47,
+                  834.62,
+                  834.57,
+                  834.57,
+                  834.36,
+                  834.36
+                ],
+                "last": [
+                  825.9,
+                  825.85,
+                  825.85,
+                  825.69,
+                  825.47,
+                  825.47,
+                  825.9,
+                  825.9
+                ]
+              },
+              "realClose": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  834.5,
+                  834.26,
+                  834.47,
+                  834.62,
+                  834.72,
+                  834.57,
+                  834.36,
+                  834.36
+                ],
+                "last": [
+                  825.9,
+                  825.85,
+                  825.85,
+                  825.68,
+                  825.47,
+                  825.47,
+                  825.9,
+                  825.9
+                ]
+              },
+              "realHigh": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  834.5,
+                  834.26,
+                  834.47,
+                  834.62,
+                  834.72,
+                  834.57,
+                  834.36,
+                  834.36
+                ],
+                "last": [
+                  825.9,
+                  825.85,
+                  825.85,
+                  825.69,
+                  825.47,
+                  825.47,
+                  825.9,
+                  825.9
+                ]
+              },
+              "realLow": {
+                "type": "array",
+                "length": 999,
+                "first": [
+                  834.5,
+                  834.21,
+                  834.47,
+                  834.62,
+                  834.57,
+                  834.57,
+                  834.36,
+                  834.36
+                ],
+                "last": [
+                  825.9,
+                  825.85,
+                  825.85,
+                  825.68,
+                  825.47,
+                  825.47,
+                  825.9,
+                  825.9
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "transport": "fetch",
+      "method": "GET",
+      "url": "https://www.mexc.com/api/operation/trend/contract/symbols/contract_favorite/trigger_thresholds",
+      "requestBody": null,
+      "startedMs": 1796528894986,
+      "status": 200,
+      "id": 33,
+      "capturedAt": "2026-12-06T03:48:14.986Z",
+      "ok": true,
+      "responseType": "application/json",
+      "finishedAt": "2026-12-06T03:48:15.470Z",
+      "durationMs": 484,
+      "responseSummary": {
+        "rootType": "object",
+        "rootKeys": [
+          "data",
+          "code",
+          "msg",
+          "timestamp"
+        ],
+        "topLevelArrays": {
+          "data": {
+            "length": 3,
+            "firstType": "object"
+          }
+        },
+        "candleCandidates": [
+          {
+            "path": "response.data",
+            "kind": "array-of-objects",
+            "rowCount": 3,
+            "firstRows": [
+              {
+                "configKey": "CONTRACT_TOP_GRADE_0",
+                "configValue": "1.5"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_1",
+                "configValue": "5.0"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_2",
+                "configValue": "8.0"
+              }
+            ],
+            "lastRows": [
+              {
+                "configKey": "CONTRACT_TOP_GRADE_0",
+                "configValue": "1.5"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_1",
+                "configValue": "5.0"
+              },
+              {
+                "configKey": "CONTRACT_TOP_GRADE_2",
+                "configValue": "8.0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "websockets": [],
+  "performanceResources": [
+    {
+      "key": "https://futures.mexc.com/api/v1/contract/detailV2?client=web&symbol=SUI_USDT|4420.199999988079",
+      "url": "https://futures.mexc.com/api/v1/contract/detailV2?client=web&symbol=SUI_USDT",
+      "initiatorType": "fetch",
+      "startTimeMs": 4420,
+      "durationMs": 1367,
+      "transferSize": null
+    },
+    {
+      "key": "https://futures.mexc.com/api/v1/contract/support_currencies|4420.600000023842",
+      "url": "https://futures.mexc.com/api/v1/contract/support_currencies",
+      "initiatorType": "fetch",
+      "startTimeMs": 4421,
+      "durationMs": 1363,
+      "transferSize": null
+    },
+    {
+      "key": "https://futures.mexc.com/api/v1/contract/ticker?symbol=SUI_USDT|4421.199999988079",
+      "url": "https://futures.mexc.com/api/v1/contract/ticker?symbol=SUI_USDT",
+      "initiatorType": "fetch",
+      "startTimeMs": 4421,
+      "durationMs": 1741,
+      "transferSize": null
+    },
+    {
+      "key": "https://futures.mexc.com/api/v1/contract/depth_step/SUI_USDT?step=0.0001&nr=true|4421.699999988079",
+      "url": "https://futures.mexc.com/api/v1/contract/depth_step/SUI_USDT?step=0.0001&nr=true",
+      "initiatorType": "fetch",
+      "startTimeMs": 4422,
+      "durationMs": 1312,
+      "transferSize": null
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping|5331.5",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/ping",
+      "initiatorType": "fetch",
+      "startTimeMs": 5332,
+      "durationMs": 1594,
+      "transferSize": 372
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/spot/market-v2/web/hidden/symbols|5502",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/hidden/symbols",
+      "initiatorType": "fetch",
+      "startTimeMs": 5502,
+      "durationMs": 1461,
+      "transferSize": 382
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/spot/market-v2/web/symbolsV2|5502.899999976158",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/symbolsV2",
+      "initiatorType": "fetch",
+      "startTimeMs": 5503,
+      "durationMs": 1458,
+      "transferSize": 239433
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/spot/market-v2/web/meme/coins|5503.800000011921",
+      "url": "https://www.mexc.com/api/platform/spot/market-v2/web/meme/coins",
+      "initiatorType": "fetch",
+      "startTimeMs": 5504,
+      "durationMs": 1515,
+      "transferSize": 20138
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/futures/api/v1/contract/translations/list?lang=en-US|5624.199999988079",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/translations/list?lang=en-US",
+      "initiatorType": "fetch",
+      "startTimeMs": 5624,
+      "durationMs": 1414,
+      "transferSize": 7494
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/futures/tradfi/api/v1/public/ticker|5630.800000011921",
+      "url": "https://www.mexc.com/api/platform/futures/tradfi/api/v1/public/ticker",
+      "initiatorType": "fetch",
+      "startTimeMs": 5631,
+      "durationMs": 1610,
+      "transferSize": 4618
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/futures/api/v1/contract/market_changes/list?|5775.899999976158",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/market_changes/list?",
+      "initiatorType": "fetch",
+      "startTimeMs": 5776,
+      "durationMs": 1508,
+      "transferSize": 9091
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/futures/api/v1/contract/concept_plates/list/v2?lang=en-US|5868.199999988079",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/concept_plates/list/v2?lang=en-US",
+      "initiatorType": "fetch",
+      "startTimeMs": 5868,
+      "durationMs": 1418,
+      "transferSize": 2095
+    },
+    {
+      "key": "https://www.mexc.com/api/activity/contract/activity/country/amount|5869.199999988079",
+      "url": "https://www.mexc.com/api/activity/contract/activity/country/amount",
+      "initiatorType": "fetch",
+      "startTimeMs": 5869,
+      "durationMs": 1638,
+      "transferSize": 368
+    },
+    {
+      "key": "https://www.mexc.com/api/platform/futures/api/v1/contract/tag/list?lang=en-US|5869.800000011921",
+      "url": "https://www.mexc.com/api/platform/futures/api/v1/contract/tag/list?lang=en-US",
+      "initiatorType": "fetch",
+      "startTimeMs": 5870,
+      "durationMs": 1639,
+      "transferSize": 918
+    }
+  ],
+  "errors": []
+}
