@@ -1,0 +1,1286 @@
+{
+  "report": "MEXC_FUTURES_SECOND1_DEEP_TEST",
+  "version": "3.0.0",
+  "startedAt": "2026-12-06T04:08:06.236Z",
+  "generatedAt": "2026-12-06T04:08:27.261Z",
+  "symbol": "ZEC_USDT",
+  "page": {
+    "url": "https://www.mexc.com/futures/ZEC_USDT?type=linear_swap#market-trades",
+    "title": "826.76 [ZECUSDT] Futures, USDT-Margined Perpetual Contract | MEXC",
+    "host": "www.mexc.com",
+    "symbolFromPage": "ZEC_USDT"
+  },
+  "testConfig": {
+    "interval": "Second1",
+    "historyOffsetsHours": [
+      6,
+      24
+    ],
+    "historyProbeLimit": 20,
+    "ohlcPages": 2,
+    "ohlcPageLimit": 1000,
+    "livePolls": 24,
+    "livePauseAfterResponseMs": 100,
+    "credentials": "omit"
+  },
+  "chartResourcesBefore": [],
+  "credentialsTest": {
+    "mode": "omit",
+    "description": "Test requests sent without browser cookies or credentials"
+  },
+  "latestPage": {
+    "httpStatus": 200,
+    "httpOk": true,
+    "durationMs": 1041,
+    "apiCode": 0,
+    "apiSuccess": true,
+    "apiMessage": "",
+    "shapeFound": true,
+    "fields": [
+      "time",
+      "open",
+      "close",
+      "high",
+      "low",
+      "vol",
+      "amount",
+      "realOpen",
+      "realClose",
+      "realHigh",
+      "realLow"
+    ],
+    "candleCount": 1000,
+    "firstCandle": {
+      "time": 1796529086,
+      "timeUTC": "2026-12-06T03:51:26.000Z",
+      "open": 827.19,
+      "close": 827.19
+    },
+    "lastCandle": {
+      "time": 1796530085,
+      "timeUTC": "2026-12-06T04:08:05.000Z",
+      "open": 826.76,
+      "high": 827.11,
+      "low": 826.76,
+      "close": 827.11
+    },
+    "error": null,
+    "bodyPreview": null,
+    "anchorTime": 1796530085,
+    "anchorUTC": "2026-12-06T04:08:05.000Z"
+  },
+  "historyProbes": [
+    {
+      "label": "recent-end-only-6h",
+      "requestedOffsetHours": 6,
+      "targetEnd": 1796508485,
+      "targetEndUTC": "2026-12-05T22:08:05.000Z",
+      "rangeStart": null,
+      "rangeStartUTC": null,
+      "urlPath": "/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent",
+      "credentialsMode": "omit",
+      "httpStatus": 200,
+      "httpOk": true,
+      "durationMs": 501,
+      "apiCode": 0,
+      "apiSuccess": true,
+      "apiMessage": "",
+      "shapeFound": true,
+      "fields": [
+        "time",
+        "open",
+        "close",
+        "high",
+        "low",
+        "vol",
+        "amount",
+        "realOpen",
+        "realClose",
+        "realHigh",
+        "realLow"
+      ],
+      "candleCount": 0,
+      "firstCandle": null,
+      "lastCandle": null,
+      "error": null,
+      "bodyPreview": null
+    },
+    {
+      "label": "recent-start-end-6h",
+      "requestedOffsetHours": 6,
+      "targetEnd": 1796508485,
+      "targetEndUTC": "2026-12-05T22:08:05.000Z",
+      "rangeStart": 1796508466,
+      "rangeStartUTC": "2026-12-05T22:07:46.000Z",
+      "urlPath": "/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent",
+      "credentialsMode": "omit",
+      "httpStatus": 200,
+      "httpOk": true,
+      "durationMs": 726,
+      "apiCode": 0,
+      "apiSuccess": true,
+      "apiMessage": "",
+      "shapeFound": true,
+      "fields": [
+        "time",
+        "open",
+        "close",
+        "high",
+        "low",
+        "vol",
+        "amount",
+        "realOpen",
+        "realClose",
+        "realHigh",
+        "realLow"
+      ],
+      "candleCount": 0,
+      "firstCandle": null,
+      "lastCandle": null,
+      "error": null,
+      "bodyPreview": null
+    },
+    {
+      "label": "standard-start-end-6h",
+      "requestedOffsetHours": 6,
+      "targetEnd": 1796508485,
+      "targetEndUTC": "2026-12-05T22:08:05.000Z",
+      "rangeStart": 1796508466,
+      "rangeStartUTC": "2026-12-05T22:07:46.000Z",
+      "urlPath": "/api/platform/futures/api/v1/contract/kline/ZEC_USDT",
+      "credentialsMode": "omit",
+      "httpStatus": 200,
+      "httpOk": true,
+      "durationMs": 437,
+      "apiCode": 0,
+      "apiSuccess": true,
+      "apiMessage": "",
+      "shapeFound": true,
+      "fields": [
+        "time",
+        "open",
+        "close",
+        "high",
+        "low",
+        "vol",
+        "amount",
+        "realOpen",
+        "realClose",
+        "realHigh",
+        "realLow"
+      ],
+      "candleCount": 0,
+      "firstCandle": null,
+      "lastCandle": null,
+      "error": null,
+      "bodyPreview": null
+    },
+    {
+      "label": "recent-end-only-24h",
+      "requestedOffsetHours": 24,
+      "targetEnd": 1796443685,
+      "targetEndUTC": "2026-12-05T04:08:05.000Z",
+      "rangeStart": null,
+      "rangeStartUTC": null,
+      "urlPath": "/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent",
+      "credentialsMode": "omit",
+      "httpStatus": 200,
+      "httpOk": true,
+      "durationMs": 865,
+      "apiCode": 0,
+      "apiSuccess": true,
+      "apiMessage": "",
+      "shapeFound": true,
+      "fields": [
+        "time",
+        "open",
+        "close",
+        "high",
+        "low",
+        "vol",
+        "amount",
+        "realOpen",
+        "realClose",
+        "realHigh",
+        "realLow"
+      ],
+      "candleCount": 0,
+      "firstCandle": null,
+      "lastCandle": null,
+      "error": null,
+      "bodyPreview": null
+    },
+    {
+      "label": "recent-start-end-24h",
+      "requestedOffsetHours": 24,
+      "targetEnd": 1796443685,
+      "targetEndUTC": "2026-12-05T04:08:05.000Z",
+      "rangeStart": 1796443666,
+      "rangeStartUTC": "2026-12-05T04:07:46.000Z",
+      "urlPath": "/api/platform/futures/api/v1/contract/kline/ZEC_USDT/recent",
+      "credentialsMode": "omit",
+      "httpStatus": 200,
+      "httpOk": true,
+      "durationMs": 460,
+      "apiCode": 0,
+      "apiSuccess": true,
+      "apiMessage": "",
+      "shapeFound": true,
+      "fields": [
+        "time",
+        "open",
+        "close",
+        "high",
+        "low",
+        "vol",
+        "amount",
+        "realOpen",
+        "realClose",
+        "realHigh",
+        "realLow"
+      ],
+      "candleCount": 0,
+      "firstCandle": null,
+      "lastCandle": null,
+      "error": null,
+      "bodyPreview": null
+    },
+    {
+      "label": "standard-start-end-24h",
+      "requestedOffsetHours": 24,
+      "targetEnd": 1796443685,
+      "targetEndUTC": "2026-12-05T04:08:05.000Z",
+      "rangeStart": 1796443666,
+      "rangeStartUTC": "2026-12-05T04:07:46.000Z",
+      "urlPath": "/api/platform/futures/api/v1/contract/kline/ZEC_USDT",
+      "credentialsMode": "omit",
+      "httpStatus": 200,
+      "httpOk": true,
+      "durationMs": 449,
+      "apiCode": 0,
+      "apiSuccess": true,
+      "apiMessage": "",
+      "shapeFound": true,
+      "fields": [
+        "time",
+        "open",
+        "close",
+        "high",
+        "low",
+        "vol",
+        "amount",
+        "realOpen",
+        "realClose",
+        "realHigh",
+        "realLow"
+      ],
+      "candleCount": 0,
+      "firstCandle": null,
+      "lastCandle": null,
+      "error": null,
+      "bodyPreview": null
+    }
+  ],
+  "ohlcAnalysis": {
+    "candleCount": 2000,
+    "duplicateTimestamps": 0,
+    "missingSecondGaps": 0,
+    "adjacentComparisons": 1999,
+    "openMatchesPreviousClose": 1999,
+    "openMatchesRealOpen": 917,
+    "realOpenMatchesPreviousClose": 917,
+    "highMatchesAdjustedRule": 1999,
+    "highComparableBars": 1999,
+    "lowMatchesAdjustedRule": 1999,
+    "lowComparableBars": 1999,
+    "closeMatchesRealClose": 1999,
+    "zeroVolumeBars": 848,
+    "positiveVolumeBars": 1152,
+    "samples": [
+      {
+        "time": 1796528087,
+        "timeUTC": "2026-12-06T03:34:47.000Z",
+        "previousClose": 826.39,
+        "standard": {
+          "open": 826.39,
+          "high": 826.4,
+          "low": 826.39,
+          "close": 826.4
+        },
+        "real": {
+          "open": 826.4,
+          "high": 826.4,
+          "low": 826.4,
+          "close": 826.4
+        },
+        "volume": 10
+      },
+      {
+        "time": 1796528091,
+        "timeUTC": "2026-12-06T03:34:51.000Z",
+        "previousClose": 826.4,
+        "standard": {
+          "open": 826.4,
+          "high": 826.4,
+          "low": 825.94,
+          "close": 825.94
+        },
+        "real": {
+          "open": 826.11,
+          "high": 826.11,
+          "low": 825.94,
+          "close": 825.94
+        },
+        "volume": 840
+      },
+      {
+        "time": 1796528092,
+        "timeUTC": "2026-12-06T03:34:52.000Z",
+        "previousClose": 825.94,
+        "standard": {
+          "open": 825.94,
+          "high": 826.21,
+          "low": 825.94,
+          "close": 826.21
+        },
+        "real": {
+          "open": 826.21,
+          "high": 826.21,
+          "low": 826.21,
+          "close": 826.21
+        },
+        "volume": 846
+      },
+      {
+        "time": 1796528094,
+        "timeUTC": "2026-12-06T03:34:54.000Z",
+        "previousClose": 826.21,
+        "standard": {
+          "open": 826.21,
+          "high": 826.21,
+          "low": 825.9,
+          "close": 825.9
+        },
+        "real": {
+          "open": 825.9,
+          "high": 825.9,
+          "low": 825.9,
+          "close": 825.9
+        },
+        "volume": 47
+      },
+      {
+        "time": 1796528095,
+        "timeUTC": "2026-12-06T03:34:55.000Z",
+        "previousClose": 825.9,
+        "standard": {
+          "open": 825.9,
+          "high": 826.33,
+          "low": 825.9,
+          "close": 826.33
+        },
+        "real": {
+          "open": 826.33,
+          "high": 826.33,
+          "low": 826.33,
+          "close": 826.33
+        },
+        "volume": 47
+      },
+      {
+        "time": 1796528098,
+        "timeUTC": "2026-12-06T03:34:58.000Z",
+        "previousClose": 826.33,
+        "standard": {
+          "open": 826.33,
+          "high": 826.33,
+          "low": 826.25,
+          "close": 826.25
+        },
+        "real": {
+          "open": 826.25,
+          "high": 826.25,
+          "low": 826.25,
+          "close": 826.25
+        },
+        "volume": 593
+      },
+      {
+        "time": 1796528099,
+        "timeUTC": "2026-12-06T03:34:59.000Z",
+        "previousClose": 826.25,
+        "standard": {
+          "open": 826.25,
+          "high": 826.25,
+          "low": 826.22,
+          "close": 826.22
+        },
+        "real": {
+          "open": 826.22,
+          "high": 826.22,
+          "low": 826.22,
+          "close": 826.22
+        },
+        "volume": 25
+      },
+      {
+        "time": 1796528100,
+        "timeUTC": "2026-12-06T03:35:00.000Z",
+        "previousClose": 826.22,
+        "standard": {
+          "open": 826.22,
+          "high": 826.22,
+          "low": 825.9,
+          "close": 825.9
+        },
+        "real": {
+          "open": 825.9,
+          "high": 825.9,
+          "low": 825.9,
+          "close": 825.9
+        },
+        "volume": 47
+      },
+      {
+        "time": 1796528102,
+        "timeUTC": "2026-12-06T03:35:02.000Z",
+        "previousClose": 825.9,
+        "standard": {
+          "open": 825.9,
+          "high": 825.9,
+          "low": 825.83,
+          "close": 825.83
+        },
+        "real": {
+          "open": 825.83,
+          "high": 825.83,
+          "low": 825.83,
+          "close": 825.83
+        },
+        "volume": 41
+      },
+      {
+        "time": 1796528103,
+        "timeUTC": "2026-12-06T03:35:03.000Z",
+        "previousClose": 825.83,
+        "standard": {
+          "open": 825.83,
+          "high": 825.83,
+          "low": 825.47,
+          "close": 825.47
+        },
+        "real": {
+          "open": 825.47,
+          "high": 825.47,
+          "low": 825.47,
+          "close": 825.47
+        },
+        "volume": 57
+      },
+      {
+        "time": 1796528105,
+        "timeUTC": "2026-12-06T03:35:05.000Z",
+        "previousClose": 825.47,
+        "standard": {
+          "open": 825.47,
+          "high": 825.47,
+          "low": 824.94,
+          "close": 824.94
+        },
+        "real": {
+          "open": 825.32,
+          "high": 825.32,
+          "low": 824.94,
+          "close": 824.94
+        },
+        "volume": 10382
+      },
+      {
+        "time": 1796528106,
+        "timeUTC": "2026-12-06T03:35:06.000Z",
+        "previousClose": 824.94,
+        "standard": {
+          "open": 824.94,
+          "high": 825.47,
+          "low": 824.94,
+          "close": 825.47
+        },
+        "real": {
+          "open": 825.2,
+          "high": 825.47,
+          "low": 825.2,
+          "close": 825.47
+        },
+        "volume": 611
+      },
+      {
+        "time": 1796528107,
+        "timeUTC": "2026-12-06T03:35:07.000Z",
+        "previousClose": 825.47,
+        "standard": {
+          "open": 825.47,
+          "high": 825.72,
+          "low": 825.47,
+          "close": 825.72
+        },
+        "real": {
+          "open": 825.52,
+          "high": 825.72,
+          "low": 825.52,
+          "close": 825.72
+        },
+        "volume": 866
+      },
+      {
+        "time": 1796528108,
+        "timeUTC": "2026-12-06T03:35:08.000Z",
+        "previousClose": 825.72,
+        "standard": {
+          "open": 825.72,
+          "high": 825.73,
+          "low": 825.19,
+          "close": 825.2
+        },
+        "real": {
+          "open": 825.54,
+          "high": 825.73,
+          "low": 825.19,
+          "close": 825.2
+        },
+        "volume": 7573
+      },
+      {
+        "time": 1796528111,
+        "timeUTC": "2026-12-06T03:35:11.000Z",
+        "previousClose": 825.2,
+        "standard": {
+          "open": 825.2,
+          "high": 825.44,
+          "low": 825.2,
+          "close": 825.44
+        },
+        "real": {
+          "open": 825.44,
+          "high": 825.44,
+          "low": 825.44,
+          "close": 825.44
+        },
+        "volume": 41
+      }
+    ],
+    "newestCandles": [
+      {
+        "time": 1796530081,
+        "timeUTC": "2026-12-06T04:08:01.000Z",
+        "open": 827.19,
+        "high": 827.19,
+        "low": 826.76,
+        "close": 826.76,
+        "vol": 47,
+        "realOpen": 826.76,
+        "realHigh": 826.76,
+        "realLow": 826.76,
+        "realClose": 826.76
+      },
+      {
+        "time": 1796530082,
+        "timeUTC": "2026-12-06T04:08:02.000Z",
+        "open": 826.76,
+        "high": 826.76,
+        "low": 826.76,
+        "close": 826.76,
+        "vol": 69,
+        "realOpen": 826.76,
+        "realHigh": 826.76,
+        "realLow": 826.76,
+        "realClose": 826.76
+      },
+      {
+        "time": 1796530083,
+        "timeUTC": "2026-12-06T04:08:03.000Z",
+        "open": 826.76,
+        "high": 826.76,
+        "low": 826.76,
+        "close": 826.76,
+        "vol": 0,
+        "realOpen": 826.76,
+        "realHigh": 826.76,
+        "realLow": 826.76,
+        "realClose": 826.76
+      },
+      {
+        "time": 1796530084,
+        "timeUTC": "2026-12-06T04:08:04.000Z",
+        "open": 826.76,
+        "high": 826.76,
+        "low": 826.76,
+        "close": 826.76,
+        "vol": 0,
+        "realOpen": 826.76,
+        "realHigh": 826.76,
+        "realLow": 826.76,
+        "realClose": 826.76
+      },
+      {
+        "time": 1796530085,
+        "timeUTC": "2026-12-06T04:08:05.000Z",
+        "open": 826.76,
+        "high": 827.11,
+        "low": 826.76,
+        "close": 827.11,
+        "vol": 63,
+        "realOpen": 827.11,
+        "realHigh": 827.11,
+        "realLow": 827.11,
+        "realClose": 827.11
+      }
+    ]
+  },
+  "liveTest": {
+    "startedAt": "2026-12-06T04:08:12.189Z",
+    "configuredPolls": 24,
+    "completedPolls": 24,
+    "pauseAfterResponseMs": 100,
+    "newCandleCount": 15,
+    "sameCandleUpdateCount": 1,
+    "sameCandleUnchangedCount": 7,
+    "errors": 0,
+    "latencies": [
+      473,
+      433,
+      481,
+      466,
+      447,
+      480,
+      463,
+      474,
+      467,
+      455,
+      439,
+      1447,
+      465,
+      470,
+      434,
+      454,
+      421,
+      451,
+      483,
+      500,
+      498,
+      517,
+      518,
+      487
+    ],
+    "candleLags": [
+      2662,
+      2211,
+      1794,
+      2362,
+      1926,
+      2510,
+      2092,
+      1701,
+      2277,
+      1848,
+      2397,
+      2957,
+      2544,
+      2142,
+      1720,
+      2279,
+      1841,
+      2406,
+      2009,
+      2623,
+      2226,
+      1869,
+      2513,
+      2123
+    ],
+    "samples": [
+      {
+        "sample": 1,
+        "capturedAt": "2026-12-06T04:08:12.662Z",
+        "httpStatus": 200,
+        "durationMs": 473,
+        "changeType": "first",
+        "candle": {
+          "time": 1796530090,
+          "timeUTC": "2026-12-06T04:08:10.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2662
+      },
+      {
+        "sample": 2,
+        "capturedAt": "2026-12-06T04:08:13.211Z",
+        "httpStatus": 200,
+        "durationMs": 433,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530091,
+          "timeUTC": "2026-12-06T04:08:11.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2211
+      },
+      {
+        "sample": 3,
+        "capturedAt": "2026-12-06T04:08:13.794Z",
+        "httpStatus": 200,
+        "durationMs": 481,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530092,
+          "timeUTC": "2026-12-06T04:08:12.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 1794
+      },
+      {
+        "sample": 4,
+        "capturedAt": "2026-12-06T04:08:14.362Z",
+        "httpStatus": 200,
+        "durationMs": 466,
+        "changeType": "same-candle-unchanged",
+        "candle": {
+          "time": 1796530092,
+          "timeUTC": "2026-12-06T04:08:12.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2362
+      },
+      {
+        "sample": 5,
+        "capturedAt": "2026-12-06T04:08:14.926Z",
+        "httpStatus": 200,
+        "durationMs": 447,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530093,
+          "timeUTC": "2026-12-06T04:08:13.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 1926
+      },
+      {
+        "sample": 6,
+        "capturedAt": "2026-12-06T04:08:15.510Z",
+        "httpStatus": 200,
+        "durationMs": 480,
+        "changeType": "same-candle-unchanged",
+        "candle": {
+          "time": 1796530093,
+          "timeUTC": "2026-12-06T04:08:13.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2510
+      },
+      {
+        "sample": 7,
+        "capturedAt": "2026-12-06T04:08:16.092Z",
+        "httpStatus": 200,
+        "durationMs": 463,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530094,
+          "timeUTC": "2026-12-06T04:08:14.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2092
+      },
+      {
+        "sample": 8,
+        "capturedAt": "2026-12-06T04:08:16.701Z",
+        "httpStatus": 200,
+        "durationMs": 474,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530095,
+          "timeUTC": "2026-12-06T04:08:15.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 1701
+      },
+      {
+        "sample": 9,
+        "capturedAt": "2026-12-06T04:08:17.277Z",
+        "httpStatus": 200,
+        "durationMs": 467,
+        "changeType": "same-candle-unchanged",
+        "candle": {
+          "time": 1796530095,
+          "timeUTC": "2026-12-06T04:08:15.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2277
+      },
+      {
+        "sample": 10,
+        "capturedAt": "2026-12-06T04:08:17.848Z",
+        "httpStatus": 200,
+        "durationMs": 455,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530096,
+          "timeUTC": "2026-12-06T04:08:16.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 1848
+      },
+      {
+        "sample": 11,
+        "capturedAt": "2026-12-06T04:08:18.397Z",
+        "httpStatus": 200,
+        "durationMs": 439,
+        "changeType": "same-candle-unchanged",
+        "candle": {
+          "time": 1796530096,
+          "timeUTC": "2026-12-06T04:08:16.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2397
+      },
+      {
+        "sample": 12,
+        "capturedAt": "2026-12-06T04:08:19.957Z",
+        "httpStatus": 200,
+        "durationMs": 1447,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530097,
+          "timeUTC": "2026-12-06T04:08:17.000Z",
+          "open": 827.21,
+          "high": 827.21,
+          "low": 827.21,
+          "close": 827.21,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2957
+      },
+      {
+        "sample": 13,
+        "capturedAt": "2026-12-06T04:08:20.544Z",
+        "httpStatus": 200,
+        "durationMs": 465,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530098,
+          "timeUTC": "2026-12-06T04:08:18.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2544
+      },
+      {
+        "sample": 14,
+        "capturedAt": "2026-12-06T04:08:21.142Z",
+        "httpStatus": 200,
+        "durationMs": 470,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530099,
+          "timeUTC": "2026-12-06T04:08:19.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2142
+      },
+      {
+        "sample": 15,
+        "capturedAt": "2026-12-06T04:08:21.720Z",
+        "httpStatus": 200,
+        "durationMs": 434,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530100,
+          "timeUTC": "2026-12-06T04:08:20.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 1720
+      },
+      {
+        "sample": 16,
+        "capturedAt": "2026-12-06T04:08:22.279Z",
+        "httpStatus": 200,
+        "durationMs": 454,
+        "changeType": "same-candle-unchanged",
+        "candle": {
+          "time": 1796530100,
+          "timeUTC": "2026-12-06T04:08:20.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2279
+      },
+      {
+        "sample": 17,
+        "capturedAt": "2026-12-06T04:08:22.841Z",
+        "httpStatus": 200,
+        "durationMs": 421,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530101,
+          "timeUTC": "2026-12-06T04:08:21.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 1841
+      },
+      {
+        "sample": 18,
+        "capturedAt": "2026-12-06T04:08:23.406Z",
+        "httpStatus": 200,
+        "durationMs": 451,
+        "changeType": "same-candle-unchanged",
+        "candle": {
+          "time": 1796530101,
+          "timeUTC": "2026-12-06T04:08:21.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2406
+      },
+      {
+        "sample": 19,
+        "capturedAt": "2026-12-06T04:08:24.009Z",
+        "httpStatus": 200,
+        "durationMs": 483,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530102,
+          "timeUTC": "2026-12-06T04:08:22.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2009
+      },
+      {
+        "sample": 20,
+        "capturedAt": "2026-12-06T04:08:24.623Z",
+        "httpStatus": 200,
+        "durationMs": 500,
+        "changeType": "same-candle-unchanged",
+        "candle": {
+          "time": 1796530102,
+          "timeUTC": "2026-12-06T04:08:22.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2623
+      },
+      {
+        "sample": 21,
+        "capturedAt": "2026-12-06T04:08:25.226Z",
+        "httpStatus": 200,
+        "durationMs": 498,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530103,
+          "timeUTC": "2026-12-06T04:08:23.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 2226
+      },
+      {
+        "sample": 22,
+        "capturedAt": "2026-12-06T04:08:25.869Z",
+        "httpStatus": 200,
+        "durationMs": 517,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530104,
+          "timeUTC": "2026-12-06T04:08:24.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0
+        },
+        "approximateCandleLagMs": 1869
+      },
+      {
+        "sample": 23,
+        "capturedAt": "2026-12-06T04:08:26.514Z",
+        "httpStatus": 200,
+        "durationMs": 518,
+        "changeType": "same-candle-update",
+        "candle": {
+          "time": 1796530104,
+          "timeUTC": "2026-12-06T04:08:24.000Z",
+          "open": 827.35,
+          "high": 827.35,
+          "low": 826.85,
+          "close": 826.85,
+          "vol": 292
+        },
+        "approximateCandleLagMs": 2513
+      },
+      {
+        "sample": 24,
+        "capturedAt": "2026-12-06T04:08:27.123Z",
+        "httpStatus": 200,
+        "durationMs": 487,
+        "changeType": "new-candle",
+        "candle": {
+          "time": 1796530105,
+          "timeUTC": "2026-12-06T04:08:25.000Z",
+          "open": 826.85,
+          "high": 826.85,
+          "low": 826.76,
+          "close": 826.76,
+          "vol": 47
+        },
+        "approximateCandleLagMs": 2123
+      }
+    ],
+    "events": [
+      {
+        "type": "new-candle",
+        "previousTime": 1796530090,
+        "currentTime": 1796530091,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530091,
+        "currentTime": 1796530092,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530092,
+        "currentTime": 1796530093,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530093,
+        "currentTime": 1796530094,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530094,
+        "currentTime": 1796530095,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530095,
+        "currentTime": 1796530096,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530096,
+        "currentTime": 1796530097,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530097,
+        "currentTime": 1796530098,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530098,
+        "currentTime": 1796530099,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530099,
+        "currentTime": 1796530100,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530100,
+        "currentTime": 1796530101,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530101,
+        "currentTime": 1796530102,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530102,
+        "currentTime": 1796530103,
+        "gapSeconds": 1
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530103,
+        "currentTime": 1796530104,
+        "gapSeconds": 1
+      },
+      {
+        "type": "same-candle-update",
+        "candleTime": 1796530104,
+        "candleTimeUTC": "2026-12-06T04:08:24.000Z",
+        "previous": {
+          "time": 1796530104,
+          "open": 827.35,
+          "high": 827.35,
+          "low": 827.35,
+          "close": 827.35,
+          "vol": 0,
+          "amount": 0,
+          "realOpen": 827.35,
+          "realHigh": 827.35,
+          "realLow": 827.35,
+          "realClose": 827.35
+        },
+        "current": {
+          "time": 1796530104,
+          "open": 827.35,
+          "high": 827.35,
+          "low": 826.85,
+          "close": 826.85,
+          "vol": 292,
+          "amount": 2414.402,
+          "realOpen": 826.85,
+          "realHigh": 826.85,
+          "realLow": 826.85,
+          "realClose": 826.85
+        }
+      },
+      {
+        "type": "new-candle",
+        "previousTime": 1796530104,
+        "currentTime": 1796530105,
+        "gapSeconds": 1
+      }
+    ],
+    "finishedAt": "2026-12-06T04:08:27.260Z",
+    "latency": {
+      "count": 24,
+      "minMs": 421,
+      "medianMs": 468.5,
+      "p90Ms": 500,
+      "maxMs": 1447
+    },
+    "medianCandleLagMs": 2218.5
+  },
+  "errors": [],
+  "status": "completed",
+  "ohlcPageTwo": {
+    "httpStatus": 200,
+    "httpOk": true,
+    "durationMs": 528,
+    "apiCode": 0,
+    "apiSuccess": true,
+    "apiMessage": "",
+    "shapeFound": true,
+    "fields": [
+      "time",
+      "open",
+      "close",
+      "high",
+      "low",
+      "vol",
+      "amount",
+      "realOpen",
+      "realClose",
+      "realHigh",
+      "realLow"
+    ],
+    "candleCount": 1000,
+    "firstCandle": {
+      "time": 1796528086,
+      "timeUTC": "2026-12-06T03:34:46.000Z",
+      "open": 826.39,
+      "close": 826.39
+    },
+    "lastCandle": {
+      "time": 1796529085,
+      "timeUTC": "2026-12-06T03:51:25.000Z",
+      "open": 827.04,
+      "high": 827.19,
+      "low": 827.04,
+      "close": 827.19
+    },
+    "error": null,
+    "bodyPreview": null
+  },
+  "durationMs": 21026,
+  "finalChartResources": []
+}
