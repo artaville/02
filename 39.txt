@@ -1,0 +1,2146 @@
+{
+  "reportName": "VELA_ENHANCER_DIAGNOSTIC_REPORT",
+  "version": "1.11",
+  "generatedAt": "2026-12-13T15:53:07.186Z",
+  "extension": {
+    "settings": {
+      "secondsEnabled": true,
+      "chartCountdownEnabled": true,
+      "floatingTimerEnabled": true,
+      "activeTimeframe": "20S",
+      "floatingTimerSize": 95,
+      "dataSource": "mexc",
+      "continuousOpen": true
+    },
+    "activeTab": {
+      "url": "https://vela.luxalgo.com/chart/uakinrtq1fgjq8wojvenhvk7",
+      "title": "BTCUSDT.P 47,768.0 · Vela by LuxAlgo"
+    },
+    "connected": true
+  },
+  "page": {
+    "version": "1.11",
+    "generatedAt": "2026-12-13T15:53:07.176Z",
+    "settings": {
+      "secondsEnabled": true,
+      "chartCountdownEnabled": true,
+      "floatingTimerEnabled": true,
+      "activeTimeframe": "20S",
+      "dataSource": "mexc",
+      "continuousOpen": true
+    },
+    "snapshot": {
+      "workspaceFound": true,
+      "active": {
+        "symbol": "mexc_continuous:BTCUSDT.P",
+        "timeframe": "20S",
+        "requestedTimeframe": "20S"
+      },
+      "market": {
+        "symbol": "mexc_continuous:BTCUSDT.P",
+        "provider": "mexc_continuous",
+        "timeframe": "20S",
+        "offline": false
+      },
+      "providerRegistered": true,
+      "secondsEnabled": true,
+      "chartTimer": {
+        "supported": true,
+        "enabled": true,
+        "desired": true
+      }
+    },
+    "seconds": {
+      "enabled": true,
+      "registered": true,
+      "providerName": "mexc_continuous",
+      "registeredProviderIds": [
+        "mexc",
+        "mexc_continuous",
+        "binance_perpetual"
+      ],
+      "generation": 1,
+      "transitioning": false,
+      "currentPair": "BTCUSDT",
+      "currentSymbol": "mexc_continuous:BTCUSDT.P",
+      "timeframe": "20S",
+      "dataSource": "mexc",
+      "continuousOpen": true,
+      "mexc": {
+        "provider": "MEXC Futures Perpetual",
+        "historyLimits": {
+          "rawInterval": "1S",
+          "maxRawBarsPerRequest": 15000,
+          "restPageLimit": 1000,
+          "maxPages": 15
+        },
+        "websocket": {
+          "state": "connected",
+          "symbol": "BTC_USDT",
+          "reconnects": 1,
+          "lastMessageAt": 1797177123740
+        },
+        "stats": {
+          "historyRequests": 3,
+          "historyBars": 30056,
+          "cacheHits": 0,
+          "liveBars": 107,
+          "liveReconnects": 0,
+          "errors": [],
+          "lastBarAt": "2026-12-13T15:53:07.107Z",
+          "lastServerOffset": -1345
+        },
+        "activeSubscriptions": [
+          {
+            "symbol": "BTC_USDT",
+            "timeframe": "20S",
+            "currentBucket": 1797177180000,
+            "liveRawBars": 6
+          }
+        ]
+      },
+      "binance": {
+        "provider": "Binance USDⓈ-M Perpetual",
+        "historyLimits": {
+          "rawInterval": "1S",
+          "maxRawBarsPerRequest": 150000,
+          "pageLimit": 1500,
+          "pageConcurrency": 16,
+          "cacheCapacityPerPair": 160000
+        },
+        "counters": {
+          "exchangeInfoRequests": 0,
+          "historyRequests": 0,
+          "historyBars": 0,
+          "cacheHits": 0,
+          "cacheMisses": 0,
+          "pagesFetched": 0,
+          "barsFetched": 0,
+          "cacheEvictions": 0,
+          "websocketConnections": 0,
+          "websocketMessages": 0,
+          "websocketReconnects": 0,
+          "pollingFallbacks": 0
+        },
+        "cache": [],
+        "requests": [],
+        "history": [],
+        "live": [],
+        "errors": []
+      },
+      "originalMarket": {
+        "symbol": "binance:BTCUSDT",
+        "timeframe": "5",
+        "bars": 5000,
+        "provider": "binance"
+      },
+      "serverOffsetMs": -1345,
+      "serverClock": {
+        "source": "MEXC Futures /api/v1/contract/ping",
+        "method": "request-midpoint",
+        "selectedRoundTripMs": 494,
+        "selectedOffsetMs": -1345,
+        "serverTime": 1797177183101,
+        "syncedAt": "2026-12-13T15:53:04.695Z"
+      },
+      "autoSwitchCount": 0,
+      "cache": {
+        "hits": 0,
+        "misses": 0,
+        "pagesFetched": 0,
+        "barsFetched": 0,
+        "evictions": 0,
+        "pairs": []
+      },
+      "currentMarket": {
+        "symbol": "mexc_continuous:BTCUSDT.P",
+        "timeframe": "20S",
+        "bars": 5000,
+        "provider": "mexc_continuous"
+      },
+      "requests": [],
+      "history": [
+        {
+          "at": "2026-12-13T15:52:02.306Z",
+          "source": "MEXC",
+          "provider": "mexc_continuous",
+          "pair": "BTCUSDT",
+          "timeframe": "20S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "outputBars": 751,
+          "firstTime": 1797162100000,
+          "lastTime": 1797177100000,
+          "generation": 1
+        }
+      ],
+      "live": [
+        {
+          "source": "MEXC",
+          "provider": "mexc_continuous",
+          "pair": "BTCUSDT",
+          "timeframe": "20S",
+          "generation": 1,
+          "opened": true,
+          "messages": 110,
+          "updates": 110,
+          "errors": [],
+          "lastMessageAt": 1797177187108
+        }
+      ],
+      "chartEvents": [
+        {
+          "at": "2026-12-13T15:51:55.433Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1533,
+            "roundTripMs": 965
+          }
+        },
+        {
+          "at": "2026-12-13T15:52:02.310Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "timeframe": "20S",
+            "bars": 751
+          }
+        },
+        {
+          "at": "2026-12-13T15:52:02.386Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "timeframe": "20S"
+          }
+        },
+        {
+          "at": "2026-12-13T15:52:02.628Z",
+          "event": "provider-switch-confirmed",
+          "payload": {
+            "source": "mexc",
+            "provider": "mexc_continuous",
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "timeframe": "20S",
+            "generation": 1,
+            "confirmed": true,
+            "bars": 751,
+            "marketCapacityBars": 5000,
+            "stableSamples": 2,
+            "loadEndSeen": true,
+            "confirmedAt": "2026-12-13T15:52:02.627Z"
+          }
+        },
+        {
+          "at": "2026-12-13T15:52:34.786Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1404,
+            "roundTripMs": 586
+          }
+        },
+        {
+          "at": "2026-12-13T15:53:04.695Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1345,
+            "roundTripMs": 494
+          }
+        }
+      ],
+      "loadTimings": {
+        "samples": [],
+        "count": 0,
+        "averageMs": null,
+        "minMs": null,
+        "maxMs": null,
+        "pending": []
+      },
+      "errors": []
+    },
+    "chartTimer": {
+      "desired": true,
+      "supported": true,
+      "applied": true,
+      "renderer": "native",
+      "clockSource": "Vela native renderer; countdown enabled through renderer.set and no public clock-offset setter is exposed",
+      "attempts": 12,
+      "lastAppliedAt": "2026-12-13T15:53:05.838Z",
+      "errors": []
+    },
+    "diagnostics": [
+      {
+        "at": "2026-12-13T15:51:48.371Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "INITIALIZE_SETTINGS",
+          "payload": {
+            "settings": {
+              "secondsEnabled": true,
+              "chartCountdownEnabled": true,
+              "floatingTimerEnabled": true,
+              "activeTimeframe": "20S",
+              "floatingTimerSize": 95,
+              "dataSource": "mexc",
+              "continuousOpen": true
+            }
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:52.558Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:52.558Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:52.559Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:52.559Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:57.856Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexc_continuous",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.387Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1533.5,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.440Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.440Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.582Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.582Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.584Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.584Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.628Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.628Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.628Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1533.5,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.172Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.172Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.179Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_CONTINUOUS_OPEN",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.179Z",
+        "type": "CONTINUOUS_OPEN_CHANGED",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "continuousOpen": true,
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.184Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.184Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.184Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.184Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.188Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_FLOATING_TIMER_STATE",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.196Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true,
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.198Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexc_continuous",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.205Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1533.5,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.205Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.205Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.205Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "provider": "mexc_continuous",
+            "source": "mexc",
+            "timeframe": "20S",
+            "loaded": true,
+            "loadConfirmed": true,
+            "reusedCurrentMarket": true,
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.235Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.676Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1533.5,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "20S",
+          "result": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "provider": "mexc_continuous",
+            "source": "mexc",
+            "timeframe": "20S",
+            "loaded": true,
+            "loadConfirmed": true,
+            "reusedCurrentMarket": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:34.786Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1404,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:04.695Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1345,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.814Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.814Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.824Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_CONTINUOUS_OPEN",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.824Z",
+        "type": "CONTINUOUS_OPEN_CHANGED",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "continuousOpen": true,
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.827Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.827Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.827Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.827Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.833Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_FLOATING_TIMER_STATE",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.837Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true,
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexc_continuous",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1345,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "provider": "mexc_continuous",
+            "source": "mexc",
+            "timeframe": "20S",
+            "loaded": true,
+            "loadConfirmed": true,
+            "reusedCurrentMarket": true,
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.841Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:07.176Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_REPORT",
+          "payload": {}
+        }
+      }
+    ],
+    "floatingTimer": {
+      "enabled": true,
+      "pair": "BTCUSDT",
+      "displaySymbol": "BTCUSDT.P",
+      "timeframe": "20S",
+      "durationMs": 20000,
+      "barOpenTime": 1797177180000,
+      "serverOffsetMs": -1345,
+      "clockMode": "bars",
+      "lastBarAt": "2026-12-13T15:53:07.110Z",
+      "display": "00:15",
+      "progressPercent": 29,
+      "urgentColor": false,
+      "sizePx": 95,
+      "heightPx": 63,
+      "clockSource": "MEXC Futures server time (request-midpoint)",
+      "aspectRatio": 1.51,
+      "position": {
+        "left": 1696,
+        "top": 263
+      },
+      "draggableSurface": "entire timer panel",
+      "dragCount": 0,
+      "lastDragAt": null,
+      "lastDragOrigin": null,
+      "toggleEvents": [
+        {
+          "at": "2026-12-13T15:51:48.332Z",
+          "enabled": true
+        }
+      ],
+      "errors": []
+    },
+    "bridge": {
+      "installed": true,
+      "generatedAt": "2026-12-13T15:53:07.185Z"
+    }
+  },
+  "pageError": null
+}
+
+گزارش دوم
+{
+  "reportName": "VELA_ENHANCER_DIAGNOSTIC_REPORT",
+  "version": "1.11",
+  "generatedAt": "2026-12-13T15:53:37.078Z",
+  "extension": {
+    "settings": {
+      "secondsEnabled": true,
+      "chartCountdownEnabled": true,
+      "floatingTimerEnabled": true,
+      "activeTimeframe": "20S",
+      "floatingTimerSize": 95,
+      "dataSource": "mexc",
+      "continuousOpen": true
+    },
+    "activeTab": {
+      "url": "https://vela.luxalgo.com/chart/uakinrtq1fgjq8wojvenhvk7",
+      "title": "BTCUSDT.P 47,762.2 · Vela by LuxAlgo"
+    },
+    "connected": true
+  },
+  "page": {
+    "version": "1.11",
+    "generatedAt": "2026-12-13T15:53:37.073Z",
+    "settings": {
+      "secondsEnabled": true,
+      "chartCountdownEnabled": true,
+      "floatingTimerEnabled": true,
+      "activeTimeframe": "20S",
+      "dataSource": "mexc",
+      "continuousOpen": true
+    },
+    "snapshot": {
+      "workspaceFound": true,
+      "active": {
+        "symbol": "mexc_continuous:BTCUSDT.P",
+        "timeframe": "20S",
+        "requestedTimeframe": "20S"
+      },
+      "market": {
+        "symbol": "mexc_continuous:BTCUSDT.P",
+        "provider": "mexc_continuous",
+        "timeframe": "20S",
+        "offline": false
+      },
+      "providerRegistered": true,
+      "secondsEnabled": true,
+      "chartTimer": {
+        "supported": true,
+        "enabled": true,
+        "desired": true
+      }
+    },
+    "seconds": {
+      "enabled": true,
+      "registered": true,
+      "providerName": "mexc_continuous",
+      "registeredProviderIds": [
+        "mexc",
+        "mexc_continuous",
+        "binance_perpetual"
+      ],
+      "generation": 1,
+      "transitioning": false,
+      "currentPair": "BTCUSDT",
+      "currentSymbol": "mexc_continuous:BTCUSDT.P",
+      "timeframe": "20S",
+      "dataSource": "mexc",
+      "continuousOpen": true,
+      "mexc": {
+        "provider": "MEXC Futures Perpetual",
+        "historyLimits": {
+          "rawInterval": "1S",
+          "maxRawBarsPerRequest": 15000,
+          "restPageLimit": 1000,
+          "maxPages": 15
+        },
+        "websocket": {
+          "state": "connected",
+          "symbol": "BTC_USDT",
+          "reconnects": 1,
+          "lastMessageAt": 1797177123740
+        },
+        "stats": {
+          "historyRequests": 3,
+          "historyBars": 30056,
+          "cacheHits": 0,
+          "liveBars": 153,
+          "liveReconnects": 0,
+          "errors": [],
+          "lastBarAt": "2026-12-13T15:53:36.319Z",
+          "lastServerOffset": -1345
+        },
+        "activeSubscriptions": [
+          {
+            "symbol": "BTC_USDT",
+            "timeframe": "20S",
+            "currentBucket": 1797177200000,
+            "liveRawBars": 15
+          }
+        ]
+      },
+      "binance": {
+        "provider": "Binance USDⓈ-M Perpetual",
+        "historyLimits": {
+          "rawInterval": "1S",
+          "maxRawBarsPerRequest": 150000,
+          "pageLimit": 1500,
+          "pageConcurrency": 16,
+          "cacheCapacityPerPair": 160000
+        },
+        "counters": {
+          "exchangeInfoRequests": 0,
+          "historyRequests": 0,
+          "historyBars": 0,
+          "cacheHits": 0,
+          "cacheMisses": 0,
+          "pagesFetched": 0,
+          "barsFetched": 0,
+          "cacheEvictions": 0,
+          "websocketConnections": 0,
+          "websocketMessages": 0,
+          "websocketReconnects": 0,
+          "pollingFallbacks": 0
+        },
+        "cache": [],
+        "requests": [],
+        "history": [],
+        "live": [],
+        "errors": []
+      },
+      "originalMarket": {
+        "symbol": "binance:BTCUSDT",
+        "timeframe": "5",
+        "bars": 5000,
+        "provider": "binance"
+      },
+      "serverOffsetMs": -1345,
+      "serverClock": {
+        "source": "MEXC Futures /api/v1/contract/ping",
+        "method": "request-midpoint",
+        "selectedRoundTripMs": 494,
+        "selectedOffsetMs": -1345,
+        "serverTime": 1797177183101,
+        "syncedAt": "2026-12-13T15:53:04.695Z"
+      },
+      "autoSwitchCount": 0,
+      "cache": {
+        "hits": 0,
+        "misses": 0,
+        "pagesFetched": 0,
+        "barsFetched": 0,
+        "evictions": 0,
+        "pairs": []
+      },
+      "currentMarket": {
+        "symbol": "mexc_continuous:BTCUSDT.P",
+        "timeframe": "20S",
+        "bars": 5000,
+        "provider": "mexc_continuous"
+      },
+      "requests": [],
+      "history": [
+        {
+          "at": "2026-12-13T15:52:02.306Z",
+          "source": "MEXC",
+          "provider": "mexc_continuous",
+          "pair": "BTCUSDT",
+          "timeframe": "20S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "outputBars": 751,
+          "firstTime": 1797162100000,
+          "lastTime": 1797177100000,
+          "generation": 1
+        }
+      ],
+      "live": [
+        {
+          "source": "MEXC",
+          "provider": "mexc_continuous",
+          "pair": "BTCUSDT",
+          "timeframe": "20S",
+          "generation": 1,
+          "opened": true,
+          "messages": 157,
+          "updates": 157,
+          "errors": [],
+          "lastMessageAt": 1797177216320
+        }
+      ],
+      "chartEvents": [
+        {
+          "at": "2026-12-13T15:51:55.433Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1533,
+            "roundTripMs": 965
+          }
+        },
+        {
+          "at": "2026-12-13T15:52:02.310Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "timeframe": "20S",
+            "bars": 751
+          }
+        },
+        {
+          "at": "2026-12-13T15:52:02.386Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "timeframe": "20S"
+          }
+        },
+        {
+          "at": "2026-12-13T15:52:02.628Z",
+          "event": "provider-switch-confirmed",
+          "payload": {
+            "source": "mexc",
+            "provider": "mexc_continuous",
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "timeframe": "20S",
+            "generation": 1,
+            "confirmed": true,
+            "bars": 751,
+            "marketCapacityBars": 5000,
+            "stableSamples": 2,
+            "loadEndSeen": true,
+            "confirmedAt": "2026-12-13T15:52:02.627Z"
+          }
+        },
+        {
+          "at": "2026-12-13T15:52:34.786Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1404,
+            "roundTripMs": 586
+          }
+        },
+        {
+          "at": "2026-12-13T15:53:04.695Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1345,
+            "roundTripMs": 494
+          }
+        }
+      ],
+      "loadTimings": {
+        "samples": [],
+        "count": 0,
+        "averageMs": null,
+        "minMs": null,
+        "maxMs": null,
+        "pending": []
+      },
+      "errors": []
+    },
+    "chartTimer": {
+      "desired": true,
+      "supported": true,
+      "applied": true,
+      "renderer": "native",
+      "clockSource": "Vela native renderer; countdown enabled through renderer.set and no public clock-offset setter is exposed",
+      "attempts": 14,
+      "lastAppliedAt": "2026-12-13T15:53:26.769Z",
+      "errors": []
+    },
+    "diagnostics": [
+      {
+        "at": "2026-12-13T15:51:48.371Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "INITIALIZE_SETTINGS",
+          "payload": {
+            "settings": {
+              "secondsEnabled": true,
+              "chartCountdownEnabled": true,
+              "floatingTimerEnabled": true,
+              "activeTimeframe": "20S",
+              "floatingTimerSize": 95,
+              "dataSource": "mexc",
+              "continuousOpen": true
+            }
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:52.558Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:52.558Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:52.559Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:52.559Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:51:57.856Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexc_continuous",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.387Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1533.5,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.440Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.440Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.582Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.582Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.584Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.584Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.628Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.628Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:02.628Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1533.5,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.172Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.172Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.179Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_CONTINUOUS_OPEN",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.179Z",
+        "type": "CONTINUOUS_OPEN_CHANGED",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "continuousOpen": true,
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.184Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.184Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.184Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.184Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.188Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_FLOATING_TIMER_STATE",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.196Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true,
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.198Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexc_continuous",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.205Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1533.5,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.205Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.205Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.205Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "provider": "mexc_continuous",
+            "source": "mexc",
+            "timeframe": "20S",
+            "loaded": true,
+            "loadConfirmed": true,
+            "reusedCurrentMarket": true,
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:04.235Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.676Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1533.5,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "TIMEFRAME_APPLIED",
+        "detail": {
+          "timeframe": "20S",
+          "result": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "provider": "mexc_continuous",
+            "source": "mexc",
+            "timeframe": "20S",
+            "loaded": true,
+            "loadConfirmed": true,
+            "reusedCurrentMarket": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:06.677Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:52:34.786Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1404,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:04.695Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1345,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.814Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.814Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.824Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_CONTINUOUS_OPEN",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.824Z",
+        "type": "CONTINUOUS_OPEN_CHANGED",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "continuousOpen": true,
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.827Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.827Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.827Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.827Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.833Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_FLOATING_TIMER_STATE",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.837Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true,
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexc_continuous",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1345,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.838Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "provider": "mexc_continuous",
+            "source": "mexc",
+            "timeframe": "20S",
+            "loaded": true,
+            "loadConfirmed": true,
+            "reusedCurrentMarket": true,
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:05.841Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:07.176Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_REPORT",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.736Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.736Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.741Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_CONTINUOUS_OPEN",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.741Z",
+        "type": "CONTINUOUS_OPEN_CHANGED",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "continuousOpen": true,
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.745Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.746Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.746Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.746Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.762Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_FLOATING_TIMER_STATE",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.766Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true,
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.767Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexc_continuous",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.768Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1345,
+            "clockMode": "bars",
+            "clockSource": "MEXC Futures server time (request-midpoint)",
+            "clockEndpoint": "MEXC Futures /api/v1/contract/ping",
+            "clockMethod": "request-midpoint"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.769Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.769Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.769Z",
+        "type": "SECONDS_TOGGLE",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "symbol": "mexc_continuous:BTCUSDT.P",
+            "provider": "mexc_continuous",
+            "source": "mexc",
+            "timeframe": "20S",
+            "loaded": true,
+            "loadConfirmed": true,
+            "reusedCurrentMarket": true,
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:26.776Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T15:53:37.073Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_REPORT",
+          "payload": {}
+        }
+      }
+    ],
+    "floatingTimer": {
+      "enabled": true,
+      "pair": "BTCUSDT",
+      "displaySymbol": "BTCUSDT.P",
+      "timeframe": "20S",
+      "durationMs": 20000,
+      "barOpenTime": 1797177200000,
+      "serverOffsetMs": -1345,
+      "clockMode": "bars",
+      "lastBarAt": "2026-12-13T15:53:36.322Z",
+      "display": "00:05",
+      "progressPercent": 79,
+      "urgentColor": false,
+      "sizePx": 95,
+      "heightPx": 63,
+      "clockSource": "MEXC Futures server time (request-midpoint)",
+      "aspectRatio": 1.51,
+      "position": {
+        "left": 1696,
+        "top": 263
+      },
+      "draggableSurface": "entire timer panel",
+      "dragCount": 0,
+      "lastDragAt": null,
+      "lastDragOrigin": null,
+      "toggleEvents": [
+        {
+          "at": "2026-12-13T15:51:48.332Z",
+          "enabled": true
+        }
+      ],
+      "errors": []
+    },
+    "bridge": {
+      "installed": true,
+      "generatedAt": "2026-12-13T15:53:37.076Z"
+    }
+  },
+  "pageError": null
+}
