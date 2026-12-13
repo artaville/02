@@ -1,0 +1,2259 @@
+{
+  "reportName": "VELA_ENHANCER_DIAGNOSTIC_REPORT",
+  "version": "1.9",
+  "generatedAt": "2026-12-13T14:52:06.414Z",
+  "extension": {
+    "settings": {
+      "secondsEnabled": true,
+      "chartCountdownEnabled": true,
+      "floatingTimerEnabled": false,
+      "activeTimeframe": "1S",
+      "floatingTimerSize": 128,
+      "dataSource": "mexc",
+      "continuousOpen": true
+    },
+    "activeTab": {
+      "url": "https://vela.luxalgo.com/chart/uakinrtq1fgjq8wojvenhvk7",
+      "title": "BTCUSDT.P 47,898.0 · Vela by LuxAlgo"
+    },
+    "connected": true
+  },
+  "page": {
+    "version": "1.9",
+    "generatedAt": "2026-12-13T14:52:06.405Z",
+    "settings": {
+      "secondsEnabled": false,
+      "chartCountdownEnabled": true,
+      "floatingTimerEnabled": false,
+      "activeTimeframe": "1S",
+      "dataSource": "mexc",
+      "continuousOpen": true
+    },
+    "snapshot": {
+      "workspaceFound": true,
+      "active": {
+        "symbol": "mexcco:BTCUSDT.P",
+        "timeframe": "1S",
+        "requestedTimeframe": "1S"
+      },
+      "market": {
+        "symbol": "mexcco:BTCUSDT.P",
+        "provider": "mexcco",
+        "timeframe": "1S",
+        "offline": false
+      },
+      "providerRegistered": true,
+      "secondsEnabled": true,
+      "chartTimer": {
+        "supported": true,
+        "enabled": true,
+        "desired": true
+      }
+    },
+    "seconds": {
+      "enabled": true,
+      "registered": true,
+      "registeredProviderIds": [
+        "mexc",
+        "mexcco",
+        "vebinance"
+      ],
+      "currentPair": "BTCUSDT",
+      "currentSymbol": "mexcco:BTCUSDT.P",
+      "providerName": "mexcco",
+      "timeframe": "1S",
+      "dataSource": "mexc",
+      "continuousOpen": true,
+      "generation": 13,
+      "originalMarket": {
+        "symbol": "binance:BTCUSDT.P",
+        "timeframe": "1",
+        "bars": 5000,
+        "provider": "binance",
+        "offline": false
+      },
+      "serverOffsetMs": -1406,
+      "serverClock": {
+        "source": "MEXC Futures /api/v1/contract/ping",
+        "method": "request-midpoint; best available response",
+        "selectedRoundTripMs": 632,
+        "selectedOffsetMs": -1406,
+        "serverTime": 1797173503875,
+        "syncedAt": "2026-12-13T14:51:45.606Z"
+      },
+      "autoSwitchCount": 0,
+      "currentMarket": {
+        "symbol": "mexcco:BTCUSDT.P",
+        "timeframe": "1S",
+        "bars": 5000,
+        "provider": "mexcco",
+        "offline": false
+      },
+      "currentMarketMatchesRequest": true,
+      "lastLoad": null,
+      "activeSubscriptions": 1,
+      "providers": {
+        "mexc": {
+          "provider": "MEXC Futures Perpetual",
+          "websocket": {
+            "state": "connected",
+            "symbol": "BTC_USDT",
+            "reconnects": 1,
+            "lastMessageAt": 1797173511443
+          },
+          "stats": {
+            "historyRequests": 17,
+            "historyBars": 34232,
+            "cacheHits": 0,
+            "liveBars": 171,
+            "liveReconnects": 0,
+            "errors": [],
+            "lastBarAt": "2026-12-13T14:52:06.250Z",
+            "lastServerOffset": -1406
+          },
+          "activeSubscriptions": [
+            {
+              "symbol": "BTC_USDT",
+              "timeframe": "1S",
+              "currentBucket": 1797173524000,
+              "liveRawBars": 1
+            }
+          ]
+        },
+        "binance": {
+          "provider": "Binance USDⓈ-M Perpetual",
+          "counters": {
+            "exchangeInfoRequests": 1,
+            "historyRequests": 4,
+            "historyBars": 4999,
+            "cacheHits": 0,
+            "cacheMisses": 1,
+            "pagesFetched": 4,
+            "barsFetched": 4999,
+            "cacheEvictions": 0,
+            "websocketConnections": 0,
+            "websocketMessages": 0,
+            "websocketReconnects": 0,
+            "pollingFallbacks": 0
+          },
+          "cache": [
+            {
+              "pair": "BTCUSDT",
+              "bars": 4999,
+              "bounds": {
+                "min": 1797168430000,
+                "max": 1797173428000
+              }
+            }
+          ],
+          "requests": [
+            {
+              "at": "2026-12-13T14:50:31.070Z",
+              "endpoint": "continuousKlines",
+              "pair": "BTCUSDT",
+              "params": {
+                "startTime": 1797171430000,
+                "endTime": 1797172929000,
+                "limit": 1500
+              },
+              "status": 200,
+              "durationMs": 692,
+              "rowCount": 1500
+            },
+            {
+              "at": "2026-12-13T14:50:31.299Z",
+              "endpoint": "continuousKlines",
+              "pair": "BTCUSDT",
+              "params": {
+                "startTime": 1797172930000,
+                "endTime": 1797173429000,
+                "limit": 500
+              },
+              "status": 200,
+              "durationMs": 921,
+              "rowCount": 499
+            },
+            {
+              "at": "2026-12-13T14:50:31.400Z",
+              "endpoint": "continuousKlines",
+              "pair": "BTCUSDT",
+              "params": {
+                "startTime": 1797169930000,
+                "endTime": 1797171429000,
+                "limit": 1500
+              },
+              "status": 200,
+              "durationMs": 1023,
+              "rowCount": 1500
+            },
+            {
+              "at": "2026-12-13T14:50:31.639Z",
+              "endpoint": "continuousKlines",
+              "pair": "BTCUSDT",
+              "params": {
+                "startTime": 1797168430000,
+                "endTime": 1797169929000,
+                "limit": 1500
+              },
+              "status": 200,
+              "durationMs": 1262,
+              "rowCount": 1500
+            }
+          ],
+          "history": [
+            {
+              "at": "2026-12-13T14:50:31.649Z",
+              "pair": "BTCUSDT",
+              "timeframe": "1S",
+              "range": {
+                "from": null,
+                "to": null,
+                "limit": 5000
+              },
+              "rawBars": 4999,
+              "outputBars": 4999,
+              "firstTime": 1797168430000,
+              "lastTime": 1797173428000
+            }
+          ],
+          "live": [],
+          "errors": []
+        }
+      },
+      "history": [
+        {
+          "at": "2026-12-13T14:49:39.626Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "outputBars": 5000,
+          "firstTime": 1797168376000,
+          "lastTime": 1797173375000,
+          "generation": 2
+        },
+        {
+          "at": "2026-12-13T14:49:42.929Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": 1797173375000,
+            "to": null,
+            "limit": 10
+          },
+          "outputBars": 6,
+          "firstTime": 1797173375000,
+          "lastTime": 1797173380000,
+          "generation": 2
+        },
+        {
+          "at": "2026-12-13T14:50:15.128Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": 1797173379000,
+            "to": null,
+            "limit": 41
+          },
+          "outputBars": 34,
+          "firstTime": 1797173379000,
+          "lastTime": 1797173412000,
+          "generation": 6
+        },
+        {
+          "at": "2026-12-13T14:50:17.569Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": 1797173411000,
+            "to": null,
+            "limit": 9
+          },
+          "outputBars": 5,
+          "firstTime": 1797173411000,
+          "lastTime": 1797173415000,
+          "generation": 6
+        },
+        {
+          "at": "2026-12-13T14:50:31.649Z",
+          "source": "BINANCE",
+          "provider": "vebinance",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "outputBars": 4999,
+          "firstTime": 1797168430000,
+          "lastTime": 1797173428000,
+          "generation": 7
+        },
+        {
+          "at": "2026-12-13T14:50:49.291Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "5S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "outputBars": 2900,
+          "firstTime": 1797158945000,
+          "lastTime": 1797173440000,
+          "generation": 10
+        },
+        {
+          "at": "2026-12-13T14:50:52.580Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "5S",
+          "range": {
+            "from": 1797173440000,
+            "to": null,
+            "limit": 5
+          },
+          "outputBars": 3,
+          "firstTime": 1797173440000,
+          "lastTime": 1797173450000,
+          "generation": 10
+        },
+        {
+          "at": "2026-12-13T14:51:03.645Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": 1797173414000,
+            "to": null,
+            "limit": 56
+          },
+          "outputBars": 48,
+          "firstTime": 1797173414000,
+          "lastTime": 1797173461000,
+          "generation": 11
+        },
+        {
+          "at": "2026-12-13T14:51:06.315Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": 1797173460000,
+            "to": null,
+            "limit": 9
+          },
+          "outputBars": 5,
+          "firstTime": 1797173460000,
+          "lastTime": 1797173464000,
+          "generation": 11
+        },
+        {
+          "at": "2026-12-13T14:51:34.062Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "20S",
+          "range": {
+            "from": null,
+            "to": null,
+            "limit": 5000
+          },
+          "outputBars": 726,
+          "firstTime": 1797158980000,
+          "lastTime": 1797173480000,
+          "generation": 12
+        },
+        {
+          "at": "2026-12-13T14:51:49.123Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": 1797173463000,
+            "to": null,
+            "limit": 52
+          },
+          "outputBars": 44,
+          "firstTime": 1797173463000,
+          "lastTime": 1797173506000,
+          "generation": 13
+        },
+        {
+          "at": "2026-12-13T14:51:52.617Z",
+          "source": "MEXC",
+          "provider": "mexcco",
+          "pair": "BTCUSDT",
+          "timeframe": "1S",
+          "range": {
+            "from": 1797173505000,
+            "to": null,
+            "limit": 10
+          },
+          "outputBars": 6,
+          "firstTime": 1797173505000,
+          "lastTime": 1797173510000,
+          "generation": 13
+        }
+      ],
+      "live": [
+        {
+          "symbol": "BTC_USDT",
+          "timeframe": "1S",
+          "currentBucket": 1797173524000,
+          "liveRawBars": 1
+        }
+      ],
+      "chartEvents": [
+        {
+          "at": "2026-12-13T14:49:35.687Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1383,
+            "roundTripMs": 550
+          }
+        },
+        {
+          "at": "2026-12-13T14:49:35.690Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:49:35.690Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "generation": 2
+          }
+        },
+        {
+          "at": "2026-12-13T14:49:39.632Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-12-13T14:49:39.724Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:06.405Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1455,
+            "roundTripMs": 715
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:11.692Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:11.692Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1",
+            "generation": 4
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:12.737Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:12.848Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:12.849Z",
+          "event": "native-market-state",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -1455.5,
+            "clockMode": "aligned",
+            "provider": "binance",
+            "symbol": "binance:BTCUSDT.P"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:13.001Z",
+          "event": "native-market-state",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -1455.5,
+            "clockMode": "aligned",
+            "provider": "binance",
+            "symbol": "binance:BTCUSDT.P"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:14.078Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:14.078Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "generation": 6
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:15.133Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:15.198Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:30.331Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "BINANCE",
+            "offsetMs": -1352,
+            "roundTripMs": 478
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:30.333Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "vebinance:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:30.333Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "vebinance:BTCUSDT.P",
+            "timeframe": "1S",
+            "generation": 7
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:31.655Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "vebinance:BTCUSDT.P",
+            "timeframe": "1S",
+            "bars": 4999
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:31.674Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:31.674Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1",
+            "generation": 8
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:32.556Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:32.624Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:32.625Z",
+          "event": "native-market-state",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -1352,
+            "clockMode": "aligned",
+            "provider": "binance",
+            "symbol": "binance:BTCUSDT.P"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:32.725Z",
+          "event": "native-market-state",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -1352,
+            "clockMode": "aligned",
+            "provider": "binance",
+            "symbol": "binance:BTCUSDT.P"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:44.964Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1420,
+            "roundTripMs": 693
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:44.966Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "5S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:44.966Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "5S",
+            "generation": 10
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:49.293Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "5S",
+            "bars": 2900
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:49.377Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "5S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:02.966Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:02.966Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "generation": 11
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:03.651Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:03.744Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:15.563Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1299,
+            "roundTripMs": 500
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:30.252Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "20S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:30.252Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "20S",
+            "generation": 12
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:34.063Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "20S",
+            "bars": 726
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:34.133Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "20S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:45.606Z",
+          "event": "server-clock-sync",
+          "payload": {
+            "source": "MEXC",
+            "offsetMs": -1406,
+            "roundTripMs": 632
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:48.252Z",
+          "event": "load:start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:48.252Z",
+          "event": "switch-load-start",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "generation": 13
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:49.128Z",
+          "event": "load:end",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "bars": 5000
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:49.191Z",
+          "event": "market:changed",
+          "payload": {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S"
+          }
+        }
+      ],
+      "loadTimings": {
+        "samples": [
+          {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "startedAt": "2026-12-13T14:49:35.690Z",
+            "finishedAt": "2026-12-13T14:49:39.632Z",
+            "durationMs": 3942,
+            "bars": 5000
+          },
+          {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1",
+            "startedAt": "2026-12-13T14:50:11.692Z",
+            "finishedAt": "2026-12-13T14:50:12.737Z",
+            "durationMs": 1045,
+            "bars": 5000
+          },
+          {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "startedAt": "2026-12-13T14:50:14.078Z",
+            "finishedAt": "2026-12-13T14:50:15.133Z",
+            "durationMs": 1055,
+            "bars": 5000
+          },
+          {
+            "symbol": "vebinance:BTCUSDT.P",
+            "timeframe": "1S",
+            "startedAt": "2026-12-13T14:50:30.333Z",
+            "finishedAt": "2026-12-13T14:50:31.655Z",
+            "durationMs": 1322,
+            "bars": 4999
+          },
+          {
+            "symbol": "binance:BTCUSDT.P",
+            "timeframe": "1",
+            "startedAt": "2026-12-13T14:50:31.674Z",
+            "finishedAt": "2026-12-13T14:50:32.556Z",
+            "durationMs": 882,
+            "bars": 5000
+          },
+          {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "5S",
+            "startedAt": "2026-12-13T14:50:44.966Z",
+            "finishedAt": "2026-12-13T14:50:49.293Z",
+            "durationMs": 4327,
+            "bars": 2900
+          },
+          {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "startedAt": "2026-12-13T14:51:02.966Z",
+            "finishedAt": "2026-12-13T14:51:03.651Z",
+            "durationMs": 685,
+            "bars": 5000
+          },
+          {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "20S",
+            "startedAt": "2026-12-13T14:51:30.252Z",
+            "finishedAt": "2026-12-13T14:51:34.063Z",
+            "durationMs": 3811,
+            "bars": 726
+          },
+          {
+            "symbol": "mexcco:BTCUSDT.P",
+            "timeframe": "1S",
+            "startedAt": "2026-12-13T14:51:48.252Z",
+            "finishedAt": "2026-12-13T14:51:49.128Z",
+            "durationMs": 876,
+            "bars": 5000
+          }
+        ],
+        "count": 9,
+        "averageMs": 1994,
+        "minMs": 685,
+        "maxMs": 4327,
+        "pending": []
+      },
+      "errors": [
+        {
+          "at": "2026-12-13T14:49:53.689Z",
+          "type": "market-switch",
+          "source": "mexc",
+          "provider": "mexcco",
+          "symbol": "mexcco:BTCUSDT.P",
+          "timeframe": "1S",
+          "generation": 2,
+          "error": {
+            "name": "Error",
+            "message": "Vela did not confirm load:end for mexcco:BTCUSDT.P 1S within 18000 ms."
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:11.690Z",
+          "type": "market-switch-rollback",
+          "error": {
+            "name": "Error",
+            "message": "Vela did not confirm load:end for mexcco:BTCUSDT.P 1S within 18000 ms."
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:02.965Z",
+          "type": "market-switch",
+          "source": "mexc",
+          "provider": "mexcco",
+          "symbol": "mexcco:BTCUSDT.P",
+          "timeframe": "5S",
+          "generation": 10,
+          "error": {
+            "name": "Error",
+            "message": "Vela did not confirm load:end for mexcco:BTCUSDT.P 5S within 18000 ms."
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:20.966Z",
+          "type": "market-switch-rollback",
+          "error": {
+            "name": "Error",
+            "message": "Vela did not confirm load:end for mexcco:BTCUSDT.P 1S within 18000 ms."
+          }
+        },
+        {
+          "at": "2026-12-13T14:51:48.251Z",
+          "type": "market-switch",
+          "source": "mexc",
+          "provider": "mexcco",
+          "symbol": "mexcco:BTCUSDT.P",
+          "timeframe": "20S",
+          "generation": 12,
+          "error": {
+            "name": "Error",
+            "message": "Vela did not confirm load:end for mexcco:BTCUSDT.P 20S within 18000 ms."
+          }
+        },
+        {
+          "at": "2026-12-13T14:52:06.272Z",
+          "type": "market-switch-rollback",
+          "error": {
+            "name": "Error",
+            "message": "Vela did not confirm load:end for mexcco:BTCUSDT.P 1S within 18000 ms."
+          }
+        }
+      ]
+    },
+    "chartTimer": {
+      "desired": true,
+      "supported": true,
+      "applied": true,
+      "renderer": "native",
+      "clockSource": "Vela native renderer; countdown enabled through renderer.set and no public clock-offset setter is exposed",
+      "attempts": 32,
+      "lastAppliedAt": "2026-12-13T14:51:49.322Z",
+      "errors": []
+    },
+    "diagnostics": [
+      {
+        "at": "2026-12-13T14:47:21.936Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "INITIALIZE_SETTINGS",
+          "payload": {
+            "settings": {
+              "secondsEnabled": false,
+              "chartCountdownEnabled": true,
+              "floatingTimerEnabled": false,
+              "activeTimeframe": "1S",
+              "floatingTimerSize": 128,
+              "dataSource": "mexc",
+              "continuousOpen": true
+            }
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:47:25.514Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:47:25.514Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:47:25.515Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:47:25.515Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:47:28.740Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:47:28.740Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.049Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.049Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.217Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_CONTINUOUS_OPEN",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.217Z",
+        "type": "CONTINUOUS_OPEN_CHANGED",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "continuousOpen": true,
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.220Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.221Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.221Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.221Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.224Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_FLOATING_TIMER_STATE",
+          "payload": {
+            "enabled": false
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:03.227Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:17.165Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:48:17.165Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:03.653Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:03.653Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:03.687Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:03.687Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.709Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.709Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.711Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_CONTINUOUS_OPEN",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.711Z",
+        "type": "CONTINUOUS_OPEN_CHANGED",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "continuousOpen": true,
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.717Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.717Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.717Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.717Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.719Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_FLOATING_TIMER_STATE",
+          "payload": {
+            "enabled": false
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:28.721Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:29.803Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "binance"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:29.803Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "binance",
+          "result": {
+            "dataSource": "binance",
+            "reloaded": false,
+            "selected": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:31.073Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:31.073Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "selected": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:33.476Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true,
+            "timeframe": "1S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:35.687Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexcco",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:39.724Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1S",
+            "serverOffset": -1383,
+            "clockMode": "bars",
+            "provider": "mexcco"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:39.775Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:39.775Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:39.861Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:39.861Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:39.896Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:49:39.896Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:12.849Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -1455.5,
+            "clockMode": "aligned",
+            "provider": "binance",
+            "symbol": "binance:BTCUSDT.P"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:12.973Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:12.973Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:13.001Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -1455.5,
+            "clockMode": "aligned",
+            "provider": "binance",
+            "symbol": "binance:BTCUSDT.P"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:13.001Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:13.001Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.053Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.053Z",
+        "type": "DATA_SOURCE_CHANGED",
+        "detail": {
+          "source": "mexc",
+          "result": {
+            "dataSource": "mexc",
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.060Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_CONTINUOUS_OPEN",
+          "payload": {
+            "enabled": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.060Z",
+        "type": "CONTINUOUS_OPEN_CHANGED",
+        "detail": {
+          "enabled": true,
+          "result": {
+            "continuousOpen": true,
+            "reloaded": false,
+            "loaded": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.064Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "ENSURE_CHART_TIMER",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.064Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.064Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.064Z",
+        "type": "CHART_TIMER_ENSURED",
+        "detail": {
+          "ok": true,
+          "enabled": true,
+          "applied": true,
+          "renderer": "native",
+          "method": "chart.renderer.set(\"countdown\", true)"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.068Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_FLOATING_TIMER_STATE",
+          "payload": {
+            "enabled": false
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.071Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "payload": {
+            "enabled": true,
+            "timeframe": "1S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:14.072Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexcco",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:15.149Z",
+        "type": "COMMAND_ERROR",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "message": "Could not confirm MEXC BTCUSDT 1S: Vela did not confirm load:end for mexcco:BTCUSDT.P 1S within 18000 ms."
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:15.198Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1S",
+            "serverOffset": -1455.5,
+            "clockMode": "bars",
+            "provider": "mexcco"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:15.246Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:15.246Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:15.301Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:15.301Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:15.330Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:15.330Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:27.864Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "payload": {
+            "source": "binance"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:30.331Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1S",
+            "serverOffset": -1352,
+            "clockMode": "bars",
+            "provider": "mexcco"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:31.796Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:31.796Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:32.625Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -1352,
+            "clockMode": "aligned",
+            "provider": "binance",
+            "symbol": "binance:BTCUSDT.P"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:32.625Z",
+        "type": "COMMAND_ERROR",
+        "detail": {
+          "command": "SET_DATA_SOURCE",
+          "message": "Could not confirm BINANCE BTCUSDT 1S: Market switch superseded by a newer request."
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:32.724Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:32.724Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:32.725Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1",
+            "serverOffset": -1352,
+            "clockMode": "aligned",
+            "provider": "binance",
+            "symbol": "binance:BTCUSDT.P"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:32.767Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:32.767Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:44.267Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "5S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:44.964Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "ENGINE_STATE",
+          "payload": {
+            "enabled": true,
+            "pair": "BTCUSDT",
+            "provider": "mexcco",
+            "source": "mexc"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.142Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_STATE",
+          "payload": {}
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.377Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "5S",
+            "serverOffset": -1420.5,
+            "clockMode": "bars",
+            "provider": "mexcco"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.377Z",
+        "type": "COMMAND_ERROR",
+        "detail": {
+          "command": "SET_SECONDS_ENABLED",
+          "message": "Could not confirm MEXC BTCUSDT 1S: Market switch superseded by a newer request."
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.429Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.429Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.524Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.524Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.524Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:50:49.524Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:03.744Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1S",
+            "serverOffset": -1420.5,
+            "clockMode": "bars",
+            "provider": "mexcco"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:03.800Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:03.800Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:03.870Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:03.870Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:03.902Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:03.902Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:20.966Z",
+        "type": "COMMAND_ERROR",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "message": "Could not confirm MEXC BTCUSDT 5S: Vela did not confirm load:end for mexcco:BTCUSDT.P 5S within 18000 ms."
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:30.251Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "payload": {
+            "timeframe": "20S"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:34.133Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "20S",
+            "serverOffset": -1299,
+            "clockMode": "bars",
+            "provider": "mexcco"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:34.189Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:34.189Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:34.286Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:34.286Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:34.286Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:34.286Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:49.191Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "MARKET_STATE",
+          "payload": {
+            "pair": "BTCUSDT",
+            "timeframe": "1S",
+            "serverOffset": -1406,
+            "clockMode": "bars",
+            "provider": "mexcco"
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:49.235Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:49.235Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:49.292Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:49.292Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:49.322Z",
+        "type": "NATIVE_CHART_COUNTDOWN",
+        "detail": {
+          "enabled": true,
+          "renderer": "native"
+        }
+      },
+      {
+        "at": "2026-12-13T14:51:49.322Z",
+        "type": "PAGE_EVENT",
+        "detail": {
+          "event": "CHART_TIMER_STATE",
+          "payload": {
+            "enabled": true,
+            "applied": true,
+            "supported": true
+          }
+        }
+      },
+      {
+        "at": "2026-12-13T14:52:06.273Z",
+        "type": "COMMAND_ERROR",
+        "detail": {
+          "command": "APPLY_TIMEFRAME",
+          "message": "Could not confirm MEXC BTCUSDT 20S: Vela did not confirm load:end for mexcco:BTCUSDT.P 20S within 18000 ms."
+        }
+      },
+      {
+        "at": "2026-12-13T14:52:06.405Z",
+        "type": "COMMAND",
+        "detail": {
+          "command": "GET_REPORT",
+          "payload": {}
+        }
+      }
+    ],
+    "floatingTimer": {
+      "enabled": false,
+      "pair": "BTCUSDT",
+      "displaySymbol": "BTCUSDT.P",
+      "timeframe": "1S",
+      "durationMs": 1000,
+      "barOpenTime": 1797173524000,
+      "serverOffsetMs": -1406,
+      "clockMode": "bars",
+      "lastBarAt": "2026-12-13T14:52:06.272Z",
+      "display": "--",
+      "progressPercent": 0,
+      "urgentColor": false,
+      "sizePx": 128,
+      "heightPx": 85,
+      "clockSource": "Binance USDⓈ-M server time with request-midpoint offset; native chart intervals use epoch-aligned boundaries",
+      "aspectRatio": 1.51,
+      "position": null,
+      "draggableSurface": "entire timer panel",
+      "dragCount": 0,
+      "lastDragAt": null,
+      "lastDragOrigin": null,
+      "toggleEvents": [],
+      "errors": []
+    },
+    "bridge": {
+      "installed": true,
+      "generatedAt": "2026-12-13T14:52:06.412Z"
+    }
+  },
+  "pageError": null
+}
